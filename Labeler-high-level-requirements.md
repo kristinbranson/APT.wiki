@@ -1,5 +1,3 @@
-## Labeler high-level requirements
-
 * label mode 1
   * click N pts in order
   * maybe adjust/edit/accept when done
