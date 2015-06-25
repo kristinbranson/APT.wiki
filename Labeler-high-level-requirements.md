@@ -5,7 +5,7 @@
 * label mode 2
   * import or create template
   * move/adjust template as whole 
-  * adjust indivual points
+  * adjust individual points
 * trx (optional)
   * follow/zoom to target 
   * switch targets
