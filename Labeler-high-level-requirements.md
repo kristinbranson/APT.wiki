@@ -15,6 +15,7 @@
   * Parameters file. _I'm not big on XML, was thinking something concise like YAML. Any prefs let me know._
 * Misc
   * GUI resize behavior
+  * MacOS testing
 * ~~keyboard shortcuts~~
   * Mode 2 
 * ~~lock/unlock labeled frames~~
