@@ -4,7 +4,7 @@
   * Map/legend shown to side to help remember model (what point is what). _Any specific desires here, like just a table of names for each point? Or a skeleton/template with spatial layout?_
 * label mode 2
   * import or create template
-  * move/adjust template as whole 
+  * move/adjust template as whole, tracks to targets etc
   * adjust individual points
 * trx (optional)
   * ~~follow/zoom to target~~
@@ -16,7 +16,7 @@
 * occluded
 * ~~keyboard shortcuts~~
   * Mode 2 
-* Parameters file. _I'm not big on XML, was thinking something concise like YAML. Any prefs let me know._
-  * plot cosmetics
+* Plot cosmetics
+  * Parameters file. _I'm not big on XML, was thinking something concise like YAML. Any prefs let me know._
 * Misc
   * GUI resize behavior
