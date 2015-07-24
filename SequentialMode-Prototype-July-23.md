@@ -11,7 +11,7 @@ I have been working mostly on post-HG2 (new graphics) MATLAB, so I would recomme
 % in MATLAB
 cd /path/to/git/APT/checkout % root of checkout contains aptroot.m
 setaptpath 
-lObj = Labeler(5); % The 5 means, I will be labeling 5 points. 
+lObj = Labeler(5); % The 5 means, I will be labeling 5 points. (This a stopgap API.)
 
 ```
 
