@@ -4,7 +4,7 @@ In "Sequential" labeling mode, you are expected to click N points in order. Afte
 This is a prototype, there are lots of rough edges and I'm sure lots of dumb behavior.
 
 #### Requirements
-I have been working mostly on post-HG2 (new graphics) MATLAB, so I would recommend running 2014b or 2015a.
+I have been working mostly on post-HG2 (new graphics) MATLAB, so I would recommend running 2014b or 2015a. I tested on Win7 and Linux but not Mac.
 
 #### Usage
 ```
