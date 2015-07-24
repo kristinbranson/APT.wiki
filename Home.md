@@ -1,1 +1,1 @@
-[Requirements](https://github.com/kristinbranson/APT/wiki/Labeler-high-level-requirements)
+See sidebar for pages.
