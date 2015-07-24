@@ -11,11 +11,15 @@ I have been working mostly on post-HG2 (new graphics) MATLAB, so I would recomme
 % in MATLAB
 cd /path/to/git/APT/checkout % root of checkout contains aptroot.m
 setaptpath 
-lObj = Labeler(5); % The 5 means, I will be labeling 5 points
+lObj = Labeler(5); % The 5 means, I will be labeling 5 points. 
 
 ```
 
-Go to the File> menu to open a movie OR movie+trx. Click the image to label. When 5 points are clicked, you can adjust the points with click-drag. Hit accept to save/lock your labels. You can hit Clear at any time, which starts you over for the current frame/target. Switch targets or frames and do more labeling; the Targets and Frames tables are clickable for navigation. See the Help> menu for barebones hotkeys. When you are done, File>Save will save your results.
+Go to the File> menu to open a movie or movie+trx. Click the image to label. When 5 points are clicked, you can adjust the points with click-drag. Hit accept to save/lock your labels. You can hit Clear at any time, which starts you over for the current frame/target. Switch targets or frames and do more labeling; the Targets and Frames tables are clickable for navigation. See the Help> menu for barebones hotkeys. 
+
+When browsing labeled (accepted) frames/targets, you can go back into adjustment mode by click-dragging a point. You will need to re-accept to save your changes. When you are all done, File>Save will save your results.
+
+
 
 
 
