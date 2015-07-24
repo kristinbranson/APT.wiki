@@ -1,7 +1,7 @@
 * label mode 1
   * ~~click N pts in order~~
   * ~~maybe adjust/cancel/accept when done~~
-  * maybe map/legend shown to side to help remember model (what point is what)
+  * Map/legend shown to side to help remember model (what point is what). **Any specific desires here, like just names for each pt? Or a skeleton/template?**
 * label mode 2
   * import or create template
   * move/adjust template as whole 
@@ -15,4 +15,8 @@
 * ~~save/load labels~~
 * occluded
 * ~~keyboard shortcuts~~
-* configurable cosmetics
+  * Mode 2 
+* Parameters file. **I'm not big on XML, was thinking something concise like YAML. Any prefs let me know.**
+  * plot cosmetics
+* Misc
+  * GUI resize behavior
