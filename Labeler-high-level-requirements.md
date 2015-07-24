@@ -10,13 +10,14 @@
   * ~~follow/zoom to target~~
   * ~~switch targets~~
   * template follow (x,y,theta) for mode 2
-* ~~which frames labeled, navigate to labeled~~
-* lock/unlock labeled frames
-* ~~save/load labels~~
 * occluded
-* ~~keyboard shortcuts~~
-  * Mode 2 
 * Plot cosmetics
   * Parameters file. _I'm not big on XML, was thinking something concise like YAML. Any prefs let me know._
 * Misc
   * GUI resize behavior
+* ~~keyboard shortcuts~~
+  * Mode 2 
+* ~~lock/unlock labeled frames~~
+* ~~save/load labels~~
+* ~~which frames labeled, navigate to labeled~~
+
