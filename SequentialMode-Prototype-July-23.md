@@ -1,5 +1,5 @@
 #### Description
-The code currently supports the "Sequential" labeling mode: you are expected to click N points in order. After the points are clicked, you can adjust them by click-dragging. When you are done with one set of labels (for a given frame/target), you must "Accept" your labels to save them.
+In "Sequential" labeling mode, you are expected to click N points in order. After the points are clicked, you can adjust them by click-dragging. When you are done with one set of labels (for the current frame/target), you must "Accept" your labels to save them.
 
 This is a prototype, there are lots of rough edges and I'm sure lots of dumb behavior.
 
