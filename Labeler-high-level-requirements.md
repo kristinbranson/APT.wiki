@@ -3,9 +3,11 @@
   * ~~maybe adjust/cancel/accept when done~~
   * Map/legend shown to side to help remember model (what point is what). _Any specific desires here, like just a table of names for each point? Or a skeleton/template with spatial layout?_
 * label mode 2
-  * import or create template
-  * move/adjust template as whole, tracks to targets etc
-  * adjust individual points
+  * ~~import or create template~~
+    * Still need import template from other label file
+  * ~~move/adjust template as whole, tracks to targets etc~~
+    * Template auto-follows targets but no manual whole-template adjustment
+  * ~~adjust individual points~~
 * trx (optional)
   * ~~follow/zoom to target~~
   * ~~switch targets~~
@@ -17,7 +19,6 @@
   * GUI resize behavior
   * MacOS testing
 * ~~keyboard shortcuts~~
-  * Mode 2 
 * ~~lock/unlock labeled frames~~
 * ~~save/load labels~~
 * ~~which frames labeled, navigate to labeled~~
