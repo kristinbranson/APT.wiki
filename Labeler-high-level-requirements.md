@@ -11,7 +11,7 @@
 * trx (optional)
   * ~~follow/zoom to target~~
   * ~~switch targets~~
-  * template follow (x,y,theta) for mode 2
+  * ~~template follow (x,y,theta) for mode 2~~
 * occluded
 * Plot cosmetics
   * Parameters file. _I'm not big on XML, was thinking something concise like YAML. Any prefs let me know._
