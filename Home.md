@@ -1,8 +1,8 @@
 See README.md in source.
 
 ##### Known issues
-* (Todo) GUI Resize behavior
-* (Todo) No numeric target indicator; add frame indicator next to tblFrame
+* ~~GUI Resize behavior~~
+* ~~No numeric target indicator; add frame indicator next to tblFrame~~
 * (Todo) The UI asks a lot of "Save before proceeding?" often unnecessarily, and if you choose Yes then the code asserts (haha).
 * (Todo) Zoom target slider initialized funny
 * (Todo) The tables can trap focus and keyboard actions eg arrow keys for adjusting labels in template mode.
