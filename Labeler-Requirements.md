@@ -14,9 +14,9 @@
   * ~~template follow (x,y,theta) for mode 2~~
 * occluded
 * Plot cosmetics
-  * Parameters file. _I'm not big on XML, was thinking something concise like YAML. Any prefs let me know._
+  * ~~Parameters file. (YAML) ~~
 * Misc
-  * GUI resize behavior
+  * ~~GUI resize behavior~~
   * MacOS testing
 * ~~keyboard shortcuts~~
 * ~~lock/unlock labeled frames~~
