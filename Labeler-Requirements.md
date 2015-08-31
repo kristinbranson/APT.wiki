@@ -14,7 +14,7 @@
   * ~~template follow (x,y,theta) for mode 2~~
 * occluded
 * Plot cosmetics
-  * ~~Parameters file. (YAML) ~~
+  * ~~Parameters file. (YAML)~~
 * Misc
   * ~~GUI resize behavior~~
   * MacOS testing
