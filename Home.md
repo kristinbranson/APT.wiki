@@ -4,6 +4,7 @@ See README.md in source.
 * Occluded for Seq, Template mode
 * Regression test Seq, Template mode in reaction to HT mode 
 * "Save as" vs save
+* Eliminate LabelCore/clearLabels, acceptLabels, unAcceptLabels. Let each LabelCore directly manage and receive callbacks from buttons.
 
 ##### Known issues
 * HT mode niceties
