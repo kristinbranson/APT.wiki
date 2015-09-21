@@ -1,9 +1,7 @@
 See README.md in source.
 
 ##### Todo Radar
-* Occluded react for Template, HT mode
 * "Save as" vs save
-* Eliminate LabelCore/clearLabels, acceptLabels, unAcceptLabels. Let each LabelCore directly manage and receive callbacks from buttons.
 * Regression test all modes
 
 ##### Known issues
