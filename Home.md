@@ -1,7 +1,6 @@
 See README.md in source.
 
 ##### Todo Radar
-* "Save as" vs save
 * Regression test all modes
 
 ##### Known issues
