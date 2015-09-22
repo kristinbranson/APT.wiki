@@ -23,7 +23,7 @@
   * ~~follow/zoom to target~~
   * ~~switch targets~~
   * ~~template follow (x,y,theta) for mode 2~~
-* occluded
+* ~~occluded~~
 * Plot cosmetics
   * ~~Parameters file. (YAML)~~
 * Misc
