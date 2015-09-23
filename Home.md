@@ -6,6 +6,7 @@ See README.md in source.
   * API for load/calc suspiciousness -- see Labeler_fix:L865
   * navigation via spss
   * record which frames have been looked at/edited 
+* 'Live' track/retrack update
 
 
 
