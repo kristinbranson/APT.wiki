@@ -2,10 +2,12 @@ See README.md in source.
 
 ##### Todo Radar
 * Multi-video management
+  * Test: Template mode, HT mode
 * Suspiciousness 
   * API for load/calc suspiciousness -- see Labeler_fix:L865
   * navigation via spss
   * record which frames have been looked at/edited 
+* Slow load larger labelfiles
 * 'Live' track/retrack update
 
 
