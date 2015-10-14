@@ -2,7 +2,7 @@ See README.md in source.
 
 ##### Todo Radar
 * Suspiciousness 
-  * ~API for load/calc suspiciousness -- see Labeler_fix:L865~
+  * ~~API for load/calc suspiciousness -- see Labeler_fix:L865~~
   * ~navigation via spss~
   * record which frames have been looked at/edited 
 * (Very) slow load larger labelfiles
