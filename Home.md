@@ -6,7 +6,7 @@ See README.md in source.
   * ~~navigation via spss~~
   * record which frames have been looked at/edited 
 * (Very) slow load larger labelfiles
-* 'Live' track/retrack update
+* ~~'Live' track/retrack update~~
 
 
 
