@@ -1,12 +1,12 @@
 * suspiciousness heuristic 
-  * (external) tracking provides labels + suspiciousness metric per frame/target
-  * load, browse, correct. sort in order of descending suspiciousness
-  * Template mode seems most likely/useful labeling mode
+  * ~~(external) tracking provides labels + suspiciousness metric per frame/target~~
+  * ~~load, browse, correct. sort in order of descending suspiciousness~~
+  * ~~Template mode seems most likely/useful labeling mode~~
   * record which frames were manually fixed
 * live interaction
-  * (external) tracking provides labels, suspiciousness etc
-  * manual edits -> impact continuity cost + subsequent live adjustment in neighboring frames etc
-  * see kb link RCPR code
+  * ~~(external) tracking provides labels, suspiciousness etc~~
+  * ~~manual edits -> impact continuity cost + subsequent live adjustment in neighboring frames etc~~
+  * ~~see kb link RCPR code~~
 * ~~label mode -- highthroughput~~
   * ~~every 10th frame, auto-advance, label pt1 then pt2 then pt3...~~
 * label mode 1
