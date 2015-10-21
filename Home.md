@@ -7,7 +7,7 @@ See README.md in source.
   * accept same/current location for extended period, or until end of movie. (still skipping frames, or not)
 * occluded, but with estimate
 * (Very) slow load larger labelfiles
-* Manifest.sample.txt, Manifest.txt .gitignore, pref.yaml.sample, pref.yaml .gitignore, preferences infrastructure
+* Machine-specific config file cleanup: Manifest.sample.txt, Manifest.txt .gitignore, pref.yaml.sample, pref.yaml .gitignore, preferences infrastructure
 * Suspiciousness 
   * record which frames have been looked at/edited 
 
