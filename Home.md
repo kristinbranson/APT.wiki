@@ -8,8 +8,6 @@ See README.md in source.
 * occluded, but with estimate
 * (Very) slow load larger labelfiles
 * Machine-specific config file cleanup: Manifest.sample.txt, Manifest.txt .gitignore, pref.yaml.sample, pref.yaml .gitignore, preferences infrastructure
-* Suspiciousness 
-  * record which frames have been looked at/edited 
 
 
 
