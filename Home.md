@@ -5,8 +5,9 @@ See README.md in source.
 * Mac GUI
 * HT mode
 ** accept same/current location (and skip)
-** accept same/current location for extended period, or until end of movie.
+** accept same/current location for extended period, or until end of movie. (still skipping frames, or not)
 * Manifest.sample.txt, Manifest.txt .gitignore, pref.yaml.sample, pref.yaml .gitignore, preferences infrastructure
+* occluded, but with estimate
 * Suspiciousness 
   * ~~API for load/calc suspiciousness -- see Labeler_fix:L865~~
   * ~~navigation via spss~~
