@@ -1,11 +1,16 @@
 See README.md in source.
 
 ##### Todo Radar
+* (Very) slow load larger labelfiles
+* Mac GUI
+* HT mode
+** accept same/current location (and skip)
+** accept same/current location for extended period, or until end of movie.
+* Manifest.sample.txt, Manifest.txt .gitignore, pref.yaml.sample, pref.yaml .gitignore, preferences infrastructure
 * Suspiciousness 
   * ~~API for load/calc suspiciousness -- see Labeler_fix:L865~~
   * ~~navigation via spss~~
   * record which frames have been looked at/edited 
-* (Very) slow load larger labelfiles
 * ~~'Live' track/retrack update~~
 
 
