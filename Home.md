@@ -6,9 +6,9 @@ See README.md in source.
 * HT mode
   * ~~accept same/current location (and skip)~~
   * ~~accept same/current location for extended period, or until end of movie. (still skipping frames, or not)~~
-* occluded, but with estimate
+* ~~occluded, but with estimate~~
 * (Very) slow load larger labelfiles
-* Machine-specific config file cleanup: Manifest.sample.txt, Manifest.txt .gitignore, pref.yaml.sample, pref.yaml .gitignore, preferences infrastructure
+* ~~Machine-specific config file cleanup: Manifest.sample.txt, Manifest.txt .gitignore, pref.yaml.sample, pref.yaml .gitignore, preferences infrastructure~~
 
 
 
