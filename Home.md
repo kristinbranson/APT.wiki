@@ -2,7 +2,7 @@ See README.md in source.
 
 ##### Todo Radar
 * right-click existing marker small acceptance range on Mac (maybe on PC too but I recall not as bad)
-* right-click, accept-till-end-of-movie, (maybe optionally) don't playback whole movie just label the array.
+* ~right-click, accept-till-end-of-movie, (maybe optionally) don't playback whole movie just label the array.~
 * (Very) slow load larger labelfiles
 * ~~Mac GUI~~
   * ~~small fonts: prevIm, HUD, target/frame panel titles, statusbar~~
