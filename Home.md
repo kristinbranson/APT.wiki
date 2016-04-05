@@ -2,6 +2,7 @@
 
 ##### TODO Radar
 - Separate predict functionality; specifying which frames to predict; predict-whole-movie, etc
+- Tracking diagnostics
 - Saving tracking results with project
 
 ##### Setup
