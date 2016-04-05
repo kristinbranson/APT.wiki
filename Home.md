@@ -8,7 +8,7 @@ Create a CPR parameters file. An example is in \<RCPR\>/param.example.yaml.
 * Under 'PreProc', set channelsFcn to be the name of a function for chnanels-preprocessing, or empty for no channels-preprocessing.
 
 ###### Running it
-Open the Labeler as usual. Since you have enabled tracking in your \<APT\>/pref.yaml, you should have a Track button and a Track menu.
+Open the Labeler as usual. Since you have enabled tracking in your pref.yaml, you should have a Track button and a Track menu.
 
 Create/load a project with movies and labels as you normally would. At the moment, **all labels you create will be used in CPR training**.
 
