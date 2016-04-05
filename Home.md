@@ -2,7 +2,10 @@
 
 ##### TODO Radar
 - Separate predict functionality; specifying which frames to predict; predict-whole-movie, etc
-- Preview/Check/Montage training data
+- Training Data
+  - Preview/Check/Montage training data
+  - Better selection of training data eg furthestfirst
+  - partitioning/holdout sets
 - Online retraining of new labels
 - Tracking diagnostics
 - Saving tracking results with project
