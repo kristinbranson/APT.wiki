@@ -10,11 +10,11 @@ Create a CPR parameters file. An example is in \<RCPR\>/param.example.yaml.
 ###### Running it
 Open the Labeler as usual. Since you have enabled tracking in your \<APT\>/pref.yaml, you should have a Track button and a Track menu.
 
-Create/load a project with movies and labels as you normally would. At the moment, *all labels you create will be used in CPR training*.
+Create/load a project with movies and labels as you normally would. At the moment, **all labels you create will be used in CPR training**.
 
 Set your CPR parameters file using Track>Set parameters file.
 
-Hit the Track button. Currently, all labels will be included in the training data; and 'predictions' will be made only for labeled frames. *Obviously this needs to be improved so allow specification of which unlabeled frames to track*
+Hit the Track button. Currently, all labels will be included in the training data; and 'predictions' will be made only for labeled frames. **Obviously this needs to be improved so allow specification of which unlabeled frames to track**
 
 After tracking is complete, tracking will be visible in the main Labeler window. 
 
