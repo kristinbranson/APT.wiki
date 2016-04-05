@@ -1,6 +1,6 @@
 #### Using the Labeler with Tracking (CPR)
 
-* In your <APT>/pref.yaml, add a 'Track' section per <APT>/pref.default.yaml if necessary. Set Enable=0 and leave the Type as 'CPRLabelTracker'.
+* In your \<APT\>/pref.yaml, add a 'Track' section per <APT>/pref.default.yaml if necessary. Set Enable=0 and leave the Type as 'CPRLabelTracker'.
 * 
 
 
