@@ -1,5 +1,9 @@
 #### Using the Labeler with Tracking (CPR)
 
+###### TODO Radar
+- Separate predict functionality; specifying which frames to predict; predict-whole-movie, etc
+- Saving tracking results with project
+
 ###### Setup
 In your \<APT\>/pref.yaml, add a 'Track' section (see pref.default.yaml) if necessary. To enable CPR-tracking, set Enable=1 and Type='CPRLabelTracker'.
 
@@ -14,9 +18,9 @@ Create/load a project with movies and labels as you normally would. At the momen
 
 Set your CPR parameters file using Track>Set parameters file.
 
-Hit the Track button. Currently, all labels will be included in the training data; and 'predictions' will be made only for labeled frames. **Obviously this needs to be improved so allow specification of which unlabeled frames to track**
+Hit the Track button. Currently, all labels will be included in the training data; and 'predictions' will be made only for labeled frames. **This needs to be improved so allow specification of which unlabeled frames to track.**
 
-After tracking is complete, tracking will be visible in the main Labeler window. 
+After tracking is complete, tracking will be visible in the main Labeler window, alongside manual labels. Plot markers etc for tracked labels can be set in the pref.yaml. 
 
 Tracking results may be saved/loaded using the Track> menu.
 
