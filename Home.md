@@ -28,8 +28,6 @@ Tracking results may be saved/loaded using the Track> menu.
 
 
 
+### Old stuff
 
-
-
-
-##### [Old Requirements Stuff](https://github.com/kristinbranson/APT/wiki/Labeler-Requirements)
+##### [Requirements](https://github.com/kristinbranson/APT/wiki/Labeler-Requirements)
