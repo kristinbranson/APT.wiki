@@ -1,7 +1,7 @@
 #### Using the Labeler with Tracking (CPR)
 
 ###### Setup
-In your \<APT\>/pref.yaml, add a 'Track' section (see \<APT\>/pref.default.yaml) if necessary. To enable CPR-tracking, set Enable=1 and Type='CPRLabelTracker'.
+In your \<APT\>/pref.yaml, add a 'Track' section (see pref.default.yaml) if necessary. To enable CPR-tracking, set Enable=1 and Type='CPRLabelTracker'.
 
 Create a CPR parameters file. An example is in \<RCPR\>/param.example.yaml.
 * Under 'PreProc', set histeq to specify whether you would like automatic histogram equalization. 
