@@ -6,7 +6,7 @@
 - Saving tracking results with project
 
 ##### Setup
-In your \<APT\>/pref.yaml, add a 'Track' section (see pref.default.yaml) if necessary. To enable CPR-tracking, set Enable=1 and Type='CPRLabelTracker'.
+In your \<APT\>/pref.yaml, add a 'Track' section as in pref.default.yaml. To enable CPR-tracking, set Enable=1 and Type='CPRLabelTracker'.
 
 Create a CPR parameters file. An example is in \<CPR\>/param.example.yaml.
 * Under 'PreProc', set histeq to specify whether you would like automatic histogram equalization. 
