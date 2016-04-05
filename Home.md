@@ -17,7 +17,7 @@ Open the Labeler as usual. Since you have enabled tracking in your pref.yaml, yo
 
 Create/load a project with movies and labels as you normally would. At the moment, **all labels you create will be used in CPR training**.
 
-Set your CPR parameters file using Track>Set parameters file.
+Set your CPR parameters file using Track>Set parameters file. **Currently, the parameters file is read from disk each time Tracking is done.** There is no need to re-set the parameters file if/when it is updated.
 
 Hit the Track button. Currently, all labels will be included in the training data; and 'predictions' will be made only for labeled frames. **This needs to be improved so allow specification of which unlabeled frames to track.**
 
