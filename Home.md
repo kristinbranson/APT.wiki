@@ -1,7 +1,6 @@
 ### Using the Labeler with Tracking (CPR)
 
 ##### TODO Radar
-- Separate predict functionality; specifying which frames to predict; predict-whole-movie, etc
 - Training Data
   - Preview/Check/Montage training data
   - Better selection of training data eg furthestfirst
