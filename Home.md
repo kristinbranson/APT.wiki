@@ -2,8 +2,8 @@
 
 ##### TODO Radar
 - Training Data
-  - Preview/Check/Montage training data
-  - Better selection of training data eg furthestfirst
+  - ~~Preview/Check/Montage training data~~
+  - Better selection of training data eg furthestfirst -- _somewhat in_
   - partitioning/holdout sets
 - Online retraining of new labels
 - Tracking diagnostics
