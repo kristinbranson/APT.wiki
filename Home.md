@@ -1,4 +1,4 @@
-[### Labeler Tracking Factoring](https://github.com/kristinbranson/APT/wiki/Labeler--Tracking-Factoring-(CPR,-DeepTrack,-etc))
+## [Labeler Tracking Factoring](https://github.com/kristinbranson/APT/wiki/Labeler--Tracking-Factoring-(CPR,-DeepTrack,-etc))
 
 
 ### Using the Labeler with Tracking (CPR)
