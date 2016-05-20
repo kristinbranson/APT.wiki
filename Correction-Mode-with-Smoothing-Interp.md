@@ -25,7 +25,8 @@ The adjustment of labels is part of "Labeling" as originally defined. For exampl
   * "Mark all labels as untouched"
 * Interpolator, LabelTracker subclass.
   * tracking parameter file (.paramFile) might be useful for eg smoothness radii etc.
-  * I think just track() needs to be implemented. Note, this needs to wait on final Labeler API for settings labels2 (tracked labels) back on Labeler. Maybe it is just a return arg on track().
+  * I think just track() needs to be implemented. Note, this needs to wait on final Labeler API for settings labels2 (tracked labels) back on Labeler. Maybe it is just a return arg on track(). 
+  * **Oh wait, actually I guess you might want to set the main set of labels (".labeledpos") and not just labels2.** In other words, maybe you don't want to show/maintain both i) the original given labels and ii) the interpolated/smoothed labels. This should not be a problem, you can just set Labeler.labeledpos itself.
 * Labeler Labels2
   * set API for Tracker
   * display (includes cosmetic prefs in pref.yaml)
