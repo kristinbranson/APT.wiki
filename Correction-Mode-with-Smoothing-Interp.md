@@ -23,7 +23,7 @@ The adjustment of labels is part of "Labeling" as originally defined. For exampl
 * Different display for "touched" labels
   * pref.yaml
   * "Mark all labels as untouched"
-* Interpolator, LabelTracked subclass.
+* Interpolator, LabelTracker subclass.
 * Labeler Labels2
   * set API for Tracker
   * display (includes cosmetic prefs in pref.yaml)
