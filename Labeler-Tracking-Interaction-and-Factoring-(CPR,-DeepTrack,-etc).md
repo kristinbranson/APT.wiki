@@ -37,7 +37,7 @@ Labeler will display labels2 only when they are present; labeler will update thi
 
 This can be done "offline" (independent of the Labeler) of course, eg for larger projects or cluster runs.
 
-Within the Labeler, we can add some utility methods to LabelTracker for generation of the .trk files. The CPRLabelTracker properties named .trkP* are relevant to tracking results. It looks like most of these are probably applicable to any tracker, except .trkPFull. I could move these props into LabelTracker (base class) and then add LabelTracker/saveTrkFiles. This method will take the .trkP* properties and generate .trk files; I am guessing this would be fully applicable to any tracker. Then, in the UI we can add a "Save trk files" item under the Track> menu. 
+Within the Labeler, we can add some utility methods to LabelTracker for generation of the .trk files. The CPRLabelTracker properties named .trkP* are relevant to tracking results. It looks like most of these are probably applicable to any tracker, except .trkPFull. I could move these props into LabelTracker (base class) and then add LabelTracker/saveTrkFiles. This method will take the .trkP* properties and generate .trk files. Then, in the UI we can add a "Save trk files" item under the Track> menu. 
 
-Use of the utility methods would still ultimately be optional, as any concrete tracker might use its own particular state and/or generate .trks in its own way.
+Use of the utility methods would still be optional, as any concrete tracker might want its own particular tracking-results-state and/or want to generate .trks in its own way.
 
