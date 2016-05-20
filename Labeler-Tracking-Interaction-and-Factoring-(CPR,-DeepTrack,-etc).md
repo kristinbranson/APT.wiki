@@ -24,7 +24,7 @@ The original labels are in .labeledpos; we can add .labels2 with precisely the s
 
 For instance:
 * Labeler/importLabels2Tbl(lObj,tbl); % tbl is a table with fields as above
-* Labeler/importLabels2Trk(lObj); % goes through .movieFilesAll, looking for <vidname>.trk; loads mat files etc. 
+* Labeler/importLabels2Trk(lObj); % goes through .movieFilesAll, looking for <vidname>.trk files; loads mat files and sets .labels2 etc. 
 * Labeler/clearLabels2(lObj); 
 
 **Display of labels2**
