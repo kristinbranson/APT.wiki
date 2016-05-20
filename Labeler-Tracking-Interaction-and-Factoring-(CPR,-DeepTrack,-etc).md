@@ -16,6 +16,7 @@ From the Labeler's POV, this is just an abstract second of labels; they do not n
   * pTrkTS [npts x nfrm x ntrx]. timestamps. 
   * pTrkiPt [npts]. Optional, indices labeling first dim of .pTrk and .pTrkTS. Sometimes you don't track all the points, only a subset; if so, this tells us which subset you tracked.
 * Alternatively, labels on arbitrary sets of movies/frames can be stored in a MAT-file containing a variable 'tblP' with fields: movieNameFull, movieNameShort, frame, p (a row vector of labelpositions), pTS. I guess we might also need an optional variable 'tblPpIpt' in analogy with pTrkiPt above. Hmm. 
+
 **Labeler property**
 
 The original labels are in .labeledpos; we can add .labels2 with precisely the same dimensions (both the "outer" cell array as well as "inner" arrays).
