@@ -1,5 +1,6 @@
 ### Philosophy
 Two points to keep in mind:
+
 1. Not all users of the Labeler want to track or predict. So the Labeler should work and make sense even when there is no tracker attached.
 2. There may be many opportunities to experiment with different tracking algorithms; so the tracker should be pluggable/modular.
 
