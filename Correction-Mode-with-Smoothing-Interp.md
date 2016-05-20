@@ -9,6 +9,8 @@ When the user is satisfied with the final labels, he/she exports them to .trk fi
 
 The adjustment of labels is part of "Labeling" as originally defined. For example, the Labeler's Template mode may be well suited to this adjustment. Meanwhile, interpolation can be thought of as a simple form of tracking. 
 
-* The given set of labels (.trk files) is converted into a .lbl project with a utility function. Alternatively, Labeler may import .trk files for its current movies under the File> menu.
+* The given set of labels (.trk files) is converted into a .lbl project with a utility function. Alternatively, Labeler may import .trk files for its current movies under the File> menu. If the project-to-be will contain many movies, the utility function may be easier as interactively creating the project could be cumbersome.
 * Timestamps are now stored for labels, so Labeler knows when labels are touched. Touched labels can be displayed differently, with cosmetics specified in pref.yaml. Under View>, users may "Mark all labels as untouched" (in analogy with MSWord's "Accept all changes") to reset all labels to untouched.
+* A simple concrete Tracker ("Interpolator") can be created. It does not need training so Interpolator.train() can do nothing. On track(), it just interpolates/smoothes etc as appropriate.
+* Per [Labels2](https://github.com/kristinbranson/APT/wiki/Prediction-Labels-(Labels2)), Labeler will now store and display a second set of labels, eg for predictions. On Interpolator.track(), Interpolator can set the smoothed/interpolated labels (ie, the tracking results) back on Labeler. Alternatively, maybe LabelTrack.track() will now return an argument and Labeler will automatically populate its .labels2.
 * 
