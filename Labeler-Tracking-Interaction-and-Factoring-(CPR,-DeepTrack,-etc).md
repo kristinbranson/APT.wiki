@@ -26,11 +26,13 @@ For instance:
 * Labeler/clearLabels2(lObj); 
 
 **Display of labels2**
+
 Labeler will handle display/view of labels2. Note, display of the original labels (.labeledpos) is handled by LabelCore, not Labeler. This is because display of the original labels is intimately related to the act/process of labeling. In contrast, labels2 are just passive labels, for display only.
 
 Labeler will display labels2 only when they are present; labeler will update this display as user navigates movies/frames. Plot cosmetics will be specified in the pref.yaml -- maybe under "Label2PointsPlot:". 
 
 **Generation of tracked labels (.trk files)**
+
 This can be done "offline" (independent of the Labeler) of course, eg for larger projects or cluster runs.
 
 Within the Labeler, we can add some utility methods to LabelTracker for generation of the .trk files. The CPRLabelTracker properties named .trkP* are relevant to tracking results. It looks like most of these are probably applicable to any tracker, except .trkPFull. I could move these props into LabelTracker (base class) and then add LabelTracker/saveTrkFiles. Then, in the UI we can add a "Save trk files" item under the Track> menu. I think this is optional for any concrete tracker though; you might want to generate .trks in your own way.
