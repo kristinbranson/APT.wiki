@@ -31,7 +31,7 @@ Labeler will handle display/view of labels2. Note, display of the original label
 
 Labeler will display labels2 only when they are present; labeler will update this display as user navigates movies/frames. Plot cosmetics will be specified in the pref.yaml -- maybe under "Label2PointsPlot:". 
 
-**Generation of tracked labels (.trk files)**
+**Generation of .trk files**
 
 This can be done "offline" (independent of the Labeler) of course, eg for larger projects or cluster runs.
 
