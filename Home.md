@@ -1,4 +1,4 @@
-## [Labeler + Tracking Specs](https://github.com/kristinbranson/APT/wiki/Labeler-Tracking-Interaction-and-Factoring-(CPR,-DeepTrack,-etc))
+## [Labeler + Tracking Specs](https://github.com/kristinbranson/APT/wiki/Labeler---Tracking-Specs)
 
 
 ### Using the Labeler with Tracking (CPR)
