@@ -17,14 +17,14 @@ The adjustment of labels is part of "Labeling" as originally defined. For exampl
 * When the user is satisfied, Labeler can export the interpolated/tracked labels (labels2) to .trk files.
 
 #### PunchList
-* Utility function to convert a bunch of movies/.trks into a single .lbl.
+* ~~Utility function to convert a bunch of movies/.trks into a single .lbl.~~
 * ~~Check in label timestamp stuff~~
 * Different display for "touched" labels
   * pref.yaml
   * "Mark all labels as untouched"
-* Interpolator, LabelTracker subclass.
-  * tracking parameter file (.paramFile) might be useful for eg smoothness radii etc.
-  * I think just track() needs to be implemented. Check on Labeler API needs.
-* Export labels to .trk files
+* ~~Interpolator, LabelTracker subclass.~~
+  * ~~tracking parameter file (.paramFile) might be useful for eg smoothness radii etc.~~
+  * ~~I think just track() needs to be implemented. Check on Labeler API needs.~~
+* ~~Export labels to .trk files~~
 
 
