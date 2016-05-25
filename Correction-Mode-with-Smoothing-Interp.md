@@ -9,7 +9,8 @@
 7. OK label label adjust adjust. Now click Track to run the Interpolator.
   * I put in a toy algo for the current Interpolator algorithm so you should adjust.
   * When tracking is complete, the new interpolated labels are set back on the Labeler.
-8. Iterate as necessary.
+8. Repeat 7. as necessary.
+9. To export labels, use File > Export Labels to Trk Files.
 
 
 
