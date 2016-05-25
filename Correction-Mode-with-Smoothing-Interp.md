@@ -1,5 +1,5 @@
 #### Usage
-1. In pref.yaml, set Track: Type: to Interpolator (no quotes necessary)
+1. In pref.yaml, set Track: Type: to Interpolator (no quotes necessary). See Interpolator.m.
 2. Open Labeler
 3. Open a project (.lbl file)
 4. Let's assume that each movie in the project has a .trk file located in the same dir as the movie, with name <moviename>.trk. At the commandline, ```labelerObj.labelImportTrk();``` to read the .trk files into the project. (This method can take args if the trk files do not have the default names.) After this call, the trk positions should appear as labels.
@@ -7,12 +7,10 @@
   * There may be a new mode better optimized to error-correction that we can create.
 6. Use the Track > Set Parameters File to set the tracking yaml. See <APT>/interpolator.yaml for an example.
 7. OK label label adjust adjust. Now click Track to run the Interpolator.
-  * I put in a toy algo for the current Interpolator algorithm so you should adjust.
+  * I put in a toy algo for the current Interpolator algorithm so you should update accordingly.
   * When tracking is complete, the new interpolated labels are set back on the Labeler.
 8. Repeat 7. as necessary.
 9. To export labels, use File > Export Labels to Trk Files.
-
-
 
 
 #### PunchList
