@@ -2,6 +2,6 @@
 
 ## [Labeler + Tracking Specs](https://github.com/kristinbranson/APT/wiki/Labeler---Tracking-Specs)
 
-## Old stuff
+### Old stuff
 
-### [Requirements](https://github.com/kristinbranson/APT/wiki/Labeler-Requirements)
+#### [Requirements](https://github.com/kristinbranson/APT/wiki/Labeler-Requirements)
