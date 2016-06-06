@@ -38,16 +38,7 @@ Select which frames you would like tracked using the pulldown menu next to the T
 
 When tracking is complete, results will be shown in the main Labeler window. If Track: PredictInterpolate: is set to 1 in your pref.yaml, then tracking results will be automatically interpolated to every frame. The markers shown for "real" tracking results differ slightly from those for interpolated results.
 
-
-
-
-
-
-
-
-Hit the Track button. Currently, all labels will be included in the training data; and predictions/tracking will be made only for labeled frames. **This is silly, tracking of unlabeled frames is next up.**
-
-After tracking is complete, tracking will be visible in the main Labeler window, alongside manual labels. Plot markers etc for tracked labels can be set in the pref.yaml. 
+##### Saving/Loading Tracked Results
 
 Tracking results may be saved/loaded using the Track> menu.
 
