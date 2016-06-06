@@ -32,6 +32,14 @@ To select the training set, click on the plot at the desired threshold. To just 
 
 At this point you have i) labeled data, ii) CPR parameters, and iii) a specified training set. You can now hit the Train button to train a CPR tracker. This could take some time depending on how much data is being used, how many CPR iterations you have specified, etc.
 
+##### Tracking
+
+Select which frames you would like tracked using the pulldown menu next to the Track button. Tracking "every frame in every movie" could take a long time, and also overconsume your computer's resources. I usually just track the current movie at every 10th frame.
+
+When tracking is complete, results will be shown in the main Labeler window. If Track: PredictInterpolate: is set to 1 in your pref.yaml, then tracking results will be automatically interpolated to every frame. The markers shown for "real" tracking results differ slightly from those for interpolated results.
+
+
+
 
 
 
