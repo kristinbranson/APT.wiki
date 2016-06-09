@@ -4,11 +4,10 @@ First, follow the README for setting up CPR: https://bitbucket.org/allenleetc/cp
 
 In your \<APT\>/pref.yaml, there should be a 'Track' section as in the pref.default.yaml. To enable CPR-tracking, set Enable=1. By default, the Type should be 'CPRLabelTracker'.
 
-Create a CPR parameters file. An example is in \<CPR\>/param.example.yaml; you can copy this file and edit for your project.
+Create a CPR parameters file. An example is in \<CPR\>/param.example.yaml; you can copy this file and edit for your project. At this stage of development, many of the CPR parameters are not well-documented; some of the listed parameters are unused, while others (such as those related to how features are generated) may be critical to good tracking. Please work with Bransonlab to help configure for your project.
 
 (So yeah, setup is a little complicated. Both APT and CPR have Manifest files; both also have configuration files. This sort of makes sense, because APT can run independently of CPR, and Annotation-configuration and Tracking-configuration are nearly completely orthogonal. Suggestions welcome :O)
 
-At this stage of development, many of the CPR parameters are not well-documented; some of the listed parameters are unused, while others (such as those related to how features are generated) may be critical to good tracking. Please work with Bransonlab to help configure for your project.
 
 #### Running the Labeler
 
