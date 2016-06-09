@@ -1,11 +1,15 @@
 ##### Setup
 In your \<APT\>/pref.yaml, there should be a 'Track' section as in pref.default.yaml. To enable CPR-tracking, set Enable=1. By default the Type should be 'CPRLabelTracker'.
 
-Create a CPR parameters file. An example is in \<CPR\>/param.example.yaml.
-* Under 'PreProc', set histeq to specify whether you would like automatic histogram equalization. 
-* Under 'PreProc', set channelsFcn to be the name of a function for channels-preprocessing, or empty for no channels-preprocessing.
+Create a CPR parameters file. An example is in \<CPR\>/param.example.yaml; you can copy this file to eg param.yaml and edit for your project.
+
+At the moment, many of the CPR parameters are not well-documented; in fact, many of the listed parameters are not currently used. 
+
 
 ##### Running the Labeler
+
+**IMPORTANT:** After starting MATLAB, instead of running ``APT.setpath, navigate to your CPR repo and type ``CPR.setpath. This will configure your MATLAB path for CPR-tracking, which will set up your APT path as well.
+
 Open the Labeler as usual. Since you have enabled tracking in your pref.yaml, you should have Train/Track buttons and a Track menu.
 
 Create/load a project with movies and labels as you normally would.
@@ -40,7 +44,7 @@ When tracking is complete, results will be shown in the main Labeler window. If 
 
 ##### Saving/Loading Tracked Results
 
-Tracking results may be saved/loaded using the Track> menu.
+TODO: (This may be recently broken). Tracking results may be saved/loaded using the Track> menu.
 
 ##### TODO 
 - Tracking diagnostics
