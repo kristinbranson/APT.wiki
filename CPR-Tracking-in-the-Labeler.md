@@ -1,14 +1,13 @@
 ##### Setup
-In your \<APT\>/pref.yaml, there should be a 'Track' section as in pref.default.yaml. To enable CPR-tracking, set Enable=1. By default the Type should be 'CPRLabelTracker'.
+In your \<APT\>/pref.yaml, there should be a 'Track' section as in the pref.default.yaml. To enable CPR-tracking, set Enable=1. By default, the Type should be 'CPRLabelTracker'.
 
-Create a CPR parameters file. An example is in \<CPR\>/param.example.yaml; you can copy this file to eg param.yaml and edit for your project.
+Create a CPR parameters file. An example is in \<CPR\>/param.example.yaml; you can copy this file and edit for your project.
 
-At the moment, many of the CPR parameters are not well-documented; in fact, many of the listed parameters are not currently used. 
-
+At this stage of development, many of the CPR parameters are not well-documented; some of the listed parameters are unused, while others (such as those related to how features are generated) may be critical to good tracking. Please work with Bransonlab to help configure for your project.
 
 ##### Running the Labeler
 
-**IMPORTANT:** After starting MATLAB, instead of running ``APT.setpath, navigate to your CPR repo and type ``CPR.setpath. This will configure your MATLAB path for CPR-tracking, which will set up your APT path as well.
+**IMPORTANT:** After starting MATLAB, instead of running ``APT.setpath``, navigate to your CPR repo and type ``CPR.setpath``. This will configure your MATLAB path for CPR-tracking, which will set up your APT path as well.
 
 Open the Labeler as usual. Since you have enabled tracking in your pref.yaml, you should have Train/Track buttons and a Track menu.
 
@@ -44,7 +43,7 @@ When tracking is complete, results will be shown in the main Labeler window. If 
 
 ##### Saving/Loading Tracked Results
 
-TODO: (This may be recently broken). Tracking results may be saved/loaded using the Track> menu.
+Tracking results may be saved/loaded using the Track> menu. (TODO June 2016, this may be broken by recent changes.)
 
 ##### TODO 
 - Tracking diagnostics
