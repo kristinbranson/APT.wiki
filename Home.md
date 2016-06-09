@@ -1,4 +1,4 @@
-## [Using the Labeler with Tracking (CPR)](https://github.com/kristinbranson/APT/wiki/Tracking-in-the-Labeler) 
+## [Using the Labeler with Tracking (CPR)](https://github.com/kristinbranson/APT/wiki/CPR-Tracking-in-the-Labeler) 
 
 ## [Labeler + Tracking Specs](https://github.com/kristinbranson/APT/wiki/Labeler---Tracking-Specs)
 
