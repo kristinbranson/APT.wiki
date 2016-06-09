@@ -1,11 +1,11 @@
-##### Setup
+#### Setup
 In your \<APT\>/pref.yaml, there should be a 'Track' section as in the pref.default.yaml. To enable CPR-tracking, set Enable=1. By default, the Type should be 'CPRLabelTracker'.
 
 Create a CPR parameters file. An example is in \<CPR\>/param.example.yaml; you can copy this file and edit for your project.
 
 At this stage of development, many of the CPR parameters are not well-documented; some of the listed parameters are unused, while others (such as those related to how features are generated) may be critical to good tracking. Please work with Bransonlab to help configure for your project.
 
-##### Running the Labeler
+#### Running the Labeler
 
 **IMPORTANT:** After starting MATLAB, instead of running ``APT.setpath``, navigate to your CPR repo and type ``CPR.setpath``. This will configure your MATLAB path for CPR-tracking, which will set up your APT path as well.
 
@@ -13,11 +13,11 @@ Open the Labeler as usual. Since you have enabled tracking in your pref.yaml, yo
 
 Create/load a project with movies and labels as you normally would.
 
-##### Setting CPR parameters
+#### Setting CPR parameters
 
 Set your CPR parameters file using Track>Set parameters file. If you modify your parameters, you need to re-set the parameters file for the changes to take effect.
 
-##### Selecting Training Data
+#### Selecting Training Data
 
 To select/specify training data, use Track>Select Training Data. This menu item supports selecting of training data via this procedure:
 
@@ -31,7 +31,7 @@ The idea is that shapes that are very similar to each other may not add much to 
 
 To select the training set, click on the plot at the desired threshold. To just use all available labeled data for training, click at the right-most edge of the plot.
 
-##### Training
+#### Training
 
 At this point you have i) labeled data, ii) CPR parameters, and iii) a specified training set. You can now hit the Train button to train a CPR tracker. This could take some time depending on how much data is being used, how many CPR iterations you have specified, etc.
 
@@ -41,10 +41,10 @@ Select which frames you would like tracked using the pulldown menu next to the T
 
 When tracking is complete, results will be shown in the main Labeler window. If Track: PredictInterpolate: is set to 1 in your pref.yaml, then tracking results will be automatically interpolated to every frame. The markers shown for "real" tracking results differ slightly from those for interpolated results.
 
-##### Saving/Loading Tracked Results
+#### Saving/Loading Tracked Results
 
 Tracking results may be saved/loaded using the Track> menu. (TODO June 2016, this may be broken by recent changes.)
 
-##### TODO 
+#### TODO 
 - Tracking diagnostics
 - Saving tracking results with project
