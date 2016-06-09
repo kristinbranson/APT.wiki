@@ -1,4 +1,7 @@
 #### Setup
+
+First, follow the README for setting up CPR: https://bitbucket.org/allenleetc/cpr. (Both APT and CPR have Manifest files to setup.)
+
 In your \<APT\>/pref.yaml, there should be a 'Track' section as in the pref.default.yaml. To enable CPR-tracking, set Enable=1. By default, the Type should be 'CPRLabelTracker'.
 
 Create a CPR parameters file. An example is in \<CPR\>/param.example.yaml; you can copy this file and edit for your project.
