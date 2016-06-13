@@ -3,27 +3,13 @@
 2. Open Labeler
 3. Open a project (.lbl file)
 4. Let's assume that each movie in the project has a .trk file located in the same dir as the movie, with name <moviename>.trk. At the commandline, ```labelerObj.labelImportTrk();``` to read the .trk files into the project. (This method can take args if the trk files do not have the default names.) After this call, the trk positions should appear as labels.
-5. Select a labeling mode under the 'Setup' menu. Presumably Template mode works best. 
-  * There may be a new mode better optimized to error-correction that we can create.
+5. Select the "Error Correction" labeling mode under the 'Setup' menu. (Other modes can also be used, but are not tailored for manual label correction.)
 6. Use the Track > Set Parameters File to set the tracking yaml. See <APT>/interpolator.yaml for an example.
 7. OK label label adjust adjust. Now click Track to run the Interpolator.
   * I put in a toy algo for the current Interpolator algorithm so you should update accordingly.
   * When tracking is complete, the new interpolated labels are set back on the Labeler.
 8. Repeat 7. as necessary.
 9. To export labels, use File > Export Labels to Trk Files.
-
-
-#### PunchList
-* ~~Utility function to convert a bunch of movies/.trks into a single .lbl.~~
-* ~~Check in label timestamp stuff~~
-* Different display for "touched" labels
-  * pref.yaml
-  * "Mark all labels as untouched"
-* ~~Interpolator, LabelTracker subclass.~~
-  * ~~tracking parameter file (.paramFile) might be useful for eg smoothness radii etc.~~
-  * ~~I think just track() needs to be implemented. Check on Labeler API needs.~~
-* ~~Export labels to .trk files~~
-
 ___
 
 #### Description
@@ -37,11 +23,11 @@ When the user is satisfied with the final labels, he/she exports them to .trk fi
 
 The adjustment of labels is part of "Labeling" as originally defined. For example, the Labeler's Template mode may be well suited to this adjustment. Meanwhile, interpolation can be thought of as a simple form of tracking. 
 
-* The given set of labels (.trk files) is converted into a .lbl project with a utility function. Alternatively, Labeler may import .trk files for its current movies under the File> menu. If the project-to-be will contain many movies, the utility function may be easier as interactively creating the project could be cumbersome. **potential memory issue if tons of .trks?.**
-* Timestamps are now stored for labels, so Labeler knows when labels are touched. Touched labels can be displayed differently, with cosmetics specified in pref.yaml. Under View>, users may "Mark all labels as untouched" (in analogy with MSWord's "Accept all changes") to reset all labels to untouched.
+* The given set of labels (.trk files) is converted into a .lbl project with a utility function. Alternatively, Labeler may import .trk files for its current movies under the File> menu. If the project-to-be will contain many movies, the utility function may be easier as interactively creating the project could be cumbersome.
+* In Error Correction label mode, touched labels are displayed different, with cosmetics specified in pref.yaml. Under View>, users may "Mark all labels as untouched" (in analogy with MSWord's "Accept all changes") to reset all labels to untouched; individual points may also be marked as untouched etc.
 * A simple concrete Tracker ("Interpolator") can be created. It does not need training so Interpolator.train() can do nothing. On track(), it just interpolates/smoothes etc as appropriate. 
 ** In this use case, we want tracked labels to "become" the labels themselves. So Interpolator can use Labeler's labeledpos API to alter the labels.
-* At this point, the user is browsing the generated labels; adjusting as appropriate, with adjusted labels displayed differently; he/she needs to push Track to generate/updated the interpolated results **(kind of annoying)**
-* When the user is satisfied, Labeler can export the interpolated/tracked labels (labels2) to .trk files.
+* At this point, the user is browsing the generated labels; adjusting as appropriate, with adjusted labels displayed differently; he/she needs to push Track to generate/updated the interpolated results.
+* When the user is satisfied, Labeler can exports the corrected/interpolated labels .trk files.
 
 
