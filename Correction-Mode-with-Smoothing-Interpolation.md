@@ -1,14 +1,24 @@
+#### Questions/Open Issues
+1. Save/load/import of label-locked state. Currently, label "locked-ness" is not saved to projects and not exported to trk files. On load or import from trk files, all labels appear as unlocked. 
+2. Currently manual unlocking can only occur frame-by-frame (using the button). We could add bulk lock/unlocking, eg movie-wide, or in selected intervals.
+
 #### Usage
 1. In pref.yaml, set Track: Type: to Interpolator (no quotes necessary). See Interpolator.m.
 2. Open Labeler
 3. Open a project (.lbl file)
-4. Let's assume that each movie in the project has a .trk file located in the same dir as the movie, with name <moviename>.trk. At the commandline, ```labelerObj.labelImportTrk();``` to read the .trk files into the project. (This method can take args if the trk files do not have the default names.) After this call, the trk positions should appear as labels.
+4. Let's assume that each movie in the project has a .trk file located in the same dir as the movie, with name <moviename>.trk. File > Import ... to read the .trk files into the project. After this call, the trk positions should appear as labels.
 5. Select the "Error Correction" labeling mode under the 'Setup' menu. (Other modes can also be used, but are not tailored for manual label correction.)
 6. Use the Track > Set Parameters File to set the tracking yaml. See <APT>/interpolator.yaml for an example.
-7. OK label label adjust adjust. Now click Track to run the Interpolator.
+7. Adjust labels using any/all of the following
+  * Click-drag any point
+  * Select a point using number key; then use arrows, or click
+8. Frames that have been "touched" will become Locked. They can be manually unlocked using the button. At the moment, locking is set at the frame-level (all pts in a frame are either locked or not).
+9. If desired, select a time interval by toggling the "Select" button below the timeline; then click-dragging the timeline.
+10. Select frames-to-be-tracked using pulldown menu below Track button. Eg: Current Movie, Selected Frames.
+11. Click Track to run the Interpolator.
   * I put in a toy algo for the current Interpolator algorithm so you should update accordingly.
   * When tracking is complete, the new interpolated labels are set back on the Labeler.
-8. Repeat 7. as necessary.
+8. Repeat 7-11. 
 9. To export labels, use File > Export Labels to Trk Files.
 
 ___
