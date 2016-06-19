@@ -1,6 +1,7 @@
 #### Questions/Open Issues
 1. Save/load/import of label-locked state. Currently, label "locked-ness" is not saved to projects and not exported to trk files. On load or import from trk files, all labels appear as unlocked. 
 2. Currently manual unlocking can only occur frame-by-frame (using the button). We could add bulk lock/unlocking, eg movie-wide, or in selected intervals.
+3. Preferred trk name is now eg moviename_projectname.trk.
 
 #### Usage
 1. In pref.yaml, set Track: Type: to Interpolator (no quotes necessary). See Interpolator.m.
