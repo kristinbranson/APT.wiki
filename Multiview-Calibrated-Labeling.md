@@ -23,7 +23,17 @@ From any pair of labeled points in a pair of views, best-guess estimates can be 
   * Each real/physical point includes a specification of a point index, **one in each view**. In the pref.default.yaml, the 'Head' point corresponds to point index 1 in view 1, point index 3 in view 2, and point index 5 in view 3. The 'Tail' point corresponds to point index 2 in view 1, point 4 in view 2, and point 6 in view 3. Note, each point (1 through 6) is covered exactly once in this map, as any projected point can only correspond to one real/physical point.
 * LabelMode: Set LabelMode to MULTIVIEWCALIBRATED.
 
+#### Usage
 
+###### Adding/navigating movies ######
+* Adding movies:
+* Navigating movies:
 
+###### Labeling actions ######
+Labeling actions are similar to those in Template mode. Points can be click-dragged with the mouse. Press a number key to select that point; then either click on the axis to "jump" to the point to that location, or use the arrow keys for adjustment. See the Help> menu.
 
-#### 
+To utilize the calibration info, single-click on a label point to project epipolar lines for that point in other views. (Alternatively, hit <space> if the point is selected.) Adjust this point as usual and the epipolar lines should live-update.
+
+The projected points corresponding to this first point should have bolded labels in the other views. Now, single-click (or <space> when selected) one of these projected points. Now you have 'anchored' two points, enabling 3d reconstruction and reprojection onto all other views. You should see a spread of 3 points in all other views, represented reprojected point estimates. The center of the spread is the most likely estimate; the endpoint represent possible extremes.
+
+When all points have been adjusted as desired, **you must still Accept** your labels with the Accept button or the 'a' key. 
