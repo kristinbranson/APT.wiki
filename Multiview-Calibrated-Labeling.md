@@ -26,9 +26,13 @@ From any pair of labeled points in a pair of views, best-guess estimates can be 
 
 #### Usage
 
+We say that a **movieset** is a matched set of NumViews movies for a given experiment. For example, if NumViews=3, then a movieset represents one matching set of 3 movies. All movies in a movieset must have the same number of frames.
+
+In Multiview labeling mode, the main Labeler UI will be supplemented with figure windows for the movies from additional views.
+
 ###### Adding/navigating movies ######
-* Adding movies:
-* Navigating movies:
+* Adding movies: TODO
+* Navigating movies. Currently, the MovieManager only displays the names of the first movie of each movieset (this is the movie displayed in the main UI, as opposed to the auxiliary figure windows). Navigation occurs in the usual way. When you select a new movie, all movies in the movieset will change as well.
 
 ###### Labeling actions ######
 Labeling actions are similar to those in Template mode. Points can be click-dragged with the mouse. Press a number key to select that point; then either click on the axis to "jump" to the point to that location, or use the arrow keys for adjustment. See the Help> menu.
