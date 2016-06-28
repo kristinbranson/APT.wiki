@@ -26,19 +26,19 @@ From any pair of labeled points in a pair of views, best-guess estimates can be 
 
 #### Usage
 
-We say that a **movieset** is a matched set of NumViews movies for a given experiment. For example, if NumViews=3, then a movieset represents one matching set of 3 movies. All movies in a movieset must have the same number of frames.
+We call a matched set of NumViews movies for a given experiment a **movieset**. For example, if NumViews=3, then a movieset represents one matching set of 3 movies. All movies in a movieset must have the same number of frames.
 
 In Multiview labeling mode, the main Labeler UI will be supplemented with figure windows for the movies from additional views.
 
 ###### Adding/navigating movies ######
 * Adding movies: TODO
-* Navigating movies. Currently, the MovieManager only displays the names of the first movie of each movieset (this is the movie displayed in the main UI, as opposed to the auxiliary figure windows). Navigation occurs in the usual way. When you select a new movie, all movies in the movieset will change as well.
+* Navigating movies. Currently, the MovieManager only displays the names of the first movie in each movieset (this is the movie displayed in the main UI, as opposed to the auxiliary figure windows). Navigation occurs in the usual way. When you select a new movie, all movies in the movieset will be loaded.
 
 ###### Labeling actions ######
-Labeling actions are similar to those in Template mode. Points can be click-dragged with the mouse. Press a number key to select that point; then either click on the axis to "jump" to the point to that location, or use the arrow keys for adjustment. See the Help> menu.
+Labeling actions are similar to those in Template mode. Points can be click-dragged with the mouse. Press a number key to select that point; then either click on the point's axis to "jump" to the point to that location, or use the arrow keys for adjustment. See the Help> menu.
 
-To utilize the calibration info, single-click on a label point to project epipolar lines for that point in other views. (Alternatively, hit <space> if the point is selected.) Adjust this point as usual and the epipolar lines should live-update.
+To utilize the calibration info, single-click on a label point to project epipolar lines for that point in the other views. (Alternatively, hit <space> if the point is selected.) This will set the "anchor" flag for the point and its text label will show the letter 'a'. Adjust this point as usual and the epipolar lines in other views should live-update. 
 
-The projected points corresponding to this first point should have bolded labels in the other views. Now, single-click (or <space> when selected) one of these projected points. Now you have 'anchored' two points, enabling 3d reconstruction and reprojection onto all other views. You should see a spread of 3 points in all other views, represented reprojected point estimates. The center of the spread is the most likely estimate; the endpoint represent possible extremes.
+Projected points corresponding to this first, anchored point should have bolded labels in the other views. Now, single-click (or <space> when selected) one of these **other** projected points. Now you have 'anchored' two points, enabling 3d reconstruction and reprojection onto all other views. You should see a spread of 3 points in all other views, representing reprojected point estimates. The center of the spread is the most likely estimate for where the point should appear in that view; the endpoint represent possible extremes. The size of the spread increases the farther your second anchor point lies from the epipolar line of the first.
 
-When all points have been adjusted as desired, **you must still Accept** your labels with the Accept button or the 'a' key. 
+When all points have been adjusted as desired, **you must still Accept** your labels with the Accept button or the 'a' key to save the labels you have made. 
