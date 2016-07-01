@@ -4,6 +4,7 @@
 
 ## [Correction Mode with Smoothing Interpolation](https://github.com/kristinbranson/APT/wiki/Correction-Mode-with-Smoothing-Interpolation)
 
+## [Prediction Labels (Labels2)](https://github.com/kristinbranson/APT/wiki/Prediction-Labels-(Labels2))
 
 ### Old stuff
 
