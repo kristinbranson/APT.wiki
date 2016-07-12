@@ -37,7 +37,7 @@ In Multiview labeling mode, the main Labeler UI will be supplemented with figure
 ###### Labeling actions ######
 Labeling actions are similar to those in Template mode. Points can be click-dragged with the mouse. Press a number key to select that point; then either click on the point's axis to "jump" to the point to that location, or use the arrow keys for adjustment. See the Help> menu.
 
-To utilize the calibration info, single-click on a label point to project epipolar lines for that point in the other views. (Alternatively, hit <space> if the point is selected.) This will set the "anchor" flag for the point and its text label will show the letter 'a'. Adjust this point as usual and the epipolar lines in other views should live-update. 
+To utilize the calibration info, single-click on a label point to project epipolar lines for that point in the other views. (Alternatively, hit \<space\> if the point is selected.) This will set the "anchor" flag for the point and its text label will show the letter 'a'. Adjust this point as usual and the epipolar lines in other views should live-update. 
 
 Projected points corresponding to this first, anchored point should have bolded labels in the other views. Now, single-click (or <space> when selected) one of these **other** projected points. Now you have 'anchored' two points, enabling 3d reconstruction and reprojection onto all other views. You should see a spread of 3 points in all other views, representing reprojected point estimates. The center of the spread is the most likely estimate for where the point should appear in that view; the endpoint represent possible extremes. The size of the spread increases the farther your second anchor point lies from the epipolar line of the first.
 
