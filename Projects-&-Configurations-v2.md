@@ -1,7 +1,7 @@
 **Short Summary**
 
 Projects and configurations are getting a revamp:
-* The pref.yaml is going away. When creating a new project, a UI will appear for setting project parameters. The information in this UI is the same information as in the pref.yaml.
+* The pref.yaml is going away. When creating a new project, a UI will appear for setting project parameters. The information in this UI is the same information as in the pref.yaml. It doesn't hurt and may be a good idea to keep your pref.yaml around for a little while.
   * Multiview users: The "Number of Points" to be specified is the number of **physical, 3D** points. For now it is assumed that every physical point appears in every view. So if you have 3 views and 4 points, you have a total of 12 two-dimensional points to label. Also: you can add names for views and points in the Advanced pane of the project creation UI (more point-naming enhancements to come).
 * Project files contain all configuration/settings for a given project. You should be able to load any project (new or legacy, multiview or single-view, etc) and everything should work. 
 * Internally, project files now have a slightly altered format. Your old projects should work and will be upgraded seamlessly. If you hit a snafu please let Allen know, thanks for your patience.
