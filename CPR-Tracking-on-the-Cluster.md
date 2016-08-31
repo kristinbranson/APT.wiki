@@ -1,6 +1,8 @@
 <APT>/APTCluster.m is a MATLAB function that has been compiled into binaries located at ~leea30/aptbuild. This function performs training/tracking operations on/with an existing Labeler project, depending on the input arguments. The python script <APT>/APTCluster_qsub.py starts qsub jobs that use APTCluster.
 
-APTCluster_qsub.py must be run from the Linux servers and your project must be accessible over the network filesystem. *IMPORTANT:* If you have never opened/used your project using the Labeler on Linux, your movie paths may not work, eg if you always run on Windows. To resolve this, first make sure you can open/train/track with your project on Linux. You will probably need to add macros to your moviepaths; see also [#8](https://github.com/kristinbranson/APT/issues/8).
+APTCluster_qsub.py must be run from the Linux servers and your project and any movies to be tracked must be accessible over the network filesystem.
+
+**IMPORTANT:** If you have never opened/used your project using the Labeler on Linux, your movie paths may not work. To resolve this, first make sure you can open/train/track with your project on Linux. If eg you have always used your project on Windows, you will need to add macros to your moviepaths; see also [#8](https://github.com/kristinbranson/APT/issues/8).
 
 Some usage examples:
 ```
@@ -11,6 +13,6 @@ Some usage examples:
 ./APTCluster_qsub.py --multithreaded -pebatch 16 outdir /path/to/log/dir --cmd "<projfile> trackbatch <movielistfile>" # tracks a list of movies (in series)
 ```
 
-The 'singlethreaded'/'multithreaded' options select different builds as appropriate. The -pebatch specification should probably always be used and will be specific to your projects. 
+The 'singlethreaded'/'multithreaded' options select different builds as appropriate. The -pebatch specification should probably always be used and should be selected/customized for your project. 
 
-**IMPORTANT:** CPR tracking currently is quite the memory hog, especially for full retrains, or tracking every frame of a movie, etc. When running multithreaded, it can also multithread quite significantly. At the moment I am usually hitting 60GB vmem usage and multithreading up to 10 cores if I track every frame of a ~5K frame movie. This will need to be investigated on a case-by-case basis.
+**IMPORTANT:** The CPR algorithm is currently quite a memory hog, especially for full retrains, or tracking every frame of a movie, etc. When running multithreaded, it can also multithread quite significantly. At the moment I am usually hitting 60GB vmem usage and multithreading up to 10 cores if I track every frame of a ~5K frame movie. You must investigate and set your -pebatch specification on a case-by-case basis.
