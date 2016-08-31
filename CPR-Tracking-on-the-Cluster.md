@@ -1,4 +1,4 @@
-<APT>/APTCluster.m is a MATLAB function that has been compiled into binaries located at ~leea30/aptbuild. This function performs training/tracking operations on/with an existing Labeler project, depending on the input arguments. The python script <APT>/APTCluster_qsub.py sets up qsub jobs that use APTCluster.
+<APT>/APTCluster.m is a MATLAB function that has been compiled into binaries located at ~leea30/aptbuild. This function performs training/tracking operations on/with an existing Labeler project, depending on the input arguments. The python script <APT>/APTCluster_qsub.py starts qsub jobs that use APTCluster.
 
 APTCluster_qsub.py must be run from the Linux servers and your project must be accessible over the network filesystem. *IMPORTANT:* If you have never opened/used your project using the Labeler on Linux, your movie paths may not work, eg if you always run on Windows. To resolve this, first make sure you can open/train/track with your project on Linux. You will probably need to add macros to your moviepaths; see also [#8](https://github.com/kristinbranson/APT/issues/8).
 
