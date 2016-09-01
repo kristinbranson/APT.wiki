@@ -1,15 +1,15 @@
 Path Macros address two needs:
+
 1. You move your movies/experiments to different folders or filesystems.
-2. You need to use the Labeler on multiple machines/platforms, which have different filesystem configurations.
+2. You use the Labeler on multiple machines/platforms, which have different filesystem configurations.
 
-The Labeler identifies your movies and trxfiles using full paths. If the location of your movies changes, those paths will no longer be valid. If you work across multiple machines/platforms, they may use different paths to identify the same networked filesystem location. (Janelia users, see "File Share Paths" on the internal wiki.)
+The Labeler identifies your movies using full paths. If the location of your movies changes, those paths will no longer be valid. If you work across multiple machines/platforms, they may use different paths to identify the same networked filesystem location. (Janelia users, see "File Share Paths" on the internal wiki.)
 
-To address this, you can use macros in your movienames.
+To address this, you can use macros in your movienames:
 
 ```
 >> lObj = Labeler;
 ... open project ...
->> lObj.movieFilesAll
 >> lObj.movieFilesAll
 ans = 
     'C:\here\is\a\windows\path\movie1.avi'
