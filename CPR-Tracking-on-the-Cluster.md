@@ -2,7 +2,7 @@
 
 APTCluster_qsub.py must be run from the Linux servers and your project, as well as any movies to be tracked, must be accessible over the network filesystem.
 
-**IMPORTANT:** If you have never opened/used your project using the Labeler on Linux, your movie paths may not work. To resolve this, first make sure you can open/train/track with your project on Linux. If you have been using a non-Unix platform, you will probably need to add macros to your moviepaths; see also [#8](https://github.com/kristinbranson/APT/issues/8).
+**IMPORTANT:** If you have never opened/used your project using the Labeler on Linux, your movie paths may not work. To resolve this, first make sure you can open/train/track with your project on Linux. If you have been using a non-Unix platform, you will probably need to add macros to your moviepaths; see [Path Macros](https://github.com/kristinbranson/APT/wiki/Path-Macros). See also [#8](https://github.com/kristinbranson/APT/issues/8).
 
 Some usage examples:
 ```
