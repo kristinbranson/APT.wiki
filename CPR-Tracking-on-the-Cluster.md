@@ -7,12 +7,11 @@ APTCluster_qsub.py must be run from the Linux servers and your project, as well 
 Some usage examples:
 ```
 ./APTCluster_qsub.py --help
-./APTCluster_qsub.py --multithreaded -pebatch 16 outdir /path/to/log/dir --cmd "<projfile> retrain" # performs full retraining of project, saves alongside original project with new name
-./APTCluster_qsub.py --multithreaded -pebatch 16 outdir /path/to/log/dir --cmd "<projfile> track <moviefile>" # tracks one movie
-./APTCluster_qsub.py --singlethreaded -pebatch 3 outdir /path/to/log/dir --cmd "<projfile> track <moviefile>" # tracks one movie
-./APTCluster_qsub.py --multithreaded -pebatch 16 outdir /path/to/log/dir --cmd "<projfile> trackbatch <movielistfile>" # tracks a list of movies (in series)
+./APTCluster_qsub.py /path/to/proj.lbl retrain --pebatch 10 --multithreaded # performs full retraining of project, saves alongside original project with new name
+./APTCluster_qsub.py /path/to/proj.lbl track --pebatch 8 --mov /path/to/movie.avi # tracks one movie
+./APTCluster_qsub.py /path/to/proj.lbl trackbatch --pebatch 10 --multithreaded --movbatchfile /path/to/movielist.txt # tracks a list of movies in parallel (one qsub job per movie)
 ```
 
-The 'singlethreaded'/'multithreaded' options select different builds as appropriate. The -pebatch specification should probably always be used and should be selected/customized for your project. 
+The --pebatch specification must always be used; it should be selected empirically based on your project. Use --multithreaded to select a multithreaded build.
 
 **IMPORTANT:** The CPR algorithm is currently quite a memory hog, especially for full retrains, or tracking every frame of a movie, etc. When running multithreaded, it can also multithread quite significantly. At the moment I am usually hitting 60GB vmem usage and multithreading up to 10 cores if I track every frame of a ~5K frame movie. You must investigate and set your -pebatch specification on a case-by-case basis.
