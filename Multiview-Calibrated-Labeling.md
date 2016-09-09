@@ -14,6 +14,9 @@ From any pair of labeled points in a pair of views, best-guess estimates can be 
 * Calibration of views must be done as a preliminary step (details are omitted here).
 
 ###### Preferences: pref.yaml ######
+
+**The pref.yaml is now gone, please see [Projects and Configurations v2](https://github.com/kristinbranson/APT/wiki/Projects-&-Configurations-v2).**
+
 * Set the NumViews: parameter.
 * ViewNames: is optional at the moment but will probably be useful to set.
 * NumLabelPoints: This is the **TOTAL** number of labeled points per frame, **summed across all views**. For instance, if you have 3 views, and each view has 10 points, your NumLabelPoints=3*10=30. 
