@@ -2,19 +2,17 @@
 
 You should have your APT/Labeler set up for your data, so that you can load movies, create labels, save projects, etc. 
 
-Next, follow the README for setting up CPR: https://bitbucket.org/allenleetc/cpr.
+Next, check out the CPR code and check out the README requirements and setup: https://bitbucket.org/allenleetc/cpr.
 
-In your \<APT\>/pref.yaml, there should be a 'Track' section as in the pref.default.yaml. To enable CPR-tracking, set Enable=1. By default, the Type should be 'CPRLabelTracker'.
+Create a CPR parameters file. An example is in \<CPR\>/param.example.yaml; you can copy this file and edit for your project. At this stage of development, many of the CPR parameters are not well-documented. Some of the listed parameters are unused, while others (such as those related to how features are generated) may be critical to good tracking. Please work with Bransonlab to help configure your project.
 
-Create a CPR parameters file. An example is in \<CPR\>/param.example.yaml; you can copy this file and edit for your project. At this stage of development, many of the CPR parameters are not well-documented; some of the listed parameters are unused, while others (such as those related to how features are generated) may be critical to good tracking. Please work with Bransonlab to help configure your project.
-
-(So yeah, setup is a little complicated. Both APT and CPR have Manifest files; both also have configuration files. This sort of makes sense, because APT can run independently of CPR, and Annotation-configuration and Tracking-configuration are nearly completely orthogonal. Work in progress, suggestions welcome :O)
+(Setup for using CPR with APT is over-complicated. Work in progress, suggestions welcome :O.)
 
 #### Running the Labeler
 
-**IMPORTANT:** After starting MATLAB, instead of running ``APT.setpath``, navigate to your CPR repo and type ``CPR.setpath``. This will configure your MATLAB path for CPR-tracking, which will set up your APT path as well.
+**IMPORTANT:** After starting MATLAB, instead of running ``APT.setpath``, navigate to your CPR repo and type ``CPR.setpath``. This will configure your MATLAB path for CPR-tracking, which will set up your APT path as well. (This is a bit "backwards" and will be cleaned up.)
 
-Open the Labeler as usual. Since you have enabled tracking in your pref.yaml, you should have Train/Track buttons and a Track menu.
+Open the Labeler as usual. When you create a new project, select CPRLabelTracker for the Tracking selection. If this option is not present, your path may not be configured correctly.
 
 Create/load a project with movies and labels as you normally would.
 
@@ -48,7 +46,7 @@ When tracking is complete, results will be shown in the main Labeler window. If 
 
 #### Saving/Loading Tracked Results
 
-Tracking results may be saved/loaded using the Track> menu. (TODO June 2016, this may be broken by recent changes, fix in progress.)
+Tracking results will be saved along with projects. 
 
 #### TODO 
 - Tracking diagnostics
