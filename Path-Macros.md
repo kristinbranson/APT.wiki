@@ -29,4 +29,9 @@ ans =
     dataroot: 'C:\here\is\a\windows\path'
 
 ... now open same project in Linux, and you will be prompted to change your macro as appropriate for Linux ...
+
+% Other methods
+lObj.projMacroSetUI(); % set any/all macros with dialog box
+lObj.projMacroSet('dataroot','W:\'); % set individual macro
+lObj.projMacroRm('dataroot'); % remove
 ```
