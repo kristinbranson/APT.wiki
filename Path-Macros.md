@@ -34,4 +34,5 @@ ans =
 lObj.projMacroSetUI(); % set any/all macros with dialog box
 lObj.projMacroSet('dataroot','W:\'); % set individual macro
 lObj.projMacroRm('dataroot'); % remove
+
 ```
