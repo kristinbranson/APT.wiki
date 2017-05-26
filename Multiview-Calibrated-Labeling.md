@@ -11,7 +11,7 @@ From any pair of labeled points in a pair of views, best-guess estimates can be 
 ###### Requirements ######
 * Any number of views (two or greater) is supported.
 * Movies for all views must be **synchronized** and **have the same number of frames**. 
-* Calibration of views must be done as a preliminary step (details are omitted here).
+* Calibration of views must be done as a preliminary step (details are omitted here, see https://github.com/kristinbranson/APT/blob/master/user/orthocam/README_StereoCalibration.md).
 
 ###### Preferences: pref.yaml ######
 
