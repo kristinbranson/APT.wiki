@@ -1,8 +1,18 @@
-**Labeling**
+#### Open Issues
+* For the moment, these features are unavailable for multi-target projects (projects with trxfiles):
+  * histogram equalization 
+  * "Full" tracking results with replicate cloud visualization
+  * Incremental Training (Full Retrain only)
+* Currently, all targets are tracked during any Tracking operation.
+
+#### Labeling
 Label frames/targets as you normally would. All labeled targets/frames will be used for training.
 
-**CPR Parameters**
+#### CPR Parameters
 There are two new tracking parameters related to multi-target tracking:
 * Target cropping>Target crop radius. For training and tracking, image patches are cropped from the movie using a square ROI centered at the target trajectory. This parameter sets the radius (one-half the side length) of this square ROI. The center of the ROI is defined to be (trx.x,trx.y) for the target trajectory.
 * Target cropping>Pad background. Scalar grayscale "background" value (in [0,1]) for padding patches/ROIs that fall outside the video frame. When a target ventures near the edge of its video, its square patch/ROI may fall outside the video frame. Pixels in the ROI that fall outside the video in this manner have their values set to this constant grayscale value.
+* When targets are free to wander in an open arena, their heading (rotational orientation) will be arbitrary. In this situation, RotationalCorrection>Enable should be checked, and landmarks should be chosen for the Head and Tail. In the vast majority of cases, Replicates>Randomize initial orientations should also be checked. (The two rotational-correction-related checkboxes should probably be collapsed to a single checkbox.)
 
+#### Training Montage
+After training, Track>Training Data Montage lets you view a randomly-generated montage of ROI patches created/used for training. 
