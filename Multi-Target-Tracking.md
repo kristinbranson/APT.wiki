@@ -1,6 +1,6 @@
 #### Open Issues
 * For the moment, these features are unavailable for multi-target projects (projects with trxfiles):
-  * histogram equalization 
+  * Histogram equalization 
   * "Full" tracking results with replicate cloud visualization
   * Incremental Training (Full Retrain only)
 * Currently, all targets are tracked during any Tracking operation.
