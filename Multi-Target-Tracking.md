@@ -4,6 +4,7 @@
   * "Full" tracking results with replicate cloud visualization
   * Incremental Training (Full Retrain only)
   * ... probably others as well
+* Currently the trx orientation (.theta) is not used for anything. Typically you will want rotCorrection on (as well as Replicates>Randomize initial orientations).
 * Currently, all targets are tracked during any Tracking operation.
 
 #### Labeling
