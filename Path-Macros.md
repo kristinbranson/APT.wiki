@@ -5,7 +5,7 @@ Path Macros address two needs:
 
 The Labeler identifies your movies and trxfiles using full filesystem paths. If your data is moved to a new location, these paths will no longer be valid. If you work across multiple machines/platforms, each may use different paths to identify the same networked filesystem location. (Janelia users, see "File Share Paths" on the internal wiki.)
 
-# Macros: Simple Example #
+### Macros: Simple Example ###
 To address this, APT supports the use of macros in moviefile and trxfile paths. For example
 
 ```
@@ -34,10 +34,31 @@ ans =
 
 Suppose that the next time you open this project, you do so on a different platform, or the data has moved in the interim. APT will see that the paths in the project are no longer valid, and will prompt you for help. At this time you can update the 'dataroot' macro accordingly, and your project will be back in business.
 
-## Adding a movie ##
+### Adding a movie ###
 In the example above, suppose that after doing some work we want to add more movies to the project. To keep the project "portable", we would like to continue using the $dataroot macro in any new movies. 
 
-If macros are defined in a project, then when a movie(set) is added, APT will automatically check to see if any existing macros might apply. When a new movie is added, if any existing macros are applicable then APT will prompt you for the option to use the "macroized" or raw/unchanged path.
+If macros are defined in a project, APT will automatically check to see if any existing macros might apply when a new movie(set) is added. If any existing macros are applicable, APT will prompt you for the option to use the "macroized" or raw/unchanged path.
+
+### Trxfiles ###
+Trxfiles usually live in the same folder as their associated moviefiles. Trxfiles that meet this condition are automatically macroized as $movdir\<filename>. Trxfiles that do not fit this pattern retain their full/raw filename. 
+
+While movies themselves can contain arbitrary macros, the only macro supported for trxfiles is $movdir.
+
+### Opening a project where data has moved ###
+Whenever a project is loaded, APT attempts to restart the interface at the movie you were last working on. If this movie cannot be found, APT starts the project in "no movie selected" mode, and opens the Movie Manager to give you an overview of the movies in a project. 
+
+At this point, if you can see that your data has moved en masse to a new filesystem location, or if you are on a different platform where the data has a different root path, it is probably useful to first macroize your project using the command-line API (see below) before selecting a movie to work on. This way, you will update all the movie paths in your project at once, and make your project portable. Alternatively, you can just switch to a movie directly; APT will prompt you to browse to find the missing movie. In this case, the movie paths in your project will no longer be consistent and you will need to manually update the movie locations as you navigate to them.
+
+### Commandline API ###
+For now macros are for power-users and only a command-line interface is supported:
+```
+
+
+```
+
+
+
+
 
 
 
