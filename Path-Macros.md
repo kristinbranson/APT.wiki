@@ -37,7 +37,7 @@ Suppose that the next time you open this project, you do so on a different platf
 ### Adding a movie ###
 In the example above, suppose that after doing some work we want to add more movies to the project. To keep the project "portable", we would like to continue using the $dataroot macro in any new movies. 
 
-If macros are defined in a project, APT will automatically check to see if any existing macros might apply when a new movie(set) is added. If any existing macros are applicable, APT will prompt you for the option to use the "macroized" or raw/unchanged path.
+If macros are defined in a project, APT will automatically check to see if any existing macros might apply when a new movie(set) is added. If any existing macros are applicable, APT will prompt you with the option to use the "macroized" vs the raw/unchanged path.
 
 ### Trxfiles ###
 Trxfiles usually live in the same folder as their associated moviefiles. Trxfiles that meet this condition are automatically macroized as $movdir\<filename>. Trxfiles that do not fit this pattern retain their full/raw filename. 
