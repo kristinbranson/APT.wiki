@@ -45,27 +45,28 @@ Trxfiles usually live in the same folder as their associated movies. Trxfiles th
 While movies themselves can contain arbitrary macros, the only macro supported for trxfiles is $movdir.
 
 ### Opening a project where data has moved ###
-Whenever a project is loaded, APT attempts to restart the interface at the movie you were last working on. If this movie cannot be found, APT starts the project in "no movie selected" mode, and opens the Movie Manager to give you an overview of the movies in a project. 
+Whenever a project is loaded, APT attempts to restart the interface at the movie you were last working on. If this movie cannot be found, APT starts the project in "no movie selected" mode, and opens the Movie Manager to give you an overview of the project. 
 
 At this point, if you can see that your data has moved en masse to a new filesystem location, or if you are on a different platform where the data has a different root path, it is probably useful to first macroize your project using the command-line API (see below) before selecting a movie to work on. This way, you will update all the movie paths in your project at once, and make your project portable. Alternatively, you can just switch to a movie directly; APT will prompt you to browse to find the missing movie. In this case, the movie paths in your project will no longer be consistent and you will need to manually update the movie locations as you navigate to them.
 
-### Commandline API ###
-For now macros are for power-users and only a command-line interface is supported:
+### Selected Command-line API ###
+For now macros are for power-users and only a command-line interface is supported. In the following, lObj is a Labeler object.
 ```
+% Replace a string str with the given macro throughout .movieFilesAll. 
+lObj.movieFilesMacroize(str,macro) 
 
+% "Undo" then given macro by replacing $<macro> with its value throughout .movieFilesAll.
+lObj.movieFilesUnMacroize(macro)
 
-```
+% List all macros currently in project
+lObj.projMacros
 
+% Undo all macros
+lObj.movieFilesUnMacroizeAll()
 
+% Set values on existing macros via a dialog
+lObj.projMacroSetUI()
 
-
-
-
-
-
-% Other methods
-lObj.projMacroSetUI(); % set any/all macros with dialog box
-lObj.projMacroSet('dataroot','W:\'); % set individual macro
-lObj.projMacroRm('dataroot'); % remove
-
+% Clear all unused macros
+lObj.projMacroClearUnused()
 ```
