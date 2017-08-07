@@ -40,7 +40,7 @@ In the example above, suppose that after doing some work we want to add more mov
 If macros are defined in a project, APT will automatically check to see if any existing macros might apply when a new movie(set) is added. If any existing macros are applicable, APT will prompt you with the option to use the "macroized" vs the raw/unchanged path.
 
 ### Trxfiles ###
-Trxfiles usually live in the same folder as their associated movies. Trxfiles that meet this condition are automatically macroized as $movdir\\<filename>. Trxfiles that do not fit this pattern retain their full/raw filename. 
+Trxfiles usually live in the same folder as their associated movies. Trxfiles that meet this condition are automatically macroized as $movdir/\<filename>. Trxfiles that do not fit this pattern retain their full/raw filename. 
 
 While movies themselves can contain arbitrary macros, the only macro supported for trxfiles is $movdir.
 
