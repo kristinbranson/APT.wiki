@@ -50,7 +50,7 @@ Whenever a project is loaded, APT attempts to restart the interface at the movie
 At this point, if you can see that your data has moved en masse to a new filesystem location, or if you are on a different platform where the data has a different root path, it is probably useful to first macroize your project using the command-line API (see below) before selecting a movie to work on. This way, you will update all the movie paths in your project at once, and make your project portable. Alternatively, you can just switch to a movie directly; APT will prompt you to browse to find the missing movie. In this case, the movie paths in your project will no longer be consistent and you will need to manually update the movie locations as you navigate to them.
 
 ### Selected Command-line API ###
-For now macros are for power-users and only a command-line interface is supported. In the following, lObj is a Labeler object.
+For now macros are for power-users and only a command-line interface is supported. In the following, `lObj` is a Labeler object.
 ```
 % Replace a string str with the given macro throughout .movieFilesAll. 
 lObj.movieFilesMacroize(str,macro) 
