@@ -54,7 +54,7 @@ At this point, if you can see that your data has moved en masse to a new filesys
 ### Selected Command-line API ###
 For now macros are for power-users and only a command-line interface is supported. In the following, `lObj` is a Labeler object.
 ```
-% Raw movie and trxfile paths
+% Raw movie and trxfile paths (can contain macros)
 lObj.movieFilesAll
 lObj.trxFilesAll
 
