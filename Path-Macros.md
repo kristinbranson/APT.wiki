@@ -52,6 +52,14 @@ At this point, if you can see that your data has moved en masse to a new filesys
 ### Selected Command-line API ###
 For now macros are for power-users and only a command-line interface is supported. In the following, `lObj` is a Labeler object.
 ```
+% All raw movie and trxfile paths
+lObj.movieFilesAll
+lObj.trxFilesAll
+
+% Macro-replaced (if applicable) movie and trxfile paths 
+lObj.movieFilesAllFull
+lObj.trxFilesAllFull
+
 % Replace a string str with the given macro throughout .movieFilesAll. 
 lObj.movieFilesMacroize(str,macro) 
 
