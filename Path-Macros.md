@@ -44,6 +44,8 @@ Trxfiles usually live in the same folder as their associated movies. Trxfiles th
 
 While movies themselves can contain arbitrary macros, the only macro supported for trxfiles is $movdir.
 
+This default handling of trxfiles is intended to be largely invisible to the user. The large majority of the time, trxfiles will live next to their moviefiles. APT's default use of $movdir just means that APT will always look for the trxfile next to its moviefile, if data is moved or a different machine is used.
+
 ### Opening a project where data has moved ###
 Whenever a project is loaded, APT attempts to restart the interface at the movie you were last working on. If this movie cannot be found, APT starts the project in "no movie selected" mode, and opens the Movie Manager to give you an overview of the project. 
 
