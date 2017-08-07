@@ -6,7 +6,7 @@ Path Macros address two needs:
 The Labeler identifies your movies and trxfiles using full filesystem paths. If your data is moved to a new location, these paths will no longer be valid. If you work across multiple machines/platforms, each may use different paths to identify the same networked filesystem location. (Janelia users, see "File Share Paths" on the internal wiki.)
 
 ### Macros: Simple Example ###
-To address this, APT supports the use of macros in moviefile and trxfile paths. For example
+To address this, APT supports the use of macros in moviefile and trxfile paths. For example:
 
 ```
 >> lObj = Labeler;
@@ -32,7 +32,7 @@ ans =
 ... do stuff, save project ...
 ```
 
-Suppose that the next time you open this project, you do so on a different platform, or the data has moved in the interim. APT will see that the paths in the project are no longer valid, and will prompt you for help. At this time you can update the 'dataroot' macro accordingly, and your project will be back in business.
+Suppose that the next time you open this project, you do so on a different platform, or the data has moved in the interim. APT will see that the paths in the project are no longer valid, and will prompt you to update the 'dataroot' macro accordingly, and your project will be back in business.
 
 ### Adding a movie ###
 In the example above, suppose that after doing some work we want to add more movies to the project. To keep the project "portable", we would like to continue using the $dataroot macro in any new movies. 
