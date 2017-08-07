@@ -52,7 +52,7 @@ At this point, if you can see that your data has moved en masse to a new filesys
 ### Selected Command-line API ###
 For now macros are for power-users and only a command-line interface is supported. In the following, `lObj` is a Labeler object.
 ```
-% All raw movie and trxfile paths
+% Raw movie and trxfile paths
 lObj.movieFilesAll
 lObj.trxFilesAll
 
@@ -60,17 +60,17 @@ lObj.trxFilesAll
 lObj.movieFilesAllFull
 lObj.trxFilesAllFull
 
-% Replace a string str with the given macro throughout .movieFilesAll. 
+% Replace a string str with the given macro throughout .movieFilesAll
 lObj.movieFilesMacroize(str,macro) 
 
-% "Undo" then given macro by replacing $<macro> with its value throughout .movieFilesAll.
+% "Undo" given macro by replacing $<macro> with its value throughout .movieFilesAll
 lObj.movieFilesUnMacroize(macro)
-
-% List all macros currently in project
-lObj.projMacros
 
 % Undo all macros
 lObj.movieFilesUnMacroizeAll()
+
+% List all macros currently in project
+lObj.projMacros
 
 % Set values on existing macros via a dialog
 lObj.projMacroSetUI()
