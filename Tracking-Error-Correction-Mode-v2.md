@@ -8,4 +8,4 @@ A related use case occurs when it is not CPR, but some external tracker that gen
 2. When browsing the results, poor tracking performance is noted and you decide to augment the training data near/at some of these bad frames.
 3. Switch into "Error Correction Mode". 
 4. In this mode, when scrolling frames:
-  a.  
+   * foo
