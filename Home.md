@@ -1,3 +1,5 @@
+## [Tracking Error Correction Mode](https://github.com/kristinbranson/APT/wiki/Tracking-Error-Correction-Mode)
+
 ## [MultiTarget Tracking](https://github.com/kristinbranson/APT/wiki/Multi-Target-Tracking)
 
 ## [Path Macros](https://github.com/kristinbranson/APT/wiki/Path-Macros)
