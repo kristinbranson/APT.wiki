@@ -6,6 +6,12 @@ A related use case occurs when it is not CPR, but some external tracker that gen
 #### Functional Spec
 1. Frames are tracked in a project (or tracking results are imported).
 2. When browsing the results, poor tracking performance is noted and you decide to augment the training data near/at some of these bad frames.
-3. Switch into "Error Correction Mode". 
-4. In this mode, when scrolling frames:
-   * foo
+3. Switch labeling mode into "Error Correction Mode". 
+4. Error Correction Mode resembles Template mode, except that the template is taken from predictions rather than the previous frame:
+   * When present, manual labels are shown by themselves. (By default in this mode, Hide Predictions is turned on; toggle Hide Predictions to get a glimpse of tracking results.)
+   * When manual labels do not exist but tracked predictions do, the tracked predictions are shown and used as "Template" points (resembling tracking points but eg faded)
+   * When neither manual labels nor tracked predictions exist, either no points are shown, or the "Template" points are shown in white.
+5. While browsing frames, the Template/Prediction points let you note frames with poor tracking. When desired, you adjust these points and Accept, just as in Template mode, to create a new labeled frame.
+6. When you are done, you will have added a (typically, sparse) set of manual labels at selected frames where the tracker performed particularly poorly.
+
+
