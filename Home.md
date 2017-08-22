@@ -1,4 +1,4 @@
-## [Tracking Error Correction Mode](https://github.com/kristinbranson/APT/wiki/Tracking-Error-Correction-Mode)
+## [Tracking Error Correction Mode](https://github.com/kristinbranson/APT/wiki/Tracking-Error-Correction-Mode-v2.5)
 
 ## [MultiTarget Tracking](https://github.com/kristinbranson/APT/wiki/Multi-Target-Tracking)
 
