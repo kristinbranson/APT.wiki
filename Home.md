@@ -1,3 +1,5 @@
+## [GT Mode](https://github.com/kristinbranson/APT/wiki/GT-Mode)
+
 ## [Tracking Error Correction Mode v2.5](https://github.com/kristinbranson/APT/wiki/Tracking-Error-Correction-Mode-v2.5)
 
 ## [MultiTarget Tracking](https://github.com/kristinbranson/APT/wiki/Multi-Target-Tracking)
