@@ -9,4 +9,4 @@ Suppose you are working on an APT project P and want to assess GT performance. H
 Any other thoughts, things I missed etc?
 
 ## Functional ##
-[UI note, GT tables Sept 2017]
+[201709 GT Manager UI note](https://github.com/kristinbranson/APT/wiki/201709-GT-Manager-UI-note,-tables)
