@@ -7,3 +7,6 @@ Suppose you are working on an APT project P and want to assess GT performance. H
 5. You be able to arbitrarily track/track-and-export parts of GT movies, as opposed to having eg a totally canned "Compute GT Performance" button/operation that tracks GT movies only where labeled and which allows no further interaction?
 
 Any other thoughts, things I missed etc?
+
+## Functional ##
+[UI note, GT tables Sept 2017]
