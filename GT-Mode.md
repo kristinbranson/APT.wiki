@@ -12,9 +12,10 @@ Ground-Truthing mode enables you to assess the performance of your tracker on an
 ** Along with various plots, the Labeler property .gtTblRes provides a table for each GT row: manual labels, tracked positions, and L2 error.
 
 **Open Issues**
-* There is currently no way to i) export any GT labels, or ii) merge GT movies/labels back into Regular movies/labels for eg use in retraining a tracker.
-* The final reporting (graphs, output statistics) is not finalized or polished yet. 
-* Many project actions are unsupported in GT mode, eg: track-and-export, importing labels, cross-validation, etc. Not all of these actions are explicitly prohibited however so they may need to unusual errors.
+* See GTSuggestionType.m for additional GT-sampling methods that are currently only available at the command-line.
+* There is currently no way to merge GT movies/labels back into Regular movies/labels for eg use in retraining/improving a tracker.
+* The final reporting (graphs, output statistics) of GT performance is not finalized or polished yet. 
+* Many project actions are unsupported in GT mode, eg: track-and-export, importing labels, cross-validation, etc. Not all of these actions are explicitly prohibited however, so they may need to unusual errors.
 
 ***
 
