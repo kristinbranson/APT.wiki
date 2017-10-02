@@ -2,14 +2,19 @@ Ground-Truthing mode enables you to assess the performance of your tracker on an
 
 ## Usage ##
 * Create a project, add movies, label frames, and train a tracker iteratively as you normally would.
-* Select Evaluate>Ground-Truthing Mode. An Orange "GT Mode" indicator should appear in the main UI, and the Manage Movies window should appear.
+* Select Evaluate>Ground-Truthing Mode. An orange "GT Mode" indicator should appear in the main UI, and the Manage Movies window should appear.
 * Manage Movies is now tabbed, with the "GT Movie List" tab selected. The project now contains two sets of movies: i) "regular" movies used for training and parameter refinement, and ii) "GT" movies for testing tracker performance.
 ** Add test movies to the GT movie list. If possible, it is best to use movies that are not also in the regular movie list, ie that the project has never seen before.
-* When the movie list is complete, press the "GT Frames" button to bring up the Ground-Truthing UI.
-
+* When the movie list is complete, press the "GT Frames" button to bring up the Ground-Truthing window
+* In the Ground-Truthing window, press the Suggest button to generate a new/fresh list of frames to label. At the moment, frames are sampled randomly from the available GT movies, with all frames equally weighted.
+* Click on a row to navigate to a frame, or use the "Next Unlabeled" button. The APT main axes should be highlighted orange, indicating that the current frame/target is a GT frame. Label this frame; the labels will be used as GT results against which the tracker will be compared.
+* When all GT frames are labeled, press "Compute GT Performance". APT will track the GT frames using the trained tracker, and compare the results to the manual GT labels.
+** Along with various plots, the Labeler property .gtTblRes provides a table for each GT row: manual labels, tracked positions, and L2 error.
 
 **Open Issues**
-
+* There is currently no way to i) export any GT labels, or ii) merge GT movies/labels back into Regular movies/labels for eg use in retraining a tracker.
+* The final reporting (graphs, output statistics) is not finalized or polished yet. 
+* Many project actions are unsupported in GT mode, eg: track-and-export, importing labels, cross-validation, etc. Not all of these actions are explicitly prohibited however so they may need to unusual errors.
 
 ***
 
