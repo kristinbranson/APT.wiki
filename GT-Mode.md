@@ -1,3 +1,19 @@
+Ground-Truthing mode enables you to assess the performance of your tracker on an unbiased set of APT-generated test frames. 
+
+## Usage ##
+* Create a project, add movies, label frames, and train a tracker iteratively as you normally would.
+* Select Evaluate>Ground-Truthing Mode. An Orange "GT Mode" indicator should appear in the main UI, and the Manage Movies window should appear.
+* Manage Movies is now tabbed, with the "GT Movie List" tab selected. The project now contains two sets of movies: i) "regular" movies used for training and parameter refinement, and ii) "GT" movies for testing tracker performance.
+** Add test movies to the GT movie list. If possible, it is best to use movies that are not also in the regular movie list, ie that the project has never seen before.
+* When the movie list is complete, press the "GT Frames" button to bring up the Ground-Truthing UI.
+
+
+**Open Issues**
+
+
+***
+
+
 ## Requirements/Questions ##
 Suppose you are working on an APT project P and want to assess GT performance. How important is it that:
 1. P's GT movies/labels are stored in the same project (and .lbl file) as P?
