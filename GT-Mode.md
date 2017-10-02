@@ -13,9 +13,9 @@ Ground-Truthing mode enables you to assess the performance of your tracker on an
 * Save the project to preserve your GT movie list, the list of GT frames with their labels, and the GT results.
 
 **Open Issues**
-* See GTSuggestionType.m for additional GT-sampling methods that are currently only available at the command-line.
+* See GTSuggestionType.m for additional frame-sampling methods that are currently only available at the command-line.
 * There is currently no way to merge GT movies/labels back into Regular movies/labels for eg use in retraining/improving a tracker.
-* The final reporting (graphs, output statistics) of GT performance is not finalized or polished yet. 
+* The final reporting of GT performance (graphs, output statistics) is not finalized or polished yet. 
 * Many project actions are unsupported in GT mode, eg: track-and-export, importing labels, cross-validation, etc. Not all of these actions are explicitly prohibited however, so they may need to unusual errors.
 
 ***
