@@ -1,11 +1,11 @@
 #### Open Issues
 * For the moment, the following features are unavailable for multi-target projects (projects with trxfiles):
   * Histogram equalization 
-  * "Full" tracking results with replicate cloud visualization
+  * ~~"Full" tracking results with replicate cloud visualization~~
   * Incremental Training (Full Retrain only)
   * ... probably others as well
 * Currently the trx orientation (.theta) is not used for anything. Typically you will want rotCorrection on (as well as Replicates>Randomize initial orientations).
-* Currently, all targets are tracked during any Tracking operation.
+* ~~Currently, all targets are tracked during any Tracking operation.~~
 
 #### Labeling
 Label frames/targets as you normally would. All labeled targets/frames will be used for training.
