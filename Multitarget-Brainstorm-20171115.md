@@ -1,4 +1,4 @@
-Touching Animals (Non-touching animals being tackled by masking)
+Touching Animals (Non-touching animals being tackled by neighbor masking)
 
 1. random init on top of trx(1) and trx(2). pool all results and then look for best pair of replicates that minimize sum_over_all_other_shapes(min(dist-to-chosen-pair-element1,dist-to-chosen-pair-element2))
 
