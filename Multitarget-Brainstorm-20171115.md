@@ -8,7 +8,7 @@ Touching Animals (Non-touching animals being tackled by neighbor masking)
 
 3a. one phrasing of my mental hangup re tackling multiple-animals-as-one-big-animal in CPR is, what does "shape-indexed" mean when you have 2+ targets? With a randomly oriented single target, "shape-indexing" needs to account for the heading of the animal. If you have 2+ animals at arbitrary orientations, yet treated as a single animal, the meaning of "the line segment connecting tgt1ptX and tgt2ptY" seems to carry very little info without the context (heading and orientation of tgt2 wrt tgt1). Hence my instinct to somehow explicitly model the location/orientation of the targets and somehow restrict the regression or shape-deltas along allowed manifolds.
 
-However maybe this is wrong/dumb, like if you have enough data maybe it just works fine.
+However maybe this is wrong/dumb. Or maybe if you have enough data maybe it just works fine. 
 
 4. Currently we treat all animals as indistinguishable, but with Roian's data mouse1 and mouse2 are in fact the same individuals across multiple movies. Train two separate classifiers for tgt1 and tgt2 across movies.
 
