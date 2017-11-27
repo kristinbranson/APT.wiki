@@ -1,7 +1,7 @@
 ```
 <...load proj...>
 lObj.suspSetComputeFcn(@outlierSuspCompute);
-lObj.suspComputeUI % prompts for z-score threshold, computes,  brings up nav table
+lObj.suspComputeUI % prompts for z-score threshold, computes, brings up nav table
 ```
 
 * Example computation code in user/outlierSuspCompute.m. This function looks at 'labeledpos2' so the labels-of-interest should be imported via "Import Predicted Labels from Trk File..."
