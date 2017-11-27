@@ -1,3 +1,5 @@
+## [Suspicious Outliers](https://github.com/kristinbranson/APT/wiki/Suspicious-Outliers-20171127)
+
 ## [MultiTarget Brainstorm 20171115](https://github.com/kristinbranson/APT/wiki/Multitarget-Brainstorm-20171115)
 
 ## [GT Mode](https://github.com/kristinbranson/APT/wiki/GT-Mode)
