@@ -7,4 +7,6 @@ We say that the final/propagated cloud of replicates is "pruned" to a single fin
   * This method has a single parameter, sigma, the width in R^2 of the gaussian kernel.
 * Maximum density, global. This is like Maximum density, except the computation is done in a single high-dimensional space (R^{2xnpts}) rather than over each landmark independently.
   * This method has a single parameter, sigma, the width in R^{2*npts} of the gaussian kernel.
-* Trajectory Smoothing. 
+* Trajectory Smoothing. When consecutive frames are tracked, we expect target movements to be fairly smooth from frame to frame. This method adds a preference for smooth trajectories to the Maximum density approach. Adjustable parameters:
+  * Sigma, the width in R^2 of the gaussian kernel as in Maximum density.
+  * Trajectory smoothing weight factor. Larger values place more weight on trajectory smoothness, while lower values place more weight on the kernel density. The default value is 1.0 and this parameter must be a nonnegative real number.
