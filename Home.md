@@ -1,4 +1,4 @@
-## [Trajectory Smoothing, Replicate Pruning](https://github.com/kristinbranson/APT/wiki/Trajectory-Smoothing,-Replicate-Pruning)
+## [CPR Trajectory Smoothing, Replicate Pruning](https://github.com/kristinbranson/APT/wiki/CPR-Trajectory-Smoothing,-Replicate-Pruning)
 
 ## [Suspicious Outliers](https://github.com/kristinbranson/APT/wiki/Suspicious-Outliers-20171127)
 
