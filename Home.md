@@ -1,3 +1,5 @@
+## [CPR Tracking Memory Usage, Replicate Storage](https://github.com/kristinbranson/APT/wiki/CPR-Tracking-Replicate-Storage,-Memory-Usage)
+
 ## [CPR Trajectory Smoothing, Replicate Pruning](https://github.com/kristinbranson/APT/wiki/CPR-Trajectory-Smoothing,-Replicate-Pruning)
 
 ## [Suspicious Outliers](https://github.com/kristinbranson/APT/wiki/Suspicious-Outliers-20171127)
