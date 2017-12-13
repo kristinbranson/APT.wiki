@@ -9,18 +9,18 @@ View>Show predicted replicates requires option 2. or 3. above. Track>View tracki
 
 ```
 Examples of full tracking size:
- - 50K frames, 20 tgts, 50 reps, D=34 (npts=17), T=80. 
+ - 50K frames/mov, 20 tgts, 50 reps, D=34 (npts=17), T=80. 
    - Track single mov, all tgts, reduced only: 340MB 
    - Track single mov, all tgts, full: 1.36T **too big**
    - Track single mov, all tgts, final iter only: 17GB. **quite big**
    - Track single mov, single tgt, reduced only: 17MB 
    - Track single mov, single tgt, full: 68GB **too big**
    - Track single mov, single tgt, final iter only: 1GB
- - 200K frames, 1 tgt, 50 reps, D=4 (npts=2), T=50.
+ - 200K frames/mov, 1 tgt, 50 reps, D=4 (npts=2), T=50.
    - Track single mov, all tgts, reduced only: 8MB
    - Track single mov, all tgts, full: 20GB **quite big**
    - Track single mov, all tgts, final iter only: 400MB
- - Britton: 3K frames, 1 tgt, 50 reps, D=4, T=40
+ - 3K frames/mov, 1 tgt, 50 reps, D=4, T=40
    - Track single mov, all tgts, reduced only: 120KB
    - Track single mov, all tgts, full: 240MB
    - Track single mov, all tgts, final iter only: 6MB
