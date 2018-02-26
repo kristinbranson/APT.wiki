@@ -1,4 +1,4 @@
-## [CPR Tracking Replicate Storage, Memory Usage](https://github.com/kristinbranson/APT/wiki/CPR-Tracking-Replicate-Storage,-Memory-Usage)
+## [Neighbor Masking](https://github.com/kristinbranson/APT/wiki/Neighbor-Masking)
 
 ## [CPR Trajectory Smoothing, Replicate Pruning](https://github.com/kristinbranson/APT/wiki/CPR-Trajectory-Smoothing,-Replicate-Pruning)
 
