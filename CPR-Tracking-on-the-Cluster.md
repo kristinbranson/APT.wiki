@@ -8,6 +8,8 @@ For help and usage examples, see
 ```
 ./APTCluster.py --help
 ```
-The --nslots specification should be selected empirically based on your project. Use --multithreaded to select a multithreaded build.
 
-**IMPORTANT:** The CPR algorithm can be a memory hog, especially for full retrains. When running multithreaded, it can also multithread quite significantly, using up to 10 cores during tracking in one example. You must investigate and set your --nslots specification on a case-by-case basis.
+* The --nslots specification should be selected empirically based on your project. Use --multithreaded to select a multithreaded build. The CPR algorithm can be a memory hog, especially for full retrains; it can also multithread significantly when running in multithreaded mode, eg using up to 10 cores while tracking in one example. You must investigate and set your --nslots specification on a case-by-case basis.
+* The --movbatchfile specification expects a textfile with the following format:
+  * For projects without trx, one full moviepath per line. Linux line-endings are safest.
+  * For projects with trx, a two column csv (comma delimited) with one (moviefile,trxfile) pair on each line. The movie comes first.
