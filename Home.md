@@ -1,3 +1,5 @@
+## [CPR Training/Tracking on the Cluster](https://github.com/kristinbranson/APT/wiki/CPR-Tracking-on-the-Cluster)
+
 ## [Neighbor Masking](https://github.com/kristinbranson/APT/wiki/Neighbor-Masking)
 
 ## [CPR Trajectory Smoothing, Replicate Pruning](https://github.com/kristinbranson/APT/wiki/CPR-Trajectory-Smoothing,-Replicate-Pruning)
@@ -13,8 +15,6 @@
 ## [MultiTarget Tracking](https://github.com/kristinbranson/APT/wiki/Multi-Target-Tracking)
 
 ## [Path Macros](https://github.com/kristinbranson/APT/wiki/Path-Macros)
-
-## [CPR Training/Tracking on the Cluster](https://github.com/kristinbranson/APT/wiki/CPR-Tracking-on-the-Cluster)
 
 ## [Projects and Configurations v2](https://github.com/kristinbranson/APT/wiki/Projects-&-Configurations-v2)
 
