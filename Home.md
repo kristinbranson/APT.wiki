@@ -1,3 +1,5 @@
+## [Background Subtraction](https://github.com/kristinbranson/APT/wiki/Background-Subtraction)
+
 ## [CPR Training/Tracking on the Cluster](https://github.com/kristinbranson/APT/wiki/CPR-Tracking-on-the-Cluster)
 
 ## [Neighbor Masking](https://github.com/kristinbranson/APT/wiki/Neighbor-Masking)
