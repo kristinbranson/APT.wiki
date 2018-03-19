@@ -1,3 +1,5 @@
+## [Label Overlay Montage](https://github.com/kristinbranson/APT/wiki/Label-Overlay-Montage)
+
 ## [Background Subtraction](https://github.com/kristinbranson/APT/wiki/Background-Subtraction)
 
 ## [CPR Training/Tracking on the Cluster](https://github.com/kristinbranson/APT/wiki/CPR-Tracking-on-the-Cluster)
