@@ -1,10 +1,11 @@
 ```
 <...load proj...>
-lObj.suspSetComputeFcn(@outlierSuspCompute);
+lObj.suspSetComputeFcn(@outlierSuspCompute); %Alternatively: lObj.suspSetComputeFcn(@outlierDiffLbls1Lbls2);
 lObj.suspComputeUI % prompts for z-score threshold, computes, brings up nav table
 ```
 
 * Example computation code in user/outlierSuspCompute.m. This function looks at 'labeledpos2' so the labels-of-interest should be imported via "Import Predicted Labels from Trk File..."
+* An alternative function can be run using lObj.suspSetComputeFcn(@outlierDiffLbls1Lbls2);  This lookds at the L2 distance between points in the labels field (.labeledpos) and those in the imported predictions field (.labeledpos2).  This is useful for finding where two different trackers differ in their estimate of position.
 * To navigate frames, select any row in the table. Single click should work, or use of up/down arrows. \<Enter\> also advances to next row.
 * When focus is on the NavTable, right/left arrows do not advance/back-up the movie frame, which is annoying to me anyway. Possible future todo.
 * The "suspPt" column notes what pt is over the threshold, and whether it is x/y or dx/dy. The point labels here are 1..10 instead of {1..5}x{view1,view2}. (Should be all view1 points, then all view2 points). Easy refinement in outlierSuspCompute.m if we want that.
