@@ -1,3 +1,5 @@
+## [Deep Tracking](https://github.com/kristinbranson/APT/wiki/Deep-Tracking)
+
 ## [Label Overlay Montage](https://github.com/kristinbranson/APT/wiki/Label-Overlay-Montage)
 
 ## [Background Subtraction](https://github.com/kristinbranson/APT/wiki/Background-Subtraction)
