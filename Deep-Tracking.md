@@ -1,11 +1,11 @@
-## Deep Tracking System Requirements
+### Deep Tracking System Requirements
 
-## PoseTF Setup
+### PoseTF Setup
 
-## Selecting a Deep Tracker
+### Selecting a Deep Tracker
 
-## Training
+### Training
 
-## Tracking
+### Tracking
 
-## Miscellany
+### Miscellany
