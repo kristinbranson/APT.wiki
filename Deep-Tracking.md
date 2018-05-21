@@ -1,6 +1,6 @@
 ### Deep Tracking System Requirements
 
-### PoseTF Setup
+### Setup (PoseTF)
 
 ### Selecting a Deep Tracker
 
