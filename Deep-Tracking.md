@@ -8,10 +8,14 @@ Tracking with deep learning (DL) requires Python, TensorFlow, and CUDA/cuDNN to 
 
 ### Setup (PoseTF)
 
+The poseTF code is available at https://github.com/mkabra/poseTF. Clone/download and add an entry to your <APT>/Manifest.txt:
+```
+posetf,/path/to/your/poseTF/checkout
+```
 
+### Trackers in Projects
 
-
-### Selecting a Deep Tracker
+All projects now contain all known/available trackers. Currently this is CPR and poseTF
 
 ### Training
 
