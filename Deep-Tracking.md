@@ -76,6 +76,7 @@ If an error occurs or the training monitor appears hung, the logfile (shown in t
 ptfObj = lObj.trackGetTracker('poseTF'); % poseTF tracker object
 ptfObj.bgTrnReset();
 ```
+(It doesn't seem bad to remember a jobID/PID and fire a bkill/kill. But how do we know that the job is having trouble without examining the log?)
 
 ### poseTF Tracking
 
