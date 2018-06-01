@@ -1,7 +1,7 @@
 ### Deep Tracking Run Configurations
 
 Tracking with deep learning (DL) requires Python, TensorFlow, and CUDA/cuDNN to take advantage of GPUs. Currently we support the following run configurations:
-1. User workstation runs MATLAB on Linux and has Singularity installed. DL runs on local machine in Singularity image.
+1. User workstation runs MATLAB on Linux and has Singularity installed. DL runs on local machine in pre-built Singularity image.
 2. (JRC, **current default**) User workstation runs MATLAB on Linux and has access to JRC login1/login2 to trigger bsub jobs via ssh. DL runs in a pre-built singularity image on the JRC GPU cluster. 
    * The user workstation must have ssh access to login1/login2 for job submission. Currently Host Key Verification is not disabled in ssh calls. If you have never sshed into login1/login2, do this once manually so that login1/login2 are locally recognized ssh hosts.
    * Hung/problematic jobs need to be manually managed via "bsub" (LSF) commands on login1/login2.
