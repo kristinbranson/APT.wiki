@@ -30,10 +30,6 @@ cprObj = lObj.trackGetTracker('cpr'); % CPR tracker object
 
 ### poseTF Project Prep
 
-**Overview**
-
-When APT Trains or Tracks with a DL tracker like poseTF, a system call is made and DL runs in a separate process. As the DL library refines a model or produces tracking output, a second background process, spawned in MATLAB using the Parallel Toolbox, monitors the filesystem for changes and updates APT.
-
 **poseTF Tracking Parameters**
 
 Setting tracking parameters is available under Track>Configure tracking parameters, as usual. This menu includes a parameter tree for all known trackers.
@@ -53,6 +49,12 @@ APT currently defaults to DL run configuration 2. above: DL is run using pre-bui
 xxx TODO
 
 ### poseTF Training
+
+<img src="https://github.com/kristinbranson/APT/blob/feature/deeptrack/doc/images/dltrnmon.png" width="400">
+
+**Overview**
+
+When APT Trains or Tracks with a DL tracker like poseTF, a system call is made and DL runs in a separate process. As the DL library refines a model or produces tracking output, a second background process, spawned in MATLAB using the Parallel Toolbox, monitors the filesystem for changes and updates APT.
 
 When Training, the training monitor shows a plot of training loss over iterations. A simple message is displayed at the commandline when training is complete.
 
