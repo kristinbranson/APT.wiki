@@ -5,7 +5,7 @@ Tracking with deep learning (DL) requires Python, TensorFlow, and CUDA/cuDNN to 
 2. (JRC, **current default**) User workstation runs MATLAB on Linux and has access to JRC login1/login2 to trigger bsub jobs via ssh. DL runs in a pre-built singularity image on the JRC GPU cluster. 
    * The user workstation must have ssh access to login1/login2 for job submission. Currently Host Key Verification is not disabled in ssh calls. If you have never sshed into login1/login2, do this once manually so that login1/login2 are locally recognized ssh hosts.
    * Hung/problematic jobs need to be manually managed via "bsub" (LSF) commands on login1/login2.
-3. (dev) User workstation runs MATLAB on Linux and has DL stack installed locally. DL runs on local machine in a virtual env.
+3. (dev) User workstation runs MATLAB on Linux and has DL stack installed locally. DL runs on local machine in a virtual env. (Bransonlab: at the moment only verman-ws1 has the necessary DL stack installed locally.)
 
 Tracking with DL requires the MATLAB>=R2017a and utilizes the Parallel Computing Toolbox.
 
