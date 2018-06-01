@@ -44,9 +44,28 @@ As with CPR tracking, parameter settings are saved with the tracker in its proje
 
 **Singularity BIND_PATH**
 
-APT currently defaults to DL run configuration 2. above: DL is run using pre-built singularity images. In order to access movies and trxfiles, singularity must be informed of filesystem locations it will need to mount within the container.
+APT currently defaults to DL Run Configuration 2. above: DL is run using pre-built singularity images. In order to access movies and trxfiles, singularity must be informed of filesystem locations it will need to mount within the container.
 
-xxx TODO
+At the moment, for ease of implementation, please **fully macroize the movie/trx files in your project** by replacing common "root" directories with project macros before running poseTF in Run Configuration 2. APT will add all macro-defined paths to the Singularity BIND_PATH, so that all movies and trxfiles will be accessible to DL within the Singularity container.
+
+For instance, if a project contains the following movies:
+```
+/path/to/exp1/trial1/movie.avi
+/path/to/exp1/trial2/movie.avi
+/otherpath/to/exp2/trial1/movie.avi
+/otherpath/to/exp2/trial2/movie.avi
+``` 
+
+then by macro-izing your project as follows
+```
+$exp1/trial1/movie.avi
+$exp1/trial2/movie.avi
+$exp2/trial1/movie.avi
+$exp2/trial2/movie.avi
+``` 
+then APT will know to add `/path/to/exp1` and `/otherpath/to/exp2` to BIND_PATH. Please see https://github.com/kristinbranson/APT/wiki/Path-Macros for information on macros.
+
+
 
 ### poseTF Training
 
