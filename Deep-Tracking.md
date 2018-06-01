@@ -9,7 +9,7 @@ Tracking with deep learning (DL) requires Python, TensorFlow, and CUDA/cuDNN to 
 
 Tracking with DL requires the MATLAB>=R2017a and the Parallel Computing Toolbox.
 
-### Setup (PoseTF)
+### Install (PoseTF)
 
 The poseTF code is available at https://github.com/mkabra/poseTF. Clone/download and add an entry to your <APT>/Manifest.txt:
 ```
@@ -40,7 +40,7 @@ Setting tracking parameters is available under Track>Configure tracking paramete
 
 * (todo) Number of channels can be inferred from the movie
 * CropX/Y. These are the pixel coordinates (0-based?) of the "upper-left" (smallest x, smallest y) corner of a rectangular ROI that will be cropped from the movie for processing by poseTF.
-  * The View 2, View 3 parameters are for multi-view projects and are disregarded for a single-view project.
+  * The View 2, View 3 parameters are for multi-view projects and can be disregarded for a single-view project.
 * CacheDir. This must be a full filesystem path accessible on both the user workstation as well as from wherever the DL backend is running (depending on the Run Configuration above). Trained model(s), logfiles, and various DL artifacts are stored within this CacheDir.
   * It may be useful to directly inspect the CacheDir for troubleshooting etc.
 
@@ -48,8 +48,11 @@ As with CPR tracking, parameter settings are saved with the tracker in its proje
 
 **Singularity BIND_PATH**
 
-By default, APT currently uses DL run configuration 2. above: DL is run using pre-built singularity images. In order to access movies and trxfiles, singularity must be informed of filesystem locations it will need to access
+APT currently defaults to DL run configuration 2. above: DL is run using pre-built singularity images. In order to access movies and trxfiles, singularity must be informed of filesystem locations it will need to mount within the container.
 
+xxx TODO
+
+### poseTF Training
 
 When Training, the training monitor shows a plot of training loss over iterations. A simple message is displayed at the commandline when training is complete.
 
@@ -62,10 +65,6 @@ Open Issues:
 * Currently there is no way to track with a trained model from an iteration prior to the latest/final trained model.
 
 
-
-
-
-
-### Tracking
+### poseTF Tracking
 
 ### Miscellany
