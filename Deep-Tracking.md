@@ -7,7 +7,7 @@ Tracking with deep learning (DL) requires Python, TensorFlow, and CUDA/cuDNN to 
    * Hung/problematic jobs need to be manually managed via "bsub" (LSF) commands on login1/login2.
 3. (dev) User workstation runs MATLAB on Linux and has DL stack installed locally. DL runs on local machine in a virtual env.
 
-Tracking with DL requires the MATLAB >=R2017a and the Parallel Computing Toolbox.
+Tracking with DL requires the MATLAB>=R2017a and the Parallel Computing Toolbox.
 
 ### Setup (PoseTF)
 
@@ -18,24 +18,37 @@ posetf,/path/to/your/poseTF/checkout
 
 ### Trackers in Projects
 
-All projects now contain one instance of all known/available trackers. Currently each APT project will come have one CPR and one poseTF tracker. Trackers can be live-switched under the Track> menu and retain state even when not selected. The Track and Train buttons, any visualized tracking results, and menu subitems under the Track> menu apply to the currently selected tracker. 
+All new projects will contain one instance each of all known/available trackers. Legacy projects are similarly updated to have one tracker of each known type. For now the implemented types are CPR and poseTF. Trackers can be live-switched under the Track> menu and retain state even when not selected. The Track and Train buttons, any visualized tracking results, and some menu subitems under the Track> menu apply to the currently selected tracker. 
 
-When saved, state for all trackers is saved and reloaded at project-load time.
+When saved, state for all trackers is saved and reloaded at project-load time. The saved project remembers which tracker was active at save-time and this tracker is restored.
 
-To access the tracker objects:
+To access tracker objects, use the .trackGetTracker methods as shown below. This is particularly useful for poseTF (and other DL backends), as these have more moving parts that may require manual supervision and/or debugging at times.
 ```
-ptfObj = lObj.trackGetTracker('poseTF'); % PoseTF tracker object
+ptfObj = lObj.trackGetTracker('poseTF'); % [oseTF tracker object
 cprObj = lObj.trackGetTracker('cpr'); % CPR tracker object
 ```
 
-### poseTF Training
+### poseTF Project Prep
 
 **Overview**
-When APT Trains or Tracks with a DL tracker like poseTF, a system call is made and DL runs in a separate process. As the DL library refines a model or produces tracking output, a second background process (spawned in MATLAB using the Parallel Toolbox) monitors the filesystem for changes and updates APT.
 
-**Project Prep**
-* CacheDir
-* By default, APT currently uses DL run configuration 2. above: DL is run using pre-built singularity images. In order to access movies and trxfiles, singularity must be informed of filesystem locations it will need to access
+When APT Trains or Tracks with a DL tracker like poseTF, a system call is made and DL runs in a separate process. As the DL library refines a model or produces tracking output, a second background process, spawned in MATLAB using the Parallel Toolbox, monitors the filesystem for changes and updates APT.
+
+**poseTF Tracking Parameters**
+
+Setting tracking parameters is available under Track>Configure tracking parameters, as usual. This menu includes a parameter tree for all known trackers.
+
+* (todo) Number of channels can be inferred from the movie
+* CropX/Y. These are the pixel coordinates (0-based?) of the "upper-left" (smallest x, smallest y) corner of a rectangular ROI that will be cropped from the movie for processing by poseTF.
+  * The View 2, View 3 parameters are for multi-view projects and are disregarded for a single-view project.
+* CacheDir. This must be a full filesystem path accessible on both the user workstation as well as from wherever the DL backend is running (depending on the Run Configuration above). Trained model(s), logfiles, and various DL artifacts are stored within this CacheDir.
+  * It may be useful to directly inspect the CacheDir for troubleshooting etc.
+
+As with CPR tracking, parameter settings are saved with the tracker in its project.
+
+**Singularity BIND_PATH**
+
+By default, APT currently uses DL run configuration 2. above: DL is run using pre-built singularity images. In order to access movies and trxfiles, singularity must be informed of filesystem locations it will need to access
 
 
 When Training, the training monitor shows a plot of training loss over iterations. A simple message is displayed at the commandline when training is complete.
