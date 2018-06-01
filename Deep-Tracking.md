@@ -52,18 +52,14 @@ For instance, if a project contains the following movies:
 ```
 /path/to/exp1/trial1/movie.avi
 /path/to/exp1/trial2/movie.avi
-/otherpath/to/exp2/trial1/movie.avi
-/otherpath/to/exp2/trial2/movie.avi
 ``` 
 
 then by macro-izing your project as follows
 ```
-$exp1/trial1/movie.avi
-$exp1/trial2/movie.avi
-$exp2/trial1/movie.avi
-$exp2/trial2/movie.avi
+$root/exp1/trial1/movie.avi
+$root/exp1/trial2/movie.avi
 ``` 
-then APT will know to add `/path/to/exp1` and `/otherpath/to/exp2` to BIND_PATH. Please see https://github.com/kristinbranson/APT/wiki/Path-Macros for information on macros.
+then APT will know to add `/path/to` to BIND_PATH. Please see https://github.com/kristinbranson/APT/wiki/Path-Macros for information on macros.
 
 
 
