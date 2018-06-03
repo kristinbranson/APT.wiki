@@ -90,8 +90,6 @@ ptfObj.bgTrkReset();
 ```
 
 Since DL Training and Tracking are entirely separate DL processes with separate monitoring processes, once Training has started, Tracking can be done at any time. If Training is not complete, the most recent trained model is used for tracking. Models are written/updated to disk at iteration intervals per the PoseTF>"Training data save steps" tracking parameter.
-
-(todo) At the moment, when a given movie is tracked more than once, only the latest results are shown in the UI. Results from all tracking runs exist on disk, but only the most recent runs are loaded into the UI.
  
 ### Open Issues
 * To see what system command would be used to spawn a training or tracking job without actually triggering the process, set the `ptfObj.dryRunOnly` flag to true.
