@@ -1,7 +1,7 @@
 ```
 <...load proj...>
-lObj.suspSetComputeFcn(@outlierSuspCompute); %Alternatively: lObj.suspSetComputeFcn(@outlierDiffLbls1Lbls2);
-lObj.suspComputeUI % prompts for z-score threshold, computes, brings up nav table
+apt.suspSetComputeFcn(@outlierSuspCompute); %Alternatively: apt.suspSetComputeFcn(@outlierDiffLbls1Lbls2);
+apt.suspComputeUI % prompts for z-score threshold, computes, brings up nav table
 ```
 
 * Example computation code in user/outlierSuspCompute.m. This function looks at 'labeledpos2' so the labels-of-interest should be imported via "Import Predicted Labels from Trk File..."
@@ -13,6 +13,6 @@ lObj.suspComputeUI % prompts for z-score threshold, computes, brings up nav tabl
 
 On Project Save/reLoad, run
 ```
-lObj.suspComputeUI
+apt.suspComputeUI
 ```
 to recompute and bring up the table again. Note also you can run suspComputeUI multiple times with different thresholds and keep all the tables up at the same time. Nav should work in theory.
