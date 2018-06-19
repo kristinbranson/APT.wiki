@@ -2,13 +2,13 @@
 
 APT faces two problems as relates to movie cropping.
 
-The first problem is that a user may acquire movies with different image sizes/resolutions. This would seem to be relatively uncommon for a given scientific experiment, but it has occurred during development. One can also imagine applications where videos from diverse sources are incorporated into a single project.
+The first problem is that a user may acquire movies with different image sizes/resolutions. This may be relatively uncommon for a given scientific experiment, but it has already occurred during development and testing. One can also imagine applications where videos from diverse sources are incorporated into a single project.
 
-CPR tracking can accept image stacks with varying sizes, with the implicit assumption that the target is positioned/sized similarly (in relative sense) within all all images. Other trackers, including Deep trackers, may require all images to be the same size.
+CPR tracking can accept image stacks with varying sizes, with the implicit assumption that the target is positioned/sized similarly (in relative sense) within all all images. Other trackers however, including Deep trackers, may require all images to be the same size.
 
 The second problem is that for some trackers, tracking performance can be degraded in scenarios where target positioning varies widely across movies. This can occur even if all the movies have the same image size. 
 
-Note that these issues arise only for projects without body-centered tracking (trx). When trx are available, images are currently cropped to a fixed size around the given trajectories.
+Note that these issues arise only for projects without body-centered tracking (trx). When trx are available, videos are currently cropped to a fixed size around the given trajectories.
 
 ### Movie Cropping in APT
 APT's Cropping functionality addresses these problems by letting the user specify a distinct rectangular ROI for every movie. For a single-view project, all ROIs must have the same size, ie (width,height); however they may be located anywhere that fits within the movie frame. Different movies need not have the same raw image size. Trackers only see the cropped movies, with suitably adjusted labels.
