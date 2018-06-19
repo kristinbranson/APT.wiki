@@ -24,11 +24,16 @@ Important points to remember:
 1. If a project has crops specified, then **every movie (and every view, in a multiview project) has a crop rectangle**. To navigate movies, use the MovieManager as usual, and set/check that the crops are as desired for every movie. 
 2. **All crops must have the same size**, but not necessarily the same location. If you set/adjust the crop size in one movie, then the crops in **all other movies** are resized accordingly. In multiview projects, this fixed crop size is per-view.
 
-When you are done adjusting your crops, click File>Crop Mode again to leave crop mode.
+When you are done adjusting your crops, click File>Crop Mode again to leave crop mode. After you navigate frames, APT will display only the cropped movies.
 
 Note that if your project has GT movies, they will also have crops, with sizes that match the other/regular movies. To set/adjust the crops for GT movies, navigate to them using the MovieManager as usual.
 
 ### Tracking with Crops
+
+Whenever cropping information is specified in a project, Training and Tracking operate only on cropped images. The raw images are never seen by tracking modules. The results should be exactly as if the raw movies had been cropped before adding them to APT.
+
+### Future 
+* Ability to re-use existing crops across multiple movies, either within a project or for tracking new movies.
 
 
 
