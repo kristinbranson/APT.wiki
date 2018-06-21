@@ -76,7 +76,7 @@ ptfObj.trnPrintLogs;
 
 APT is designed to detect many runtime errors that can occur with DeepLearning backends. If an error is detected, a diagnostic message will be displayed and the training monitor will be stopped. For the moment, in many cases the DL process spawned via bsub must be manually killed.
 
-If it is necessary to manually stop training, run the following, and manually kill the bsub process.
+If it is necessary to manually stop training, run the following, and manually kill the training bsub process.
 ```
 ptfObj.bgTrnReset;
 ```
@@ -86,7 +86,7 @@ ptfObj.bgTrnReset;
 
 Tracking with poseTF typically occurs quite quickly, unless a job is pending execution. Here there is no progress indication, but when tracking is complete a commandline message is displayed and tracking results appear in the UI as appropriate.
 
-As with Training, a system call is made and DL runs in a separate process; this DL process is itself monitored by a tracking monitor process that looks for tracking output in the filesystem. Again, APT attempts to detect runtime errors, and if an error is detected, in some cases a DL process must be manually killed. The following command checks on the state of the pending or more recent tracking job:
+As with Training, a system call is made and DL runs in a separate process; this DL process is itself monitored by a tracking monitor process that looks for tracking output in the filesystem. Again, APT attempts to detect runtime errors, and if an error is detected, in some cases a DL process must be manually killed. The following command checks on the state of the pending or most recent tracking job:
 
 ```
 ptfObj = lObj.trackGetTracker('poseTF'); % poseTF tracker object
@@ -95,7 +95,7 @@ ptfObj.trkPrintLogs;
 
 Since DL Training and Tracking are entirely separate DL processes with separate monitoring processes, once Training has started, Tracking can be done at any time. If Training is not complete, the most recent trained model is used for tracking. Models are written/updated to disk at iteration intervals per the PoseTF>"Training data save steps" tracking parameter.
  
-If it is necessary to manually stop tracking, run the following, and manually kill the bsub process.
+If it is necessary to manually stop tracking, run the following, and manually kill the tracking bsub process.
 ```
 ptfObj.bgTrnReset;
 ```
