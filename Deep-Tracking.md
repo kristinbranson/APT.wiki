@@ -34,7 +34,6 @@ cprObj = lObj.trackGetTracker('cpr'); % CPR tracker object
 
 Setting tracking parameters is available under Track>Configure tracking parameters, as usual. This menu includes a parameter tree for all known trackers.
 
-* (todo) Number of channels can be inferred from the movie
 * CropX/Y. These are the pixel coordinates (0-based?) of the "upper-left" (smallest x, smallest y) corner of a rectangular ROI that will be cropped from the movie for processing by poseTF.
   * The View 2, View 3 parameters are for multi-view projects and can be disregarded for a single-view project.
 * CacheDir. This must be a full filesystem path accessible on both the user workstation as well as from wherever the DL backend is running (depending on the Run Configuration above). Trained model(s), logfiles, and various DL artifacts are stored within this CacheDir.
@@ -68,30 +67,40 @@ then APT will know to add `/path/to` to BIND_PATH. Please see https://github.com
 
 When APT Trains or Tracks with a DL tracker like poseTF, a system call is made and DL runs in a separate process. As the DL library refines a model or produces tracking output, a second background process, spawned in MATLAB using the Parallel Toolbox, monitors the filesystem for changes and updates APT.
 
-When Training, the training monitor shows a plot of training loss over iterations. A simple message is displayed at the commandline when training is complete.
-
-If an error occurs or the training monitor appears hung, the logfile (shown in the raw ssh command displayed initially) should be examined for possible errors. At the moment, APT does not detect DL runtime errors. If an error occurs, the DL process must be killed manually, and the following should be run to reset the APT training monitor:
+When Training, the training monitor shows a plot of training loss over iterations. A simple message is displayed at the commandline when training is complete. While training is running, the following command displays the live logfile for the current training session. This logfile is in a raw format but can be useful for checking on the state of training.
 
 ```
 ptfObj = lObj.trackGetTracker('poseTF'); % poseTF tracker object
-ptfObj.bgTrnReset();
+ptfObj.trnPrintLogs;
 ```
-(It doesn't seem bad to remember a jobID/PID and fire a bkill/kill. But how do we know that the job is having trouble without examining the log?)
+
+APT is designed to detect many runtime errors that can occur with DeepLearning backends. If an error is detected, a diagnostic message will be displayed and the training monitor will be stopped. For the moment, in many cases the DL process spawned via bsub must be manually killed.
+
+If it is necessary to manually stop training, run the following, and manually kill the bsub process.
+```
+ptfObj.bgTrnReset;
+```
+
 
 ### poseTF Tracking
 
 Tracking with poseTF typically occurs quite quickly, unless a job is pending execution. Here there is no progress indication, but when tracking is complete a commandline message is displayed and tracking results appear in the UI as appropriate.
 
-As with Training, a system call is made and DL runs in a separate process; this DL process is itself monitored by a tracking monitor process that looks for tracking output in the filesystem. If a tracking job gets hung, it must be manually killed and the following should be run to reset the tracking monitor:
+As with Training, a system call is made and DL runs in a separate process; this DL process is itself monitored by a tracking monitor process that looks for tracking output in the filesystem. Again, APT attempts to detect runtime errors, and if an error is detected, in some cases a DL process must be manually killed. The following command checks on the state of the pending or more recent tracking job:
 
 ```
 ptfObj = lObj.trackGetTracker('poseTF'); % poseTF tracker object
-ptfObj.bgTrkReset();
+ptfObj.trkPrintLogs;
 ```
 
 Since DL Training and Tracking are entirely separate DL processes with separate monitoring processes, once Training has started, Tracking can be done at any time. If Training is not complete, the most recent trained model is used for tracking. Models are written/updated to disk at iteration intervals per the PoseTF>"Training data save steps" tracking parameter.
  
-### Open Issues
+If it is necessary to manually stop tracking, run the following, and manually kill the bsub process.
+```
+ptfObj.bgTrnReset;
+```
+
+### Notes and Open Issues
 * To see what system command would be used to spawn a training or tracking job without actually triggering the process, set the `ptfObj.dryRunOnly` flag to true.
 * Currently there is no way to stop an in-progress train except by manually killing the background process.
 * Currently there is no way to track with a trained model from an iteration prior to the latest/final trained model.
