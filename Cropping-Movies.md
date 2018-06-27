@@ -28,6 +28,11 @@ When you are done adjusting your crops, click File>Crop Mode again to leave crop
 
 Note that if your project has GT movies, they will also have crops, with sizes that match the other/regular movies. To set/adjust the crops for GT movies, navigate to them using the MovieManager as usual.
 
+For a fun sanity check on your crops, run the following:
+```
+lObj.cropMontage
+```
+
 ### Tracking with Crops
 
 Whenever cropping information is specified in a project, Training and Tracking operate only on cropped images. The raw images are never seen by tracking modules. The results should be exactly as if the raw movies had been cropped before adding them to APT.
