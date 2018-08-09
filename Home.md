@@ -1,3 +1,5 @@
+## [Introduction to APT](https://kristinbranson.github.io/APT/)
+
 ## [Deep Tracking](https://github.com/kristinbranson/APT/wiki/Deep-Tracking)
 
 ## [Cropping Movies](https://github.com/kristinbranson/APT/wiki/Cropping-Movies)
@@ -11,8 +13,6 @@
 ## [Neighbor Masking](https://github.com/kristinbranson/APT/wiki/Neighbor-Masking)
 
 ## [CPR Trajectory Smoothing, Replicate Pruning](https://github.com/kristinbranson/APT/wiki/CPR-Trajectory-Smoothing,-Replicate-Pruning)
-
-## [General Documentation](https://kristinbranson.github.io/APT/)
 
 ## [Suspicious Outliers](https://github.com/kristinbranson/APT/wiki/Suspicious-Outliers-20171127)
 
