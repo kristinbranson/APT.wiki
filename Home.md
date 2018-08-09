@@ -12,7 +12,7 @@
 
 ## [CPR Trajectory Smoothing, Replicate Pruning](https://github.com/kristinbranson/APT/wiki/CPR-Trajectory-Smoothing,-Replicate-Pruning)
 
-## [Documentation](https://kristinbranson.github.io/APT/)
+## [General Documentation](https://kristinbranson.github.io/APT/)
 
 ## [Suspicious Outliers](https://github.com/kristinbranson/APT/wiki/Suspicious-Outliers-20171127)
 
