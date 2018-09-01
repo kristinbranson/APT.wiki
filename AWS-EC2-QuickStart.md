@@ -33,6 +33,7 @@
 ```
 
 * Create a security group: The security group defines the basic firewall for the instance that will be launched using the CLI. Below we create a security group “apt_dl” which allows instances to accept ssh connections from any IP address. 
+**Important:** Currently you must name your security group "apt_dl" as APT will expect this naming!
 ```
 $ aws ec2 create-security-group --group-name apt_dl --description "Basic security group for APT deep learning"
 {
