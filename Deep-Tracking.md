@@ -1,4 +1,4 @@
-### Deep Tracking Run Configurations
+## Deep Tracking Run Configurations
 
 Tracking with deep learning (DL) requires Python, TensorFlow, and CUDA/cuDNN to take advantage of GPUs. Currently we support the following run configurations:
 
@@ -11,7 +11,7 @@ Tracking with deep learning (DL) requires Python, TensorFlow, and CUDA/cuDNN to 
 
 Tracking with DL requires the MATLAB>=R2017a and utilizes the Parallel Computing Toolbox.
 
-### Trackers in Projects
+## Trackers in Projects
 
 All new projects will contain one instance each of all known/available trackers. Legacy projects are similarly updated to have one tracker of each known type. For now the implemented types are CPR and poseTF. Trackers can be live-switched under the Track> menu and retain state even when not selected. The Track and Train buttons, any visualized tracking results, and some menu subitems under the Track> menu apply to the currently selected tracker. 
 
@@ -23,7 +23,7 @@ ptfObj = lObj.trackGetTracker('poseTF'); % poseTF tracker object
 cprObj = lObj.trackGetTracker('cpr'); % CPR tracker object
 ```
 
-### poseTF Project Prep
+## poseTF Project Prep
 
 **poseTF Tracking Parameters**
 
@@ -54,7 +54,7 @@ $root/exp1/trial2/movie.avi
 ``` 
 then APT will know to add `/path/to` to BIND_PATH. Please see https://github.com/kristinbranson/APT/wiki/Path-Macros for information on macros.
 
-### poseTF Training
+## poseTF Training
 
 <img src="https://github.com/kristinbranson/APT/blob/feature/deeptrack/doc/images/dltrnmon.png" width="400">
 
@@ -75,7 +75,7 @@ ptfObj.bgTrnReset;
 ```
 
 
-### poseTF Tracking
+## poseTF Tracking
 
 Tracking with poseTF typically occurs quite quickly, unless a job is pending execution. Here there is no progress indication, but when tracking is complete a commandline message is displayed and tracking results appear in the UI as appropriate.
 
@@ -93,7 +93,7 @@ If it is necessary to manually stop tracking, run the following, and manually ki
 ptfObj.bgTrnReset;
 ```
 
-### Notes and Open Issues
+## Notes and Open Issues
 * To see what system command would be used to spawn a training or tracking job without actually triggering the process, set the `ptfObj.dryRunOnly` flag to true.
 * Currently there is no way to stop an in-progress train except by manually killing the background process.
 * Currently there is no way to track with a trained model from an iteration prior to the latest/final trained model.
