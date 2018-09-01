@@ -54,9 +54,12 @@ $root/exp1/trial2/movie.avi
 ``` 
 then APT will know to add `/path/to` to BIND_PATH. Please see https://github.com/kristinbranson/APT/wiki/Path-Macros for information on macros.
 
-**(AWS run configuration) Telling APT about your AWS EC2**
+**(AWS run configuration) Connecting APT with your AWS account**
 
-'
+This section assumes you have already created an AWS account, created Access Keys, installed and configured the AWS CLI, and performed these and all other steps in [AWS EC2 Quickstart](https://github.com/kristinbranson/APT/wiki/AWS-EC2-QuickStart).
+
+The AWS EC2 QuickStart procedure 
+* 
 
 ## poseTF Training
 
