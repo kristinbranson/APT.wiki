@@ -15,13 +15,13 @@ You can think of an EC2 instance (as configured below) as a computer with a GPU 
 
 **Using AWS with APT**
 
-Since STOPPED instances are inexpensive, APT is currently designed around the idea that you will create an EC2 instance and "leave it up" for a stretch of time (eg weeks, maybe even a month or two) while you do a bunch of work for a project. During this time, you can iteratively label, train, and track within APT over multiple sessions. Between active working sessions, your instance is STOPPED, and all APT state including trained models and movies/trxfiles to be tracked is preserved. After a time, you will reach a stopping point for the project, and you can instruct APT to download your trained models to your local workstation. When the download is complete, you can terminate the EC2 instance.
+Since STOPPED instances are inexpensive, APT is currently designed around the idea that you will create an EC2 instance and "leave it up" for a stretch of time (eg weeks, maybe even a month or two) while you do a bunch of work for a project. During this time, you can iteratively label, train, and track within APT over multiple sessions. Between active working sessions, your instance is STOPPED, and all APT state including trained models and movies/trxfiles to be tracked is preserved. After a time, you will reach a stopping point for the project, and you can instruct APT to download your trained models to your local workstation. (Tracking results are currently downloaded immediately after each tracking session.) When the download is complete, you can terminate the EC2 instance.
 
-APT will try to automate starting/stopping your instance, starting/stopping training and tracking processes, and so on. However, it is inevitable that APT will at times become "disconnected" from what is happening in the cloud. At these times, manually managing the EC2 instance by eg ssh-ing into the instance and killing processes, or manually stopping an instance via the AWS dashboard will be necessary. 
+APT automates starting/stopping your instance (*ultimately; see below), starting/stopping training and tracking processes, and so on. However, it is inevitable that APT will at times become "disconnected" from what is happening in the cloud. At these times, manually managing the EC2 instance by eg ssh-ing into the instance and killing processes, or manually stopping an instance via the AWS dashboard will be necessary. 
 
 Be proactive and check on your instance!
 
-**TODO:** Currently starting/stopping instances is still the user's responsibility, but this could be handled by APT without much trouble.
+**(*) TODO:** Currently starting/stopping instances is still the user's responsibility, but it appears this could be handled by APT without much trouble.
 
 ## EC2 Setup
 
@@ -74,7 +74,7 @@ Once the limits on the number of instances is increased, check that you can laun
 Depending on your platform, APT also requires some utilities in order to communicate with EC2. 
 
 * Windows
-  * ssh and scp. A version of these utilities is distributed with a typical Windows Git installation at `c:\Program Files\Git\usr\bin\ssh.exe` and `...\scp.exe`. Currently these locations are **hardcoded** so these utilities must live precisely in those locations! 
+  * ssh and scp. A version of these utilities is distributed with a typical Windows Git installation at `c:\Program Files\Git\usr\bin\ssh.exe` and `...\scp.exe`. Currently these paths are **hardcoded** so these utilities must live precisely in those locations! 
   * (future) For ssh and scp, just go with what's on the PATH.
   * (future) maybe support rsync 
   * The utility `certUtil.exe` is used to compute hashes over files. This should be present in standard Windows installs. To confirm, open a cmd window (terminal) in Windows and type `where certUtil`.
