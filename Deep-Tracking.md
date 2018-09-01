@@ -54,6 +54,10 @@ $root/exp1/trial2/movie.avi
 ``` 
 then APT will know to add `/path/to` to BIND_PATH. Please see https://github.com/kristinbranson/APT/wiki/Path-Macros for information on macros.
 
+**(AWS run configuration) Telling APT about your AWS EC2**
+
+'
+
 ## poseTF Training
 
 <img src="https://github.com/kristinbranson/APT/blob/feature/deeptrack/doc/images/dltrnmon.png" width="400">
