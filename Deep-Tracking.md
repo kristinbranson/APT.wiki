@@ -11,13 +11,6 @@ Tracking with deep learning (DL) requires Python, TensorFlow, and CUDA/cuDNN to 
 
 Tracking with DL requires the MATLAB>=R2017a and utilizes the Parallel Computing Toolbox.
 
-### Install (PoseTF)
-
-The poseTF code is available at https://github.com/mkabra/poseTF. Clone/download and add an entry to your <APT>/Manifest.txt:
-```
-posetf,/path/to/your/poseTF/checkout
-```
-
 ### Trackers in Projects
 
 All new projects will contain one instance each of all known/available trackers. Legacy projects are similarly updated to have one tracker of each known type. For now the implemented types are CPR and poseTF. Trackers can be live-switched under the Track> menu and retain state even when not selected. The Track and Train buttons, any visualized tracking results, and some menu subitems under the Track> menu apply to the currently selected tracker. 
