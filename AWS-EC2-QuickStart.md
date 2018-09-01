@@ -10,16 +10,18 @@ You can think of an EC2 instance (as configured below) as a computer with a GPU 
 * A (public) IP address so you can ssh into it, examine its processes and filesystem contents
 * A state that is either "RUNNING", "STOPPED", or "TERMINATED"
   * If the state is RUNNING, your instance is either actively computing or ready to do so. You are paying about $1/hour.
-  * A state of STOPPED is analogous to having your desktop workstation in "hibernation" or "sleep" mode. No computations are being carried out, but any previous computations (trained models) etc are saved in the remote filesystem. You are paying a very low price based on how much disk storage ("EBS" storage in AWS-speak) you have allocated for your instance. For 50GB of storage, you are paying $5/month.
+  * A state of STOPPED is analogous to having your desktop workstation in "hibernation" or "sleep" mode. No computations are being carried out, but any previous computations (trained models) etc are saved in the remote filesystem. You are paying a very low price based on the amount of disk storage ("EBS" storage in AWS-speak) that has been allocated for your instance. For 50GB of storage (the current default), you are paying $5/month.
   * A state of TERMINATED means your that instance has ceased to exist and returned to the ephemeral protoplasm of the cloud! Any and all state is destroyed at termination, so before you terminate an instance, make sure you tell APT to download all your trained models. As you might guess, terminated instances do not cost anything.
 
 **Using AWS with APT**
 
 Since STOPPED instances are inexpensive, APT is currently designed around the idea that you will create an EC2 instance and "leave it up" for a stretch of time (eg weeks, maybe even a month or two) while you do a bunch of work for a project. During this time, you can iteratively label, train, and track within APT over multiple sessions. Between active working sessions, your instance is STOPPED, and all APT state including trained models and movies/trxfiles to be tracked is preserved. After a time, you will reach a stopping point for the project, and you can instruct APT to download your trained models to your local workstation. When the download is complete, you can terminate the EC2 instance.
 
-APT tries to automate starting/stopping your instance, starting/stopping training and tracking processes, and so on. However, it is inevitable that APT will at times become "disconnected" from what is happening in the cloud. At these times, manually managing the EC2 instance by eg ssh-ing into the instance and killing processes, or manually stopping an instance via the AWS dashboard will be necessary. 
+APT will try to automate starting/stopping your instance, starting/stopping training and tracking processes, and so on. However, it is inevitable that APT will at times become "disconnected" from what is happening in the cloud. At these times, manually managing the EC2 instance by eg ssh-ing into the instance and killing processes, or manually stopping an instance via the AWS dashboard will be necessary. 
 
 Be proactive and check on your instance!
+
+**TODO:** Currently starting/stopping instances is still the user's responsibility, but this could be handled by APT without much trouble.
 
 ## EC2 Setup
 
