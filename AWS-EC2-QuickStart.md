@@ -1,4 +1,25 @@
+### Overview
 
+The steps below will guide you through setting up and configuring AWS EC2 for use with APT. After you are done with the setup, APT will be able to perform Deep Learning training and inference/tracking in the cloud.
+
+**EC2 instances**
+You can think of an EC2 instance (as configured below) as a computer with a GPU in the cloud that is under your control. It is your "GPU backend in the cloud". An instance has:
+
+* An "instance ID", which uniquely identifies it
+* A (public) IP address so you can ssh into it, examine its processes and filesystem contents
+* A state that is either "RUNNING", "STOPPED", or "TERMINATED"
+  * If the state is RUNNING, your instance is either actively computing or ready to do so. You are paying about $1/hour.
+  * A state of STOPPED is analogous to having your desktop workstation in "hibernation" or "sleep" mode. No computations are being carried out, but any previous computations (trained models) etc are saved in the filesystem. You are paying a very low price based on how much disk storage ("EBS" storage in AWS-speak) you have allocated for your instance. For 50GB of storage, you are paying $5/month.
+  * A state of TERMINATED means your that instance has ceased to exist and gone back to the ephemeral protoplasm of the cloud! Any and all state is destroyed at termination, so before you terminate an instance, make sure you tell APT to download all your trained models. Terminated instances do not cost anything.
+
+**APT+AWS overall workflow**
+Since STOPPED instances are inexpensive, APT is currently designed around the idea that you will create an EC2 instance and "leave it up" for a stretch of time (eg weeks, maybe even a month or two) while you do a bunch of work for a project. During this time, you can iteratively label, train, and track within APT. Between active working sessions, your instance is STOPPED and any/all APT state including trained models, any movies/trxfiles that are tracked, and so on is preserved. After a time, you will reach a stopping point for the project. At that time, you can instruct APT to download your trained models to your local workstation. When the download is complete, you can terminate the EC2 instance.
+
+APT tries to automate starting/stopping your instance, starting/stopping training and tracking processes and so on. However, it is inevitable that APT will from time to time become "disconnected" from what is happening in the cloud. At these times, manually managing the EC2 instance by eg ssh-ing into the instance and killing processes, or manually stopping an instance via the AWS dashboard will be necessary. 
+
+Be proactive and check on your instance! 
+
+### EC2 Setup
 
 * Create an AWS account and set up the payment system. This is the root account for AWS.
 
