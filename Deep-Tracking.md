@@ -125,11 +125,11 @@ ptfObj = lObj.trackGetTracker('poseTF'); % poseTF tracker object
 ptfObj.trkPrintLogs;
 ```
 
-Since DL Training and Tracking are entirely separate DL processes with separate monitoring processes, once Training has started, Tracking can be done at any time. If Training is not complete, the most recent trained model is used for tracking. Models are written/updated to disk at iteration intervals per the PoseTF>"Training data save steps" tracking parameter.
+Since DL Training and Tracking are entirely separate DL processes with separate monitoring processes, once Training has started, Tracking can be done at any time. (**Note:** this is currently not true when using AWS as the backend, since it might require multiple EC2 instances. Currently, when using AWS, at most a single training or tracking session can be running for a given APT session at one time.) If Training is not complete, the most recent trained model is used for tracking. Models are written/updated to disk at iteration intervals per the PoseTF>"Training data save steps" tracking parameter.
  
 If it is necessary to manually stop tracking, run the following, and manually kill the tracking bsub process.
 ```
-ptfObj.bgTrnReset;
+ptfObj.bgTrkReset;
 ```
 
 ## Notes and Open Issues
