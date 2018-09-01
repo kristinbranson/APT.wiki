@@ -54,12 +54,44 @@ $root/exp1/trial2/movie.avi
 ``` 
 then APT will know to add `/path/to` to BIND_PATH. Please see https://github.com/kristinbranson/APT/wiki/Path-Macros for information on macros.
 
-**(AWS run configuration) Connecting APT with your AWS account**
+**(AWS run configuration) Connecting APT with AWS**
 
 This section assumes you have already created an AWS account, created Access Keys, installed and configured the AWS CLI, and performed these and all other steps in [AWS EC2 Quickstart](https://github.com/kristinbranson/APT/wiki/AWS-EC2-QuickStart).
 
-The AWS EC2 QuickStart procedure 
-* 
+To start and communicate with EC2 instances, [AWS EC2 Quickstart](https://github.com/kristinbranson/APT/wiki/AWS-EC2-QuickStart) had you create an ssh Key Pair. You will need the name of this Key Pair, as well as the full path to the .pem file stored on your local workstation. The .pem file contains the private key for the key pair.
+
+**If you have not started any EC2 instances**, you can do so now in MATLAB:
+```
+% keyName is the name of your key pair in a char/string
+% pemFile is the full local path of your .pem file
+aws = AWSec2(keyName,pemFile);
+
+% If this returns true, you are now spinning up an EC2 instance
+tfsucc = aws.launchInstance() 
+```
+
+**Alternatively, you may have an existing EC2 instance**, which you can inspect via the EC2 Console. If your instance is **Stopped**, select Instance State>Start to Start the instance and change its state to **Running**. The EC2 Console also lists the instanceID for your running instance. 
+
+In MATLAB run the following:
+```
+% keyName is the name of your key pair in a char/string
+% pemFile is the full local path of your .pem file
+aws = AWSec2(keyName,pemFile);
+
+aws.instanceID = instanceID;
+
+% If this returns true, you are now spinning up an EC2 instance
+aws.inspectInstance();
+```
+
+OK, your EC2 instance is running and in MATLAB you now have an `aws` handle object representing this instance. To connect APT with EC2:
+```
+ptfObj = lObj.trackGetTracker('poseTF'); % poseTF tracker object
+ptfObj.setBackend('aws');
+ptfObj.setAWSEC2(aws);
+```
+
+You are now ready to train and track with DL on EC2!
 
 ## poseTF Training
 
