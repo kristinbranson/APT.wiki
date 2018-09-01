@@ -19,7 +19,7 @@ Since STOPPED instances are inexpensive, APT is currently designed around the id
 
 APT tries to automate starting/stopping your instance, starting/stopping training and tracking processes, and so on. However, it is inevitable that APT will at times become "disconnected" from what is happening in the cloud. At these times, manually managing the EC2 instance by eg ssh-ing into the instance and killing processes, or manually stopping an instance via the AWS dashboard will be necessary. 
 
-Be proactive and check on your instance it needs your care and attention! 
+Be proactive and check on your instance!
 
 ### EC2 Setup
 
