@@ -29,15 +29,13 @@ cprObj = lObj.trackGetTracker('cpr'); % CPR tracker object
 
 Setting tracking parameters is available under Track>Configure tracking parameters, as usual. This menu includes a parameter tree for all known trackers.
 
-* CropX/Y. These are the pixel coordinates (0-based?) of the "upper-left" (smallest x, smallest y) corner of a rectangular ROI that will be cropped from the movie for processing by poseTF.
-  * The View 2, View 3 parameters are for multi-view projects and can be disregarded for a single-view project.
 * CacheDir. This must be a full filesystem path accessible on both the user workstation as well as from wherever the DL backend is running (depending on the Run Configuration above). Trained model(s), logfiles, and various DL artifacts are stored within this CacheDir.
   * It may be useful to directly inspect the CacheDir for troubleshooting etc.
 * Scale, BatchSize. (todo) Mayank are there any heuristics or guidelines here for preventing OOM errors or similar.
 
 As with all APT trackers, parameter settings are saved with the tracker in its project.
 
-**Singularity BIND_PATH**
+**(JRC Cluster run configuration) Singularity BIND_PATH**
 
 APT currently defaults to DL Run Configuration 2. above: DL is run using pre-built singularity images. In order to access movies and trxfiles, singularity must be informed of filesystem locations it will need to mount within the container.
 
