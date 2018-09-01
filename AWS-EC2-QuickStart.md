@@ -67,14 +67,14 @@ $ aws ec2 authorize-security-group-ingress --group-name apt_dl --protocol tcp --
 
 Once the limits on the number of instances is increased, check that you can launch and ssh into an instance using the EC2 console. For this, use the Launch Instance button on your EC2 console page. For testing, use the Ubuntu AMI, p2.xlarge instance type and the ssh key pair that you generated earlier. After launching, go to the EC2 console and use the Instances option to see the information about your instances. If you select the recently launched instance in the table, you’ll see all the information regarding this instance in particular its Public DNS name as well as its IP address. Use the IP address to ssh into the machine using “ssh -i ~/.ssh/key_pair ubuntu@IPaddress”. Once you are done with ssh and ready to kill the instance, use the Actions button at the top of the instances page, to Terminate the machine from the Instance State menu. 
 
-## Other APT Requirements
+## Other APT System Requirements
 
 Depending on your platform, APT also requires some utilities in order to communicate with EC2. 
 
 * Windows
- * ssh and scp. A version of these utilities is distributed with a typical Windows Git installation at `c:\Program Files\Git\usr\bin\ssh.exe and ...\scp.exe`. Currently these locations are **hardcoded** so these utilities must be located precisely there! 
- * (future) For ssh and scp, just go with what's on the PATH.
- * (future) maybe support rsync 
- * The utility `certUtil.exe` is used to compute hashes over files. This should be distributed with standard Windows installs. To confirm, open a cmd window (terminal) in Windows and type `where certUtil`.
+  * ssh and scp. A version of these utilities is distributed with a typical Windows Git installation at `c:\Program Files\Git\usr\bin\ssh.exe` and `...\scp.exe`. Currently these locations are **hardcoded** so these utilities must live precisely in those locations! 
+  * (future) For ssh and scp, just go with what's on the PATH.
+  * (future) maybe support rsync 
+  * The utility `certUtil.exe` is used to compute hashes over files. This should be present in standard Windows installs. To confirm, open a cmd window (terminal) in Windows and type `where certUtil`.
 
 
