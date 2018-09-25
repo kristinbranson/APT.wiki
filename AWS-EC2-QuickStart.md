@@ -66,8 +66,9 @@ $ aws ec2 create-security-group --group-name apt_dl --description "Basic securit
 }
 $ aws ec2 authorize-security-group-ingress --group-name apt_dl --protocol tcp --port 22 --cidr 0.0.0.0/0
 ```
+You do not need to do this if another user on your account has already created this security group. 
 
-Once the limits on the number of instances is increased, check that you can launch and ssh into an instance using the EC2 console. For this, use the Launch Instance button on your EC2 console page. For testing, use the Ubuntu AMI, p2.xlarge instance type and the ssh key pair that you generated earlier. After launching, go to the EC2 console and use the Instances option to see the information about your instances. If you select the recently launched instance in the table, you’ll see all the information regarding this instance in particular its Public DNS name as well as its IP address. Use the IP address to ssh into the machine using “ssh -i ~/.ssh/key_pair ubuntu@IPaddress”. Once you are done with ssh and ready to kill the instance, use the Actions button at the top of the instances page, to Terminate the machine from the Instance State menu. 
+Once the limits on the number of instances is increased, check that you can launch and ssh into an instance using the EC2 console. For this, use the **Launch Instance** button on your EC2 console page (https://console.aws.amazon.com/ec2). For testing, use the **Ubuntu AMI, p2.xlarge** instance type and the ssh key pair that you generated earlier. After launching, go to the EC2 console and use the Instances option to see the information about your instances. If you select the recently launched instance in the table, you’ll see all the information regarding this instance in particular its Public DNS name as well as its IP address. Use the IP address to ssh into the machine using “ssh -i ~/.ssh/key_pair ubuntu@IPaddress”. Once you are done with ssh and ready to kill the instance, use the Actions button at the top of the instances page, to Terminate the machine from the Instance State menu. 
 
 ## Other APT System Requirements
 
