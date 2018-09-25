@@ -68,7 +68,11 @@ $ aws ec2 authorize-security-group-ingress --group-name apt_dl --protocol tcp --
 ```
 You do not need to do this if another user on your account has already created this security group. 
 
-Once the limits on the number of instances is increased, check that you can launch and ssh into an instance using the EC2 console. For this, use the **Launch Instance** button on your EC2 console page (https://console.aws.amazon.com/ec2). For testing, use the **Ubuntu AMI, p2.xlarge** instance type and the ssh key pair that you generated earlier. After launching, go to the EC2 console and use the Instances option to see the information about your instances. If you select the recently launched instance in the table, you’ll see all the information regarding this instance in particular its Public DNS name as well as its IP address. Use the IP address to ssh into the machine using “ssh -i ~/.ssh/key_pair ubuntu@IPaddress”. Once you are done with ssh and ready to kill the instance, use the Actions button at the top of the instances page, to Terminate the machine from the Instance State menu. 
+* Once the limits on the number of instances is increased, check that you can launch and ssh into an instance using the EC2 console. Use the **Launch Instance** button on your EC2 console page (https://console.aws.amazon.com/ec2). Select the AMI AMI-APT (ami-0168f57fb900185e1) that we created. You can find this by searching for **0168f57fb900185e1** within **Community AMIs**. Next, select **p2.xlarge** as the instance type. Then click **Review and launch**. It will then prompt you for a key pair. Select the ssh key pair you created or uploaded previously. 
+
+After launching, go to the EC2 console and use the Instances option to see the information about your instances. If you select the recently launched instance in the table, you’ll see all the information regarding this instance in particular its IP address (**IPv4 Public IP**). Use the IP address to ssh into the machine using “ssh -i ~/.ssh/<key_pair.pem> ubuntu@<IPaddress>”. Replace <key_pair.pem> with the ssh key pair you created and downloaded previously. If instead you imported an existing key into Amazon, you can replace this with your private key file. 
+
+* Once you are done with ssh and ready to kill the instance, use the Actions button at the top of the instances page, to Terminate the machine from the Instance State menu. 
 
 ## Other APT System Requirements
 
