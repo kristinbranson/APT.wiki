@@ -25,7 +25,7 @@ Be proactive and check on your instance!
 
 ## EC2 Setup
 
-* Create an AWS account and set up the payment system. This is the root account for AWS.
+* Create an AWS account and set up the payment system. This is the root account for AWS. You can create an account here https://aws.amazon.com/. 
 
 * Create an AWS user (or users) from within the root account. (https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html#id_users_create_console). 
 
