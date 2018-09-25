@@ -32,7 +32,7 @@ Be proactive and check on your instance!
 First, choose a User name and set the **Access type** to **Programmatic Access**.
 ![Add user: User name and access type](https://github.com/kristinbranson/APT/raw/feature/deeptrack/docs/aws_setup_screenshots/Add%20user%201%20Screenshot%20from%202018-09-25%2013:45:06.png)
 
-To Set permissions, select **Attach existing policies directly**, and add **Administrator Access** and **IAMUserChangePassword** permissions. 
+To set permissions, select **Attach existing policies directly**, and add **Administrator Access** and **IAMUserChangePassword** permissions. 
 ![](https://github.com/kristinbranson/APT/raw/feature/deeptrack/docs/aws_setup_screenshots/Add%20user%203%20Screenshot%20from%202018-09-25%2013:49:25.png)
 
 * Login to the AWS user account using the console.
