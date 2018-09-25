@@ -27,7 +27,8 @@ Be proactive and check on your instance!
 
 * Create an AWS account and set up the payment system. This is the root account for AWS. You can create an account here https://aws.amazon.com/. 
 
-* Create an AWS user (or users) from within the root account. (https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html#id_users_create_console). 
+* Create an AWS user (or users) from within the root account. (https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html#id_users_create_console). First, choose a User name and set the **Access type** to **Programmatic Access**.
+![Add user: User name and access type](https://github.com/kristinbranson/APT/raw/feature/deeptrack/docs/aws_setup_screenshots/Add%20user%201%20Screenshot%20from%202018-09-25%2013:45:06.png)
 
 * Login to the AWS user account using the console.
 
