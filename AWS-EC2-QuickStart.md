@@ -30,17 +30,17 @@ Be proactive and check on your instance!
 * Create an AWS user (or users) from within the root account. (https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html#id_users_create_console). 
 
 First, choose a User name and set the **Access type** to **Programmatic Access**.
-![Add user: User name and access type](https://github.com/kristinbranson/APT/raw/feature/deeptrack/docs/aws_setup_screenshots/Add%20user%201%20Screenshot%20from%202018-09-25%2013:45:06.png)
+![Add user: User name and access type](https://github.com/kristinbranson/APT/raw/feature/deeptrack/docs/aws_setup_screenshots/Add%20user%201%20Screenshot%20from%202018-09-25%2013_45_06.png)
 
 To set permissions, select **Attach existing policies directly**, and add **Administrator Access** and **IAMUserChangePassword** permissions. 
-![](https://github.com/kristinbranson/APT/raw/feature/deeptrack/docs/aws_setup_screenshots/Add%20user%203%20Screenshot%20from%202018-09-25%2013:49:25.png)
+![](https://github.com/kristinbranson/APT/raw/feature/deeptrack/docs/aws_setup_screenshots/Add%20user%203%20Screenshot%20from%202018-09-25%2013_49_25.png)
 
 * Login to the AWS user account using the console.
 
 * Create Access Keys: To create a new Access Key pair for an IAM user, open the IAM console (https://console.aws.amazon.com/iam) or look for IAM under Services - Security, Identity & Compliance on your console home page). Click **Users** in the **Details** pane, click the appropriate IAM user, and then click **Create Access Key** on the **Security Credentials** tab. 
-![](https://github.com/kristinbranson/APT/raw/feature/deeptrack/docs/aws_setup_screenshots/Access%20Keys%202%20Screenshot%20from%202018-09-25%2013:54:35.png)
+![](https://github.com/kristinbranson/APT/raw/feature/deeptrack/docs/aws_setup_screenshots/Access%20Keys%202%20Screenshot%20from%202018-09-25%2013_54_35.png)
 You can save the access keys anywhere (I save it in my .ssh folder). 
-![](https://github.com/kristinbranson/APT/blob/feature/deeptrack/docs/aws_setup_screenshots/Access%20Keys%203%20Screenshot%20from%202018-09-25%2013:57:07.png)
+![](https://github.com/kristinbranson/APT/blob/feature/deeptrack/docs/aws_setup_screenshots/Access%20Keys%203%20Screenshot%20from%202018-09-25%2013_57_07.png)
 Access keys are sort of pair of login and password that are required to start an instance.
   * On Linux, change the permission to read only using “chmod 400 path/to/access_key.csv”
   * On Windows, ...
@@ -52,7 +52,7 @@ Access keys are sort of pair of login and password that are required to start an
 * Install the AWS CLI (https://docs.aws.amazon.com/cli/latest/userguide/installing.html). 
 
 * Configure the AWS CLI (https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html#cli-quick-configuration). This is where you’ll need to enter the Access Keys. (For JRC users, the default region is us-east-1, Northern Virginia). Chose the default output format as json.
-![](https://github.com/kristinbranson/APT/raw/feature/deeptrack/docs/aws_setup_screenshots/Configure%20AWS%20CLI%20Screenshot%20from%202018-09-25%2014:40:17.png)
+![](https://github.com/kristinbranson/APT/raw/feature/deeptrack/docs/aws_setup_screenshots/Configure%20AWS%20CLI%20Screenshot%20from%202018-09-25%2014_40_17.png)
 
 * Check your CLI setup using “aws ec2 describe-regions --output table”. The output should be:
 ```
@@ -84,13 +84,13 @@ You do not need to do this if another user on your account has already created t
 Use the **Launch Instance** button on your EC2 console page (https://console.aws.amazon.com/ec2). 
 
 Select the AMI **AMI-APT (ami-0168f57fb900185e1)** that we created. You can find this by searching for **0168f57fb900185e1** within **Community AMIs**. 
-![](https://github.com/kristinbranson/APT/raw/feature/deeptrack/docs/aws_setup_screenshots/Find%20AMI%20Screenshot%20from%202018-09-25%2017:29:13.png)
+![](https://github.com/kristinbranson/APT/raw/feature/deeptrack/docs/aws_setup_screenshots/Find%20AMI%20Screenshot%20from%202018-09-25%2017_29_13.png)
 
 Next, select **p2.xlarge** as the instance type. 
-![](https://github.com/kristinbranson/APT/raw/feature/deeptrack/docs/aws_setup_screenshots/AMI%20Instance%20Type%20Screenshot%20from%202018-09-25%2016:39:11.png)
+![](https://github.com/kristinbranson/APT/raw/feature/deeptrack/docs/aws_setup_screenshots/AMI%20Instance%20Type%20Screenshot%20from%202018-09-25%2016_39_11.png)
 
 Then click **Review and launch**. It will then prompt you for a key pair. Select the ssh key pair you created or uploaded previously. 
-![](https://github.com/kristinbranson/APT/raw/feature/deeptrack/docs/aws_setup_screenshots/Launch%20Status%20Screenshot%20from%202018-09-25%2016:42:57.png)
+![](https://github.com/kristinbranson/APT/raw/feature/deeptrack/docs/aws_setup_screenshots/Launch%20Status%20Screenshot%20from%202018-09-25%2016_42_57.png)
 
 After launching, go to the EC2 console and use the Instances option to see the information about your instances. If you select the recently launched instance in the table, you’ll see all the information regarding this instance in particular its IP address (**IPv4 Public IP**). Use the IP address to ssh into the machine using “ssh -i ~/.ssh/<key_pair.pem> ubuntu@<IPaddress>”. Replace <key_pair.pem> with the ssh key pair you created and downloaded previously. If instead you imported an existing key into Amazon, you can replace this with your private key file. 
 
