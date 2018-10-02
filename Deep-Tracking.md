@@ -133,7 +133,7 @@ ptfObj.bgTrkReset;
 ```
 
 ## Notes and Open Issues
+* If your training monitor usually works, then seems to abruptly stop working: Sometimes after a MATLAB session has been open for a long time, the local parallel pool gets into a bad or hung state. The training monitor operates in a background thread and becomes unresponsive. Restarting MATLAB may address this problem.
 * To see what system command would be used to spawn a training or tracking job without actually triggering the process, set the `ptfObj.dryRunOnly` flag to true.
-* Currently there is no way to stop an in-progress train except by manually killing the background process.
 * Currently there is no way to track with a trained model from an iteration prior to the latest/final trained model.
 
