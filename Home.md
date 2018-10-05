@@ -2,6 +2,8 @@
 
 ## [Deep Tracking](https://github.com/kristinbranson/APT/wiki/Deep-Tracking)
 
+## [Multiview Calibrated Labeling](https://github.com/kristinbranson/APT/wiki/Multiview-Calibrated-Labeling)
+
 ## [Cropping Movies](https://github.com/kristinbranson/APT/wiki/Cropping-Movies)
 
 ## [Label Overlay Montage](https://github.com/kristinbranson/APT/wiki/Label-Overlay-Montage)
@@ -27,8 +29,6 @@
 ## [Path Macros](https://github.com/kristinbranson/APT/wiki/Path-Macros)
 
 ## [Projects and Configurations v2](https://github.com/kristinbranson/APT/wiki/Projects-&-Configurations-v2)
-
-## [Multiview Calibrated Labeling](https://github.com/kristinbranson/APT/wiki/Multiview-Calibrated-Labeling)
 
 ## [CPR Tracking in the Labeler](https://github.com/kristinbranson/APT/wiki/CPR-Tracking-in-the-Labeler) 
 
