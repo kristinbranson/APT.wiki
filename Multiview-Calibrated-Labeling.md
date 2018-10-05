@@ -24,12 +24,13 @@ Use the Label>Load Calibration File menu option to load your previously-generate
 
 You should now be able to perform multiview calibrated labeling! See for instance the "Multiview Calibrated 2" section in <APT>/README.md.
 
-#### Notes
+#### Notes: MATLAB Stereo Calibration 
 
-* If you are using the MATLAB Stereo Calibration App, you can perform a sanity check of APT's computational methods as follows:
+**Sanity-check APT computations**
+If you are using the MATLAB Stereo Calibration App, you can perform a sanity check of APT's computational methods as follows:
 
 ```
-cs = load('calibrationSessionStereo.mat'); % mat-file saved from MATLAB Stereo Calibration App
+cs = load('calibrationSessionStereo.mat'); % mat-file saved from Calibration App
 cs = cs.calibrationSession;
 calrig = CalRigMLStro(cs); % Creates APT wrapper object 
 calrig.checkRPerr; % checks/plots reprojection error computed in various ways
@@ -37,7 +38,18 @@ calrig.checkRPerr; % checks/plots reprojection error computed in various ways
 
 The reprojection errors computed via various methods should all be comparable to that achieved during the stereo calibration. 
 
+**Change computation method for epipolar lines**
+You can try altering the method for computing epipolar lines. It is possible that there will be a performance difference between these options when there is a high level of distortion in the image. (We have not observed any practical difference yet.)
 
+```
+calrig = lObj.viewCalibrationData; % lObj is your Labeler object
+
+calrig.eplineComputeMode = 'mostaccurate'; % default option; should include distortions
+... if you label now, your epipolar lines might be a little more accurate
+
+calrig.eplineComputeMode = 'fastest'; % no distortions, fast matrix computation
+... possibly less accurate, but with faster/smoother performance
+```
 
 
 
