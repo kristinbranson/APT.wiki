@@ -8,15 +8,38 @@ From any pair of labeled points in a pair of views, best-guess estimates can be 
 
 #### Requirements
 
-* Library support is built-in for a two-camera configurations, but any number of views is supported by the framework.
-* Movies for all views must be **synchronized** and **have the same number of frames**. (Update 2018: the latter requirement may be relaxed.)
-* Cameras should be calibrated using either
-  * Matlab Stereo Camera Calibration App (https://www.mathworks.com/help/vision/ug/stereo-camera-calibrator-app.html)
-  * OrthoCam, for data taken in the weak perspective regime. See https://github.com/kristinbranson/APT/blob/master/user/orthocam/README_StereoCalibration.md.
+* Library support is built-in for two-camera configurations, but any number of views is supported by the framework. We have done work for example with a 3-camera rig.
+* Movies for all views must be **synchronized** and **have the same number of frames**. (Update 2018: the latter requirement may now be relaxed.)
+* Cameras should be calibrated pairwise using either
+  * [Matlab Stereo Camera Calibration App](https://www.mathworks.com/help/vision/ug/stereo-camera-calibrator-app.html)
+  * [OrthoCam](https://github.com/kristinbranson/APT/blob/master/user/orthocam/README_StereoCalibration.md), for data taken in the weak perspective regime. 
 
-#### Steps
+#### Usage
 
-To use calibrated labeling, first take calibration images and perform a camera calibration using one of the methods listed above. The final result of the calibration process should be a saved MAT-file containing calibration information for your cameras/rig.
+To perform calibrated labeling, first take calibration images and perform camera calibration using one of the methods listed above. The final result of the calibration process should be a saved MAT-file containing calibration information for your cameras/rig.
+
+Create a new project, entering the appropriate number of views for your rig. Add "moviesets", or nview-tuples of matched movies. 
+
+Use the Label>Load Calibration File menu option to load your previously-generated calibration file. You may choose to have this calibration apply to all movies in the project, or just the current movie. (In the latter case, you will need to load calibration data for every movie in the project.)
+
+You should now be able to perform multiview calibrated labeling! See for instance the "Multiview Calibrated 2" section in <APT>/README.md.
+
+#### Notes
+
+* If you are using the MATLAB Stereo Calibration App, you can perform a sanity check of APT's computational methods as follows:
+
+```
+cs = load('calibrationSessionStereo.mat'); % mat-file saved from MATLAB Stereo Calibration App
+cs = cs.calibrationSession;
+calrig = CalRigMLStro(cs); % Creates APT wrapper object 
+calrig.checkRPerr; % checks/plots reprojection error computed in various ways
+```
+
+The reprojection errors computed via various methods should all be comparable to that achieved during the stereo calibration. 
+
+
+
+
 
 
 
