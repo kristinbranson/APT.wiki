@@ -48,7 +48,7 @@ calrig.eplineComputeMode = 'mostaccurate'; % default option; should include dist
 ... if you label now, your epipolar lines might be a little more accurate
 
 calrig.eplineComputeMode = 'fastest'; % no distortions, fast matrix computation
-... possibly less accurate, but with faster/smoother performance
+... theoretically less accurate, but with faster/smoother performance
 ```
 
 
