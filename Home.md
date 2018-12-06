@@ -4,6 +4,8 @@
 
 ## [Multiview Calibrated Labeling](https://github.com/kristinbranson/APT/wiki/Multiview-Calibrated-Labeling)
 
+## [Suspicious Outliers](https://github.com/kristinbranson/APT/wiki/Suspicious-Outliers-20171127)
+
 ## [Cropping Movies](https://github.com/kristinbranson/APT/wiki/Cropping-Movies)
 
 ## [Label Overlay Montage](https://github.com/kristinbranson/APT/wiki/Label-Overlay-Montage)
@@ -15,8 +17,6 @@
 ## [Neighbor Masking](https://github.com/kristinbranson/APT/wiki/Neighbor-Masking)
 
 ## [CPR Trajectory Smoothing, Replicate Pruning](https://github.com/kristinbranson/APT/wiki/CPR-Trajectory-Smoothing,-Replicate-Pruning)
-
-## [Suspicious Outliers](https://github.com/kristinbranson/APT/wiki/Suspicious-Outliers-20171127)
 
 ## [MultiTarget Brainstorm 20171115](https://github.com/kristinbranson/APT/wiki/Multitarget-Brainstorm-20171115)
 
