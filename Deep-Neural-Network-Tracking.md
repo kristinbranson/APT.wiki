@@ -1,11 +1,19 @@
-## Deep Tracking Run Configurations
+## Deep Neural Network Tracking Run Configurations
 
-Tracking with deep learning (DL) requires Python, TensorFlow, and CUDA/cuDNN to take advantage of GPUs. Currently we support the following run configurations:
+APT makes use of GPUs to train trackers using deep learning (DL). To make it possible to use deep learning, even if you don't have a powerful GPU on their local machine, there are three possible "backends". This is configurable under the **Track -> GPU/Backend configuration** menu. 
 
-1. (AWS) User workstation runs MATLAB on any OS (currently tested on Linux and Windows). User has an Amazon Web Services (AWS) account and has configured one or more EC2 instances (see [AWS EC2 Quickstart](https://github.com/kristinbranson/APT/wiki/AWS-EC2-QuickStart)). DL runs in the cloud on AWS EC2.
-   * Your (the user's) account is billed for EC2 usage/storage. This workflow is in development, so you should periodically check the AWS console/dashboard to monitor the state of your EC2 instances. At times the backend compute may become "disconnected" from the MATLAB client and require manual management.
-2. (JRC, **current default**) User workstation runs MATLAB on Linux and has access to JRC login1/login2 to trigger bsub jobs via ssh. DL runs in a pre-built singularity image on the JRC GPU cluster. 
-   * The user workstation must have ssh access to login1/login2 for job submission. Currently Host Key Verification is not disabled in ssh calls. If you have never sshed into login1/login2, do this once manually so that login1/login2 are locally recognized ssh hosts.
+1. **Amazon Web Services (AWS)**. APT is run within MATLAB on your local computer. This should be compatible with any operating system (currently, we have tested on Linux and Windows). To use AWS, you must have an Amazon Web Services (AWS) account that has been configured for one or more EC2 instances (see [AWS EC2 Quickstart](https://github.com/kristinbranson/APT/wiki/AWS-EC2-QuickStart)). The APT user interface will continue to run locally on your computer, but DL-based training and tracking will both run in the cloud on the AWS EC2. 
+   * Your account is billed for EC2 usage/storage. This workflow is in development, so you should periodically check the AWS console/dashboard to monitor the state of your EC2 instances. At times the backend compute may become "disconnected" from the MATLAB client and require manual management.
+2. **Janelia Research Campus' Cluster (JRC, current default)**. This option is **Janelia-specific**. Your computer must run MATLAB on **Linux** and have access to JRC's login1/login2 machines via ssh. Commands are sent to the JRC cluster by sshing to login1 or login2 and calling bsub. For this, ssh to login1 and login2 must be set up so that it does not prompt you for any information. 
+   * **login1 and login2 must be computers you have sshed to before**. If you have never sshed into login1/login2, do this once manually so that login1/login2 are [locally recognized ssh hosts](https://www.techrepublic.com/article/how-to-easily-add-an-ssh-fingerprint-to-your-knownhosts-file-in-linux/). Type `ssh login1` in your terminal. If you have never sshed to login1 before, it will say something like:
+`$ ssh login1
+The authenticity of host 'login1' can't be established.
+ECDSA key fingerprint is    <something>.
+Are you sure you want to continue connecting (yes/no)? yes`
+Entering *yes* here will result in login1 being added to the file `~/.ssh/known_hosts`, and when you ssh to login1 again, it will not ask you the autheticate. *Repeat the above for login2*. 
+   * **You must have enabled password-less sshing on login1 and login2**. For this to happen, your RSA public key must be included in the file *~/.ssh/authorized_keys on the Janelia file server*. You can find information about this [here](https://www.tecmint.com/ssh-passwordless-login-using-ssh-keygen-in-5-easy-steps/). A command to do this is:
+`cat ~/.ssh/id_rsa.pub | ssh login1 'cat >> .ssh/authorized_keys'`
+   * Before trying this, please make sure that running `ssh login1` and `ssh login2` at the terminal do not ask you any questions, and don't require any additional input. 
    * Hung/problematic jobs need to be manually managed via "bsub" (LSF) commands on login1/login2.
 3. (last 15% not implemented yet) User workstation runs MATLAB on any OS, has Docker installed, and has a GPU (with appropriate dependencies installed). DL runs on user workstation in the Docker image.
 
