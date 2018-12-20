@@ -1,6 +1,6 @@
 ## [Introduction to APT](https://kristinbranson.github.io/APT/)
 
-## [Deep Tracking](https://github.com/kristinbranson/APT/wiki/Deep-Tracking)
+## [Deep Neural Network Tracking](https://github.com/kristinbranson/APT/wiki/Deep-Neural-Network-Tracking)
 
 ## [Multiview Calibrated Labeling](https://github.com/kristinbranson/APT/wiki/Multiview-Calibrated-Labeling)
 
