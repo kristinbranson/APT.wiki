@@ -1,4 +1,4 @@
-## Deep Neural Network Tracking Run Configurations
+## Deep Neural Network Tracking Configurations
 
 APT makes use of GPUs to train trackers using deep learning (DL). To make it possible to use deep learning, even if you don't have a powerful GPU on their local machine, there are three possible "backends". This is configurable under the **Track -> GPU/Backend configuration** menu. 
 
@@ -6,6 +6,7 @@ APT makes use of GPUs to train trackers using deep learning (DL). To make it pos
    * Your account is billed for EC2 usage/storage. This workflow is in development, so you should periodically check the AWS console/dashboard to monitor the state of your EC2 instances. At times the backend compute may become "disconnected" from the MATLAB client and require manual management.
 2. **Janelia Research Campus' Cluster (JRC, current default)**. This option is **Janelia-specific**. Your computer must run MATLAB on **Linux** and have access to JRC's login1/login2 machines via ssh. Commands are sent to the JRC cluster by sshing to login1 or login2 and calling bsub. For this, ssh to login1 and login2 must be set up so that it does not prompt you for any information. 
    * **login1 and login2 must be computers you have sshed to before**. If you have never sshed into login1/login2, do this once manually so that login1/login2 are [locally recognized ssh hosts](https://www.techrepublic.com/article/how-to-easily-add-an-ssh-fingerprint-to-your-knownhosts-file-in-linux/). Type `ssh login1` in your terminal. If you have never sshed to login1 before, it will say something like:
+
 `$ ssh login1
 The authenticity of host 'login1' can't be established.
 ECDSA key fingerprint is    <something>.
