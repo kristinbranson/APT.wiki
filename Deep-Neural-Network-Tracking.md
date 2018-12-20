@@ -15,7 +15,7 @@ Entering *yes* here will result in login1 being added to the file `~/.ssh/known_
 `cat ~/.ssh/id_rsa.pub | ssh login1 'cat >> .ssh/authorized_keys'`
    * Before trying this, please make sure that running `ssh login1` and `ssh login2` at the terminal do not ask you any questions, and don't require any additional input. 
    * Hung/problematic jobs need to be manually managed via "bsub" (LSF) commands on login1/login2.
-3. (last 15% not implemented yet) User workstation runs MATLAB on any OS, has Docker installed, and has a GPU (with appropriate dependencies installed). DL runs on user workstation in the Docker image.
+3. **Local machine using Docker (Docker)**. Your machine runs MATLAB on any OS, has Docker installed, and has a GPU (with appropriate dependencies installed). DL runs on your local machine using the Docker image we created for code dependencies. 
 
 Tracking with DL requires the MATLAB>=R2017a and utilizes the Parallel Computing Toolbox.
 
