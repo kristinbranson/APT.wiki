@@ -13,6 +13,7 @@ Are you sure you want to continue connecting (yes/no)? yes`
 Entering *yes* here will result in login1 being added to the file `~/.ssh/known_hosts`, and when you ssh to login1 again, it will not ask you the autheticate. *Repeat the above for login2*. 
    * **You must have enabled password-less sshing on login1 and login2**. For this to happen, your RSA public key must be included in the file *~/.ssh/authorized_keys on the Janelia file server*. You can find information about this [here](https://www.tecmint.com/ssh-passwordless-login-using-ssh-keygen-in-5-easy-steps/). A command to do this is:
 `cat ~/.ssh/id_rsa.pub | ssh login1 'cat >> .ssh/authorized_keys'`
+   * File paths on the Janelia file server should match paths to any relevant data on your local machine. E.g. if a movie you have labeled is at `/groups/branson/home/bransonk/mymovie.avi`, then `/groups/branson/home/bransonk/mymovie.avi` should be accessible both on login1 and on your local machine. 
    * Before trying this, please make sure that running `ssh login1` and `ssh login2` at the terminal do not ask you any questions, and don't require any additional input. 
    * Hung/problematic jobs need to be manually managed via "bsub" (LSF) commands on login1/login2.
 3. **Local machine using Docker (Docker)**. **Under development**. Your machine runs MATLAB on any OS, has Docker installed, and has a GPU (with appropriate dependencies installed). DL runs on your local machine using the Docker image we created for code dependencies. 
