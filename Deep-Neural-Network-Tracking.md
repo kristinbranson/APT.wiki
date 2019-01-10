@@ -24,51 +24,32 @@ Tracking with DL requires the MATLAB>=R2017a and utilizes the Parallel Computing
 
 All new projects will contain one instance each of all known/available trackers. Legacy projects are similarly updated to have one tracker of each known type. Currently, the implemented types are
 * **Cascaded Pose Regression (CPR)**
-* **Deep Convolutational Network - MDN**: Mixture Density Network
-* **Deep Convolutational Network - UNet**
-* **Deep Convolutational Network - DeepLabCut**
+* **Deep Convolutional Network - MDN**: Mixture Density Network
+* **Deep Convolutional Network - UNet**
+* **Deep Convolutional Network - DeepLabCut**
+
 Trackers can be live-switched under the Track> menu and retain state even when not selected. The Track and Train buttons, any visualized tracking results, and some menu subitems under the Track> menu apply to the currently selected tracker. 
 
 When saved, state for all trackers is saved and reloaded at project-load time. The saved project remembers which tracker was active at save-time and this tracker is restored.
 
-To access tracker objects, use the .trackGetTracker methods as shown below. This is particularly useful for MDN (and other DL backends), as these have more moving parts that may require manual supervision and/or debugging at times.
+To access the current tracker object, get the .tracker Labeler property as below. This can be useful from time to time for manual debugging or inspection of training and tracking.
 ```
-mdnObj = lObj.trackGetTracker('mdn'); % MDN tracker object
-cprObj = lObj.trackGetTracker('cpr'); % CPR tracker object
+tObj = lObj.tracker; % Current tracker object, of type 'DeepTracker' when a Deep Network is selected
 ```
 
-**KB 20181220: Information below here has not been updated.**
+## Preparing Your Project 
 
-## poseTF Project Prep
+#### Tracking Parameters
 
-**poseTF Tracking Parameters**
+Setting tracking parameters is available under Track>Configure tracking parameters. 
 
-Setting tracking parameters is available under Track>Configure tracking parameters, as usual. This menu includes a parameter tree for all known trackers.
+Listed directly under 'DeepTrack' are parameters/settings common to all deep networks: the local cache directory, how often training models should be saved, and so on.
 
-* CacheDir. This must be a full filesystem path accessible on both the user workstation as well as from wherever the DL backend is running (depending on the Run Configuration above). Trained model(s), logfiles, and various DL artifacts are stored within this CacheDir.
-  * It may be useful to directly inspect the CacheDir for troubleshooting etc.
-* Scale, BatchSize. (todo) Mayank are there any heuristics or guidelines here for preventing OOM errors or similar.
+* The Cache Dir is a local filesystem path used by APT to store trained models, log files, and and other DL artifacts. This location must be set in order to track and train with deep networks.
 
-As with all APT trackers, parameter settings are saved with the tracker in its project.
+Further parameters specific to the currently selected network architecture are located in a nested submenu. These parameters apply only to the current tracker/network architecture. 
 
-**(JRC Cluster run configuration) Singularity BIND_PATH**
-
-APT currently defaults to DL Run Configuration 2. above: DL is run using pre-built singularity images. In order to access movies and trxfiles, singularity must be informed of filesystem locations it will need to mount within the container.
-
-At the moment, for ease of implementation, please **fully macroize the movie/trx files in your project** by replacing common "root" directories with project macros before running poseTF in Run Configuration 2. APT will add all macro-defined paths to the Singularity BIND_PATH, so that all movies and trxfiles will be accessible to DL within the Singularity container.
-
-For instance, if a project contains the following movies:
-```
-/path/to/exp1/trial1/movie.avi
-/path/to/exp1/trial2/movie.avi
-``` 
-
-then by macro-izing your project as follows
-```
-$root/exp1/trial1/movie.avi
-$root/exp1/trial2/movie.avi
-``` 
-then APT will know to add `/path/to` to BIND_PATH. Please see https://github.com/kristinbranson/APT/wiki/Path-Macros for information on macros.
+All parameter settings (for all trackers) are saved within an APT project.
 
 **(AWS run configuration) Connecting APT with AWS**
 
