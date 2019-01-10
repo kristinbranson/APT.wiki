@@ -69,11 +69,12 @@ tfsucc = aws.launchInstance()
 
 **Alternatively, you may have an existing EC2 instance**, which you can inspect via the EC2 Console. If your instance is **Stopped**, select Instance State>Start to Start the instance and change its state to **Running**. The EC2 Console also lists the instanceID for your running instance. 
 
-**Once an EC2 instance is started**, in APT use the Track>GPU/Backend Configuration/Set EC2 Instance menu item to input your instanceID and pemfile (specify the full local filesystem path for the latter) into APT. APT should now be ready to train and track on Amazon EC2!
+**Once an EC2 instance is started**, in APT use the Track>GPU/Backend Configuration/Set EC2 Instance menu item to input your instanceID and pemfile (specify the full local filesystem path for the latter). APT should now be ready to train and track on Amazon EC2!
 
 ## Training
 
 <img src="https://github.com/kristinbranson/APT/blob/feature/deeptrack/doc/images/dltrnmon.png" width="400">
+
 
 When APT Trains or Tracks with a DL tracker, a system call is made and DL runs in a separate process either locally or in the remote cloud. As the DL library refines a model or produces tracking output, a second background process, spawned in MATLAB using the Parallel Toolbox, monitors the DL process.
 
@@ -85,10 +86,10 @@ When "Stop training" is pressed, a stop/kill message is sent to the DL process. 
 
 APT is designed to detect many runtime errors that can occur with DeepLearning backends. If an error is detected, a diagnostic message will be displayed and the Training Monitor will be stopped. In some cases, an unexpected error may require manual management of the DL process. In particular, a running bsub job (JRC backend) or AWS process may need to be manually killed.
 
-If it is necessary to manually kill a DL process, the following code should be run to reset APT's deep learning infrastructure:
+If it is necessary to manually kill a DL Training process, the following code should be run to reset APT's deep learning infrastructure:
 ```
-t = lObj.tracker; % current tracker
-t.bgTrnReset;
+tObj = lObj.tracker; % current tracker
+tObj.bgTrnReset;
 ```
 
 ## Tracking
@@ -104,7 +105,6 @@ tObj.trkPrintLogs;
 
 If it is necessary to manually kill a Tracking DL process, run the following to reset APT:
 ```
-tObj = lObj.tracker; 
 tObj.bgTrkReset;
 ```
 
