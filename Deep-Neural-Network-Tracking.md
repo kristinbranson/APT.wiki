@@ -69,49 +69,49 @@ tfsucc = aws.launchInstance()
 
 **Alternatively, you may have an existing EC2 instance**, which you can inspect via the EC2 Console. If your instance is **Stopped**, select Instance State>Start to Start the instance and change its state to **Running**. The EC2 Console also lists the instanceID for your running instance. 
 
-Once an EC2 instance is started/running, in APT use Track>GPU/Backend Configuration/Set EC2 Instance to input your instanceID and pemfile (specify the full local filesystem path) into APT. APT should now be ready to train and track on Amazon EC2!
+**Once an EC2 instance is started**, in APT use the Track>GPU/Backend Configuration/Set EC2 Instance menu item to input your instanceID and pemfile (specify the full local filesystem path for the latter) into APT. APT should now be ready to train and track on Amazon EC2!
 
-## poseTF Training
+## Training
 
 <img src="https://github.com/kristinbranson/APT/blob/feature/deeptrack/doc/images/dltrnmon.png" width="400">
 
-When APT Trains or Tracks with a DL tracker like poseTF, a system call is made and DL runs in a separate process. As the DL library refines a model or produces tracking output, a second background process, spawned in MATLAB using the Parallel Toolbox, monitors the filesystem for changes and updates APT.
+When APT Trains or Tracks with a DL tracker, a system call is made and DL runs in a separate process either locally or in the remote cloud. As the DL library refines a model or produces tracking output, a second background process, spawned in MATLAB using the Parallel Toolbox, monitors the DL process.
 
-When Training, the training monitor shows a plot of training loss over iterations. A simple message is displayed at the commandline when training is complete. While training is running, the following command displays the live logfile for the current training session. This logfile is in a raw format but can be useful for checking on the state of training.
+During Training, the Training Monitor displays the training loss and distance (error in px) over training iterations. The plots in the Monitor should update roughly every 30 seconds. Menu options enable monitoring cluster/job status and log files, as well as forcing an immediate update of the plots.
 
+The "Stop training" button stops/kills a running Training session. Since models are saved at fixed intervals (configurable in the Tracking Parameters), the most recently saved model will be saved and available for Tracking. You may choose to Stop training either because the training loss/distance has dropped to a satisfactorily low level, or because training with the current parameters is taking too long.
+
+When "Stop training" is pressed, a stop/kill message is sent to the DL process. It may take some time for the DL process to wind down. **Please wait for the Training Monitor to acknowledge the stopped job** via 'x' marks on the training plots before performing further Train or Track actions within APT.
+
+APT is designed to detect many runtime errors that can occur with DeepLearning backends. If an error is detected, a diagnostic message will be displayed and the Training Monitor will be stopped. In some cases, an unexpected error may require manual management of the DL process. In particular, a running bsub job (JRC backend) or AWS process may need to be manually killed.
+
+If it is necessary to manually kill a DL process, the following code should be run to reset APT's deep learning infrastructure:
 ```
-ptfObj = lObj.trackGetTracker('poseTF'); % poseTF tracker object
-ptfObj.trnPrintLogs;
+t = lObj.tracker; % current tracker
+t.bgTrnReset;
 ```
 
-APT is designed to detect many runtime errors that can occur with DeepLearning backends. If an error is detected, a diagnostic message will be displayed and the training monitor will be stopped. For the moment, in many cases the DL process spawned via bsub must be manually killed.
+## Tracking
 
-If it is necessary to manually stop training, run the following, and manually kill the training bsub process.
-```
-ptfObj.bgTrnReset;
-```
-
-
-## poseTF Tracking
-
-Tracking with poseTF typically occurs quite quickly, unless a job is pending execution. Here there is no progress indication, but when tracking is complete a commandline message is displayed and tracking results appear in the UI as appropriate.
+Tracking with DL typically occurs quite quickly. (With the JRC backend, sometimes the JRC cluster can be filled and a job will sit/wait pending execution). Since Tracking is typically fast, APT does not display any progress indication during DL Tracking. When tracking is complete, a message is displayed in the MATLAB Command Window and tracking results appear in the UI as appropriate.
 
 As with Training, a system call is made and DL runs in a separate process; this DL process is itself monitored by a tracking monitor process that looks for tracking output in the filesystem. Again, APT attempts to detect runtime errors, and if an error is detected, in some cases a DL process must be manually killed. The following command checks on the state of the pending or most recent tracking job:
 
 ```
-ptfObj = lObj.trackGetTracker('poseTF'); % poseTF tracker object
-ptfObj.trkPrintLogs;
+tObj = lObj.tracker; % current tracker object
+tObj.trkPrintLogs;
 ```
 
-Since DL Training and Tracking are entirely separate DL processes with separate monitoring processes, once Training has started, Tracking can be done at any time. (**Note:** this is currently not true when using AWS as the backend, since it might require multiple EC2 instances. Currently, when using AWS, at most a single training or tracking session can be running for a given APT session at one time.) If Training is not complete, the most recent trained model is used for tracking. Models are written/updated to disk at iteration intervals per the PoseTF>"Training data save steps" tracking parameter.
+If it is necessary to manually kill a Tracking DL process, run the following to reset APT:
+```
+tObj = lObj.tracker; 
+tObj.bgTrkReset;
+```
+
+Since DL Training and Tracking are entirely separate DL processes with separate monitoring processes, once Training has begun and the first trained model is saved, Tracking can be done at any time. (**Note:** this is currently not true when using AWS as the backend, since it might require multiple EC2 instances. Currently, when using AWS, at most a single training or tracking session can be running for a given APT session at one time.) If Training is not complete, the most recent trained model is used for tracking. 
  
-If it is necessary to manually stop tracking, run the following, and manually kill the tracking bsub process.
-```
-ptfObj.bgTrkReset;
-```
-
 ## Notes and Open Issues
-* If your training monitor usually works, then seems to abruptly stop working: Sometimes after a MATLAB session has been open for a long time, the local parallel pool gets into a bad or hung state. The training monitor operates in a background thread and becomes unresponsive. Restarting MATLAB may address this problem.
-* To see what system command would be used to spawn a training or tracking job without actually triggering the process, set the `ptfObj.dryRunOnly` flag to true.
+* If your training monitor usually works, then seems to abruptly stop working: Sometimes after a MATLAB session has been open for a long time, the local parallel pool gets into a bad or hung state. The Training Monitor operates in a background thread and becomes unresponsive. Restarting MATLAB may address this problem.
+* To see what system command would be used to spawn a training or tracking job without actually triggering the process, set the `tObj.dryRunOnly` flag to true.
 * Currently there is no way to track with a trained model from an iteration prior to the latest/final trained model.
 
