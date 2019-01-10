@@ -32,9 +32,9 @@ Trackers can be live-switched under the Track> menu and retain state even when n
 
 When saved, state for all trackers is saved and reloaded at project-load time. The saved project remembers which tracker was active at save-time and this tracker is restored.
 
-To access the current tracker object, get the .tracker Labeler property as below. This can be useful from time to time for manual debugging or inspection of training and tracking.
+To access the current tracker object, use the .tracker Labeler property as below. This can be useful from time to time for manual debugging or inspection of training and tracking.
 ```
-tObj = lObj.tracker; % Current tracker object, of type 'DeepTracker' when a Deep Network is selected
+tObj = lObj.tracker; % Currently selected tracker object
 ```
 
 ## Preparing Your Project 
@@ -43,7 +43,7 @@ tObj = lObj.tracker; % Current tracker object, of type 'DeepTracker' when a Deep
 
 Setting tracking parameters is available under Track>Configure tracking parameters. 
 
-Listed directly under 'DeepTrack' are parameters/settings common to all deep networks: the local cache directory, how often training models should be saved, and so on.
+Listed directly under _DeepTrack_ are parameters/settings common to all deep networks: the local cache directory, how often training models should be saved, and so on.
 
 * The Cache Dir is a local filesystem path used by APT to store trained models, log files, and and other DL artifacts. This location must be set in order to track and train with deep networks.
 
@@ -51,7 +51,7 @@ Further parameters specific to the currently selected network architecture are l
 
 All parameter settings (for all trackers) are saved within an APT project.
 
-**(AWS run configuration) Connecting APT with AWS**
+#### (AWS Backend) Connecting APT with AWS
 
 This section assumes you have already created an AWS account, created Access Keys, installed and configured the AWS CLI, and performed these and all other steps in [AWS EC2 Quickstart](https://github.com/kristinbranson/APT/wiki/AWS-EC2-QuickStart).
 
@@ -69,26 +69,7 @@ tfsucc = aws.launchInstance()
 
 **Alternatively, you may have an existing EC2 instance**, which you can inspect via the EC2 Console. If your instance is **Stopped**, select Instance State>Start to Start the instance and change its state to **Running**. The EC2 Console also lists the instanceID for your running instance. 
 
-In MATLAB run the following:
-```
-% keyName is the name of your key pair in a char/string
-% pemFile is the full local path of your .pem file
-aws = AWSec2(keyName,pemFile);
-
-aws.instanceID = instanceID;
-
-% If this returns true, you are now spinning up an EC2 instance
-aws.inspectInstance();
-```
-
-OK, your EC2 instance is running and in MATLAB you now have an `aws` handle object representing this instance. To connect APT with EC2:
-```
-ptfObj = lObj.trackGetTracker('poseTF'); % poseTF tracker object
-ptfObj.setBackend('aws');
-ptfObj.setAWSEC2(aws);
-```
-
-You are now ready to train and track with DL on EC2!
+Once an EC2 instance is started/running, in APT use Track>GPU/Backend Configuration/Set EC2 Instance to input your instanceID and pemfile (specify the full local filesystem path) into APT. APT should now be ready to train and track on Amazon EC2!
 
 ## poseTF Training
 
