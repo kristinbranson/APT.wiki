@@ -80,7 +80,7 @@ To start and communicate with EC2 instances, [AWS EC2 Quickstart](https://github
 ```
 % keyName is the name of your key pair in a char/string
 % pemFile is the full local path of your .pem file
-aws = AWSec2(keyName,pemFile);
+aws = AWSec2(pemFile,'keyName',keyName);
 
 % If this returns true, you are now spinning up an EC2 instance
 tfsucc = aws.launchInstance() 
