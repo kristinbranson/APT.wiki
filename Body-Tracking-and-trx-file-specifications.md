@@ -1,12 +1,12 @@
 ## How to input body tracking data:
 1. Select 'Has body tracking' when creating a project
-2. Specify the tracking file in trx format (see [below](https://github.com/kristinbranson/APT/wiki/Body-Tracking-and-trx-file-specifications#trx-file-format)) for each movie when loading it into APT
+2. Select the tracking file in trx format (see [below](https://github.com/kristinbranson/APT/wiki/Body-Tracking-and-trx-file-specifications#trx-file-format)) for each movie when loading it into APT
 
 ## Pre-calculated body tracking data can be used in APT for:
 
 ### 1. Labeling
 
-To keep the currently selected target in the center of field of view for ease of labeling (View Menu> Center on target) and keep the target orientation the same in the field of view for ease of labeling (View Menu > Rotate video so target always pointed up). 
+To keep the currently selected target in the center of field of view for ease of labeling (View Menu> Center on target) and keep the target in the same orientation in the field of view for ease of labeling (View Menu > Rotate video so target always pointed up). 
 
 ### 2. Cropping and/or rotating images for tracking and training
 
