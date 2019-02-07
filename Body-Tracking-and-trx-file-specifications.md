@@ -1,6 +1,6 @@
 ## How to input body tracking data:
 1. Select 'Has body tracking' when creating a project
-2. Select the tracking file in trx format (see [below](https://github.com/kristinbranson/APT/wiki/Body-Tracking-and-trx-file-specifications#trx-file-format)) for each movie when loading it into APT
+2. Select the tracking file in trx format (see [below](https://github.com/kristinbranson/APT/wiki/Body-Tracking-and-trx-file-specifications#trx-file-format)) for each movie when loading it into APT. Body tracking must include the approximate x,y position of the body center and may include the body orientation (theta).
 
 ## In APT pre-calculated body tracking data can be used for:
 
@@ -11,8 +11,8 @@ To keep the currently selected target in the center of field of view (View Menu>
 ### 2. Cropping and/or rotating images for tracking and training
 
 Using pre-calculated body tracking allows APT to crop and/or rotate the image around the tracked animals to  improve tracking performance. Conceptually, this creates a target animal ROI by cropping a piece of the image centered around the tracked x,y position, and then that cropped piece can be rotated to aligned to the animal's body axis. These transformations can improve tracking in a few ways:
-1) Cropping reduces the amount of the image the algorithm needs to search over, and centers the image on a single animal. This can be particularly helpful if you are tracking movies with multiple animals. 
-2) Orientation alignment removes "orientation" from what the tracker needs to learn by pre-rotating the image to align with the body axis of the animal.
+1) Cropping reduces the size of the image the algorithm needs to search over. We have found this to be very important. Centering the cropped image on a single animal is also essential for part tracking of individuals in movies with multiple animals. 
+3) Orientation alignment removes "orientation" from what the tracker needs to learn by pre-rotating the image to align with the body axis of the animal.
 
 NB APT can also do image cropping around a fixed target position using a bounding box without body tracking. See [Cropping Movies](https://github.com/kristinbranson/APT/wiki/Cropping-Movies)
 
@@ -20,11 +20,11 @@ NB APT can also do image cropping around a fixed target position using a boundin
 
 In Tracking Parameters > Image Processing > Body Tracking > Target ROI (You must have selected 'has Body Tracking' when creating project to see these options)
  
-If you only have x,y tracking:
+If you have x,y, but not theta tracked:
 1. Unselect _Align using trajectory theta_
 2. Set a _Radius (pixels)_ that will create an ROI (region of interest) box big enough to contain your entire target animal in all poses. This parameter sets the radius (one-half the side length) of this square ROI. The center of the ROI is defined to be (trx.x,trx.y) for the target trajectory. 
 
-If you have x,y,theta tracking:
+If you have x,y, theta tracked:
 1. Select _Align using trajectory theta_
 2. Set a _Radius (pixels)_ 
 
@@ -41,7 +41,7 @@ In CPR > Rotational Invariance
 
 ## Trx File Format
 
-The trx file format the APT expects is a MATLAB .mat file containing a MATLAB structure array, _trx_. The trx is an array of structs with an element for each animal (i.e., length(trx) is the number of animals/trajectories). The struct for each trajectory, trx(traj), has the following member variables.
+APT expects body tracking data in the trx file format which is a MATLAB .mat file containing a structure array, _trx_. The trx is an array of structs with an element for each animal (i.e., length(trx) is the number of animals/trajectories). The struct for each trajectory, trx(traj), has the following member variables:
 
 * x : x-coordinate of the animal in pixels (1 x nframes). Thus, trx(traj).x(i) is the x-position of animal in the ith frame of animal's trajectory (movie frame trx(traj).firstframe + i - 1).
 * y : y-coordinate of the animal in pixels (1 x nframes).
