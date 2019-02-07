@@ -2,7 +2,7 @@ APT can use body tracking data to improve part tracking performance.
 
 **_How to input body tracking data:_**
 1. Select 'Has body tracking' when creating a project
-2. Specify the tracking file in trx format for each movie when loading into APT
+2. Specify the tracking file in trx format (see below) for each movie when loading into APT
 
 **_Tracking data can be used for:_**
 
@@ -38,7 +38,44 @@ If you have x,y,(theta) in animal(s) whose orientation is constant (such as head
 If you have x,y,theta in freely moving animal(s):
 1. Set _Movie Orientation_ to arbitrary
 
+**_Trx File Format_**
+
+The trx file format the APT expects is a MATLAB .mat file containing a MATLAB structure array, _trx_,.  
+
+trx is an array of structs with an element for each animal (i.e., length(trx) is the number of animals/trajectories). The struct for each trajectory, trx(traj), has the following member variables.
+
+* x : x-coordinate of the animal in pixels (1 x nframes). Thus, trx(traj).x(i) is the x-position of animal in the ith frame of animal's trajectory (movie frame trx(traj).firstframe + i - 1).
+* y : y-coordinate of the animal in pixels (1 x nframes).
+* theta : Orientation of the animal (head) in radians (1 x nframes).
+* a : 1/4 of the major-axis length in pixels (1 x nframes).
+* b : 1/4 of the minor-axis length in pixels (1 x nframes).
+* nframes : Number of frames in the trajectory of the current animal (scalar).
+* firstframe : First frame of the animal's trajectory (scalar).
+* endframe : Last frame of the animal's trajectory (scalar).
+* off : Offset for computing index into x, y, etc. Always equal to 1 - firstframe (scalar).
+
+See below for an example of trx struct for a movie with 1500 frames and two tracked trajectories. The first trajectory has data for the entire movie. The second trajectory is tracked for the second half of the movie (frames 750:1500).
+
+    trx(1) = 
+              x: [1×1500 double]
+              y: [1×1500 double]
+              a: [1×1500 double]
+              b: [1×1500 double]
+          theta: [1×1500 double]
+     firstframe: 1
+       endframe: 1500
+        nframes: 1500
+            off: 0 
 
 
-
+     trx(2) = 
+              x: [1×751 double]
+              y: [1×751 double]
+              a: [1×751 double]
+              b: [1×751 double]
+          theta: [1×751 double]
+     firstframe: 750
+       endframe: 1500
+        nframes: 751
+            off: -749 
 
