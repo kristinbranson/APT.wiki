@@ -2,7 +2,7 @@ APT can use body tracking data to improve part tracking performance.
 
 ## How to input body tracking data:
 1. Select 'Has body tracking' when creating a project
-2. Specify the tracking file in trx format (see below) for each movie when loading into APT
+2. Specify the tracking file in trx format (see [below](https://github.com/kristinbranson/APT/wiki/Body-Tracking-and-trx-file-specifications#trx-file-format)) for each movie when loading into APT
 
 ## Tracking data can be used for:
 
@@ -42,9 +42,7 @@ N.B. Image cropping around target can also be done using a bounding box in APT s
 
 ## Trx File Format
 
-The trx file format the APT expects is a MATLAB .mat file containing a MATLAB structure array, _trx_,.  
-
-trx is an array of structs with an element for each animal (i.e., length(trx) is the number of animals/trajectories). The struct for each trajectory, trx(traj), has the following member variables.
+The trx file format the APT expects is a MATLAB .mat file containing a MATLAB structure array, _trx_. The trx is an array of structs with an element for each animal (i.e., length(trx) is the number of animals/trajectories). The struct for each trajectory, trx(traj), has the following member variables.
 
 * x : x-coordinate of the animal in pixels (1 x nframes). Thus, trx(traj).x(i) is the x-position of animal in the ith frame of animal's trajectory (movie frame trx(traj).firstframe + i - 1).
 * y : y-coordinate of the animal in pixels (1 x nframes).
