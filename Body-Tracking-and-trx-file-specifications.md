@@ -38,6 +38,8 @@ If you have x,y,theta in freely moving animal(s): Set _Movie Orientation_ to fix
 
 If you have x,y in freely moving animal(s): Set _Movie Orientation_ to arbitrary
 
+If you have x,y, but not theta in animal(s) whose orientation varies within or across movies: Set _Movie Orientation_ to arbitrary
+
 ### 3. [Neighbor Masking](https://github.com/kristinbranson/APT/wiki/Neighbor-Masking)
 
 ## Trx File Format
