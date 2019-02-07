@@ -2,17 +2,19 @@
 1. Select 'Has body tracking' when creating a project
 2. Select the tracking file in trx format (see [below](https://github.com/kristinbranson/APT/wiki/Body-Tracking-and-trx-file-specifications#trx-file-format)) for each movie when loading it into APT
 
-## Pre-calculated body tracking data can be used in APT for:
+## In APT pre-calculated body tracking data can be used for:
 
 ### 1. Labeling
 
-To keep the currently selected target in the center of field of view for ease of labeling (View Menu> Center on target) and keep the target in the same orientation in the field of view for ease of labeling (View Menu > Rotate video so target always pointed up). 
+To keep the currently selected target in the center of field of view (View Menu> Center on target) and to keep the target in the same orientation in the field of view for ease of labeling (View Menu > Rotate video so target always pointed up). 
 
 ### 2. Cropping and/or rotating images for tracking and training
 
-Using pre-calculated body tracking allows APT to crop and/or rotate the image around the tracked animals to  improve tracking performance. Conceptually, this means a piece of the movie centered around the tracked x,y position is cropped out of the movie frame and then that cropped piece can be rotated to align to the animal's body axis. These transformations can improve tracking in a number of ways:
+Using pre-calculated body tracking allows APT to crop and/or rotate the image around the tracked animals to  improve tracking performance. Conceptually, this creates a target animal ROI by cropping a piece of the image centered around the tracked x,y position, and then that cropped piece can be rotated to aligned to the animal's body axis. These transformations can improve tracking in a few ways:
 1) Cropping reduces the amount of the image the algorithm needs to search over, and centers the image on a single animal. This can be particularly helpful if you are tracking movies with multiple animals. 
 2) Orientation alignment removes "orientation" from what the tracker needs to learn by pre-rotating the image to align with the body axis of the animal.
+
+NB APT can also do image cropping around a fixed target position using a bounding box without body tracking. See [Cropping Movies](https://github.com/kristinbranson/APT/wiki/Cropping-Movies)
 
 ### _How to set tracking parameters to use pre-calculated body tracking:_
 
@@ -38,8 +40,6 @@ If you have x,y,theta in freely moving animal(s):
 
 If you have x,y in freely moving animal(s):
 1. Set _Movie Orientation_ to arbitrary
-
-N.B. Image cropping around target can also be done using a bounding box in APT see https://github.com/kristinbranson/APT/wiki/Cropping-Movies
 
 ### 3. [Neighbor Masking](https://github.com/kristinbranson/APT/wiki/Neighbor-Masking)
 
