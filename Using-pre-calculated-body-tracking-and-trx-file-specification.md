@@ -1,16 +1,16 @@
 APT can use body tracking data to improve part tracking performance.
 
-**_How to input body tracking data:_**
+# **_How to input body tracking data:_**
 1. Select 'Has body tracking' when creating a project
 2. Specify the tracking file in trx format (see below) for each movie when loading into APT
 
-**_Tracking data can be used for:_**
+# **_Tracking data can be used for:_**
 
-**Labeling**
+## **Labeling**
 
 To keep the currently selected target in the center of field of view for ease of labeling (View Menu> Center on target) and keep the target orientation the same in the field of view for ease of labeling (View Menu > Rotate video so target always pointed up). 
 
-**Tracking**
+## **Tracking**
 
 Using pre-calculated body tracking allows APT to crop and/or rotate the image around the tracked animals to  improve tracking performance. Conceptually, this means a piece of the movie centered around the tracked x,y position is cropped out of the movie frame and then that cropped piece can be rotated to align to the animal's body axis. These transformations can improve tracking in a number of ways:
 1) Cropping reduces the amount of the image the algorithm needs to search over, and centers the image on a single animal. This can be particularly helpful if you are tracking movies with multiple animals. 
@@ -38,7 +38,7 @@ If you have x,y,(theta) in animal(s) whose orientation is constant (such as head
 If you have x,y,theta in freely moving animal(s):
 1. Set _Movie Orientation_ to arbitrary
 
-**_Trx File Format_**
+# Trx File Format
 
 The trx file format the APT expects is a MATLAB .mat file containing a MATLAB structure array, _trx_,.  
 
