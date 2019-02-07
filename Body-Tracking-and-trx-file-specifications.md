@@ -28,18 +28,15 @@ If you have x,y,theta tracking:
 1. Select _Align using trajectory theta_
 2. Set a _Radius (pixels)_ 
 
-**For CPR tracking algorithm only additionally set parameters:**
+**For CPR tracking algorithm only set these additional parameters:**
 
 In CPR > Rotational Invariance 
 
-If you have animal(s) whose orientation is constant within and across movies (such as head fixation):
-1. Set _Movie Orientation_ to fixed
+If you have animal(s) whose orientation is constant within and across movies (such as head fixation): Set _Movie Orientation_ to fixed
 
-If you have x,y,theta in freely moving animal(s):
-1. Set _Movie Orientation_ to fixed
+If you have x,y,theta in freely moving animal(s): Set _Movie Orientation_ to fixed
 
-If you have x,y in freely moving animal(s):
-1. Set _Movie Orientation_ to arbitrary
+If you have x,y in freely moving animal(s): Set _Movie Orientation_ to arbitrary
 
 ### 3. [Neighbor Masking](https://github.com/kristinbranson/APT/wiki/Neighbor-Masking)
 
