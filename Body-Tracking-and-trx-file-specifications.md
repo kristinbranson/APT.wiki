@@ -10,7 +10,7 @@ APT can use body tracking data to improve part tracking performance.
 
 To keep the currently selected target in the center of field of view for ease of labeling (View Menu> Center on target) and keep the target orientation the same in the field of view for ease of labeling (View Menu > Rotate video so target always pointed up). 
 
-### 2. Cropping and/or Rotating images for Tracking and Training
+### 2. Cropping and/or rotating images for tracking and training
 
 Using pre-calculated body tracking allows APT to crop and/or rotate the image around the tracked animals to  improve tracking performance. Conceptually, this means a piece of the movie centered around the tracked x,y position is cropped out of the movie frame and then that cropped piece can be rotated to align to the animal's body axis. These transformations can improve tracking in a number of ways:
 1) Cropping reduces the amount of the image the algorithm needs to search over, and centers the image on a single animal. This can be particularly helpful if you are tracking movies with multiple animals. 
