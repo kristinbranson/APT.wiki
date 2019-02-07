@@ -10,7 +10,7 @@ To keep the currently selected target in the center of field of view (View Menu>
 
 ### 2. Cropping and/or rotating images for tracking and training
 
-Using pre-calculated body tracking allows APT to crop and/or rotate the image around the tracked animals to  improve tracking performance. Conceptually, this creates a target animal ROI by cropping a piece of the image centered around the tracked x,y position, and then that cropped piece can be rotated to aligned to the animal's body axis. These transformations can improve tracking in a few ways:
+Using pre-calculated body tracking allows APT to crop and/or rotate the image around the tracked animals to  improve tracking performance. Conceptually, this creates a target animal ROI by cropping a piece of the image centered around the tracked x,y position, with the cropped region optionally rotated to be aligned with the animal's body axis. These transformations can improve tracking in a few ways:
 1) Cropping reduces the size of the image the algorithm needs to search over. We have found this to be very important. Centering the cropped image on a single animal is also essential for part tracking of individuals in movies with multiple animals. 
 3) Orientation alignment removes "orientation" from what the tracker needs to learn by pre-rotating the image to align with the body axis of the animal.
 
@@ -18,7 +18,7 @@ NB APT can also do image cropping around a fixed target position using a boundin
 
 ### _How to set tracking parameters to use pre-calculated body tracking:_
 
-In Tracking Parameters > Image Processing > Body Tracking > Target ROI (You must have selected 'has Body Tracking' when creating project to see these options)
+In Tracking Parameters > Image Processing > Body Tracking > Target ROI (You must have selected 'has Body Tracking' when creating your project to see these options)
  
 If you have x,y, but not theta tracked:
 1. Unselect _Align using trajectory theta_
@@ -33,11 +33,11 @@ If you have x,y, theta tracked:
 In CPR > Rotational Invariance 
 
 * If you have animal(s) whose orientation is constant relative to the camera within and across movies (such as head fixation): Set _Movie Orientation_ to fixed
-* If you have x,y, theta in freely moving animal(s): Set _Movie Orientation_ to fixed (this aligns the cropped image to theta orientation for each target)
-* If you have x,y, but not theta in freely moving animal(s): Set _Movie Orientation_ to arbitrary
-* If you have x,y, but not theta in constrained animal(s) whose orientation varies within or across movies: Set _Movie Orientation_ to arbitrary
+* In all other cases, where you have either freely moving animal(s) or constrained animal(s) whose orientation nonetheless can vary within or across movies, set _Movie Orientation_ to arbitrary
 
 ### 3. [Neighbor Masking](https://github.com/kristinbranson/APT/wiki/Neighbor-Masking)
+
+Note, Neighbor-masking functionality is experimental.
 
 ## Trx File Format
 
