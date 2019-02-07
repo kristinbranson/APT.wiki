@@ -32,10 +32,10 @@ If you have x,y,theta tracking:
 
 In CPR > Rotational Invariance 
 
-* If you have animal(s) whose orientation is constant within and across movies (such as head fixation): Set _Movie Orientation_ to fixed
-* If you have x,y,theta in freely moving animal(s): Set _Movie Orientation_ to fixed (this aligns the cropped image to theta orientation for each target)
-* If you have x,y in freely moving animal(s): Set _Movie Orientation_ to arbitrary
-* If you have x,y, but not theta in animal(s) whose orientation varies within or across movies: Set _Movie Orientation_ to arbitrary
+* If you have animal(s) whose orientation is constant relative to the camera within and across movies (such as head fixation): Set _Movie Orientation_ to fixed
+* If you have x,y, theta in freely moving animal(s): Set _Movie Orientation_ to fixed (this aligns the cropped image to theta orientation for each target)
+* If you have x,y, but not theta in freely moving animal(s): Set _Movie Orientation_ to arbitrary
+* If you have x,y, but not theta in constrained animal(s) whose orientation varies within or across movies: Set _Movie Orientation_ to arbitrary
 
 ### 3. [Neighbor Masking](https://github.com/kristinbranson/APT/wiki/Neighbor-Masking)
 
