@@ -26,9 +26,9 @@ If you only have x,y tracking:
 
 If you have x,y,theta tracking:
 1. Select _Align using trajectory theta_
-2. Set a _Radius (pixels)_ that will create a box big enough to contain your entire target animal in all poses
+2. Set a _Radius (pixels)_ 
 
-For CPR tracking additionally set parameters: 
+For CPR tracking algorithm only additionally set parameters:
 
 In CPR > Rotational Invariance 
 
