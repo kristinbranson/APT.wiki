@@ -28,14 +28,17 @@ If you have x,y,theta tracking:
 1. Select _Align using trajectory theta_
 2. Set a _Radius (pixels)_ 
 
-For CPR tracking algorithm only additionally set parameters:
+**For CPR tracking algorithm only additionally set parameters:**
 
 In CPR > Rotational Invariance 
 
-If you have x,y,(theta) in animal(s) whose orientation is constant (such as head fixation):
+If you have animal(s) whose orientation is constant within and across movies (such as head fixation):
 1. Set _Movie Orientation_ to fixed
 
 If you have x,y,theta in freely moving animal(s):
+1. Set _Movie Orientation_ to fixed
+
+If you have x,y in freely moving animal(s):
 1. Set _Movie Orientation_ to arbitrary
 
 N.B. Image cropping around target can also be done using a bounding box in APT see https://github.com/kristinbranson/APT/wiki/Cropping-Movies
