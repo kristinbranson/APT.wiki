@@ -1,5 +1,3 @@
-APT can use body tracking data to improve part tracking performance.
-
 ## How to input body tracking data:
 1. Select 'Has body tracking' when creating a project
 2. Specify the tracking file in trx format (see [below](https://github.com/kristinbranson/APT/wiki/Body-Tracking-and-trx-file-specifications#trx-file-format)) for each movie when loading it into APT
