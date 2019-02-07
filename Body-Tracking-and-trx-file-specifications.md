@@ -2,27 +2,27 @@ APT can use body tracking data to improve part tracking performance.
 
 ## How to input body tracking data:
 1. Select 'Has body tracking' when creating a project
-2. Specify the tracking file in trx format (see [below](https://github.com/kristinbranson/APT/wiki/Body-Tracking-and-trx-file-specifications#trx-file-format)) for each movie when loading into APT
+2. Specify the tracking file in trx format (see [below](https://github.com/kristinbranson/APT/wiki/Body-Tracking-and-trx-file-specifications#trx-file-format)) for each movie when loading it into APT
 
 ## Tracking data can be used for:
 
-### Labeling
+### 1. Labeling
 
 To keep the currently selected target in the center of field of view for ease of labeling (View Menu> Center on target) and keep the target orientation the same in the field of view for ease of labeling (View Menu > Rotate video so target always pointed up). 
 
-### Tracking
+### 2. Cropping and/or Rotating images for Tracking and Training
 
 Using pre-calculated body tracking allows APT to crop and/or rotate the image around the tracked animals to  improve tracking performance. Conceptually, this means a piece of the movie centered around the tracked x,y position is cropped out of the movie frame and then that cropped piece can be rotated to align to the animal's body axis. These transformations can improve tracking in a number of ways:
 1) Cropping reduces the amount of the image the algorithm needs to search over, and centers the image on a single animal. This can be particularly helpful if you are tracking movies with multiple animals. 
 2) Orientation alignment removes "orientation" from what the tracker needs to learn by pre-rotating the image to align with the body axis of the animal.
 
-### Setting tracking parameters to use pre-calculated body tracking:
+### _How to set tracking parameters to use pre-calculated body tracking:_
 
-In Tracking Parameters > Image Processing > Body Tracking (You must have selected 'has Body Tracking' when creating project to see these options)
+In Tracking Parameters > Image Processing > Body Tracking > Target ROI (You must have selected 'has Body Tracking' when creating project to see these options)
  
 If you only have x,y tracking:
 1. Unselect _Align using trajectory theta_
-2. Set a _Radius (pixels)_ that will create a box big enough to contain your entire target animal in all poses
+2. Set a _Radius (pixels)_ that will create an ROI (region of interest) box big enough to contain your entire target animal in all poses. This parameter sets the radius (one-half the side length) of this square ROI. The center of the ROI is defined to be (trx.x,trx.y) for the target trajectory. 
 
 If you have x,y,theta tracking:
 1. Select _Align using trajectory theta_
@@ -40,6 +40,8 @@ If you have x,y,theta in freely moving animal(s):
 
 N.B. Image cropping around target can also be done using a bounding box in APT see https://github.com/kristinbranson/APT/wiki/Cropping-Movies
 
+### 3. [Neighbor Masking](https://github.com/kristinbranson/APT/wiki/Neighbor-Masking)
+
 ## Trx File Format
 
 The trx file format the APT expects is a MATLAB .mat file containing a MATLAB structure array, _trx_. The trx is an array of structs with an element for each animal (i.e., length(trx) is the number of animals/trajectories). The struct for each trajectory, trx(traj), has the following member variables.
@@ -53,6 +55,8 @@ The trx file format the APT expects is a MATLAB .mat file containing a MATLAB st
 * firstframe : First frame of the animal's trajectory (scalar).
 * endframe : Last frame of the animal's trajectory (scalar).
 * off : Offset for computing index into x, y, etc. Always equal to 1 - firstframe (scalar).
+
+If theta, a, or b don't exist for you data they can be replaced with NaNs. In these cases: (theta missing) theta alignment, and (theta,a,b missing) Neighbor Masking can not be used. 
 
 See below for an example of trx struct for a movie with 1500 frames and two tracked trajectories. The first trajectory has data for the entire movie. The second trajectory is tracked for the second half of the movie (frames 750:1500).
 
