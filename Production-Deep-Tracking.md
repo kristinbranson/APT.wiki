@@ -31,6 +31,7 @@ In this example, 2503 frames are tracked: the first 3 frames of mov1.avi (for ta
 3. Call APT methods as below.
 ```
 % Do steps 1 and 2; train a tracker and create your jsons.
+% You must be using the JRC Cluster backend!
 
 tObj = lObj.tracker; % gets current tracker
 jsons = fullfile(pwd,{'view1.json';'view2.json'}); % assumes we are in the directory containing the jsons
