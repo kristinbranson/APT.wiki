@@ -4,7 +4,7 @@ Steps:
 1. Train a tracker for your project.
 2. Create json files listing movies, trxfiles (optional), cropLocs (optional), and (mov,tgt,frm) 3-tuples to track. You will need one json for each view. 
 
-The 'toTrack' field lists (mov,tgt,frm) 3-tuples (1-based) of frames to track. The mov values (first element in 3-tuples) index the 'movieFiles' list in the json. The frame specification may be a list with 2 elements like [1,2501], indicating a range of frames to track.
+The 'toTrack' field lists (mov,tgt,frm) 3-tuples (1-based) of frames to track. The mov values (first element in 3-tuples) index the 'movieFiles' list in the json. The frame specification may be a list with 2 elements like [1,2501], indicating a (python style, with the second number being one past the end of the interval) range of frames to track. All elements of these 3-tuples are **1-based**.
 
 In this example, 2503 frames are tracked: the first 3 frames of mov1.avi (for target 1 in that movie), and the first 2500 frames of mov2.avi (for target 1 in that movie). 
 ```
@@ -35,5 +35,5 @@ In this example, 2503 frames are tracked: the first 3 frames of mov1.avi (for ta
 tObj = lObj.tracker; % gets current tracker
 jsons = fullfile(pwd,{'view1.json';'view2.json'}); % assumes we are in the directory containing the jsons
 outfiles = fullfile(pwd,{'view1.mat';'view2.mat'}); % specifies the output files for each view
-tObj.trackListFile(jsons,outfiles); % spawns bsub jobs to track per json specs
+tObj.trackListFile(jsons,outfiles); % spawns one tracking job for each view
 ```
