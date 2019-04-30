@@ -43,3 +43,8 @@ lObj.suspComputeUI; % Brings up navigation table
 
 Currently this functionality is mostly command-line only but it should be easy to add UI if useful. 
 
+## Open/Future
+
+In addition to UI, some internal reorganization of tracking results may be useful. For instance rather than always exporting to trkfiles, you might want to save a certain tracking run in the project with a certain label/id, etc. 
+
+
