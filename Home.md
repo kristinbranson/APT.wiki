@@ -2,6 +2,8 @@
 
 ## [Deep Neural Network Tracking](https://github.com/kristinbranson/APT/wiki/Deep-Neural-Network-Tracking)
 
+## [Multiple Tracking Results Comparison](https://github.com/kristinbranson/APT/wiki/Multiple-Tracking-Results-Comparison)
+
 ## [Multiview Calibrated Labeling](https://github.com/kristinbranson/APT/wiki/Multiview-Calibrated-Labeling)
 
 ## [Suspicious Outliers](https://github.com/kristinbranson/APT/wiki/Suspicious-Outliers-20171127)
