@@ -15,3 +15,5 @@ We use Conda to run APT using GPUs locally on a Windows machine.
 `conda install -c anaconda tensorflow-gpu=1.13.1 keras=2.2.4`<br>
 `conda install -c conda-forge opencv=3.4.4 hdf5storage=0.1.15 imageio=2.5.0 scikit-image=0.15.0 matplotlib=3.0.3 future=0.17.1 easydict=1.9`
 
+In APT, you should be able to choose "Conda" as the backend to use this APT conda environment.
+
