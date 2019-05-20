@@ -1,5 +1,7 @@
 ## [Introduction to APT](https://kristinbranson.github.io/APT/)
 
+## [Windows & Conda Setup Instructions](https://github.com/kristinbranson/APT/wiki/Windows-&-Conda-Setup)
+
 ## [Deep Neural Network Tracking](https://github.com/kristinbranson/APT/wiki/Deep-Neural-Network-Tracking)
 
 ## [Multiple Tracking Results Comparison](https://github.com/kristinbranson/APT/wiki/Multiple-Tracking-Results-Comparison)
