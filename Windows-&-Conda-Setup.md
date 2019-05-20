@@ -1,8 +1,7 @@
 We use Conda to run APT using GPUs locally on a Windows machine. 
-1. Download and install Anaconda Python 3.7 version for Windows:
-[https://www.anaconda.com/distribution/](https://www.anaconda.com/distribution/)
+1. Download and install Anaconda Python 3.7 version for Windows: [https://www.anaconda.com/distribution/](https://www.anaconda.com/distribution/).
 2. Download and install
-[https://developer.nvidia.com/cuda-10.0-download-archive?target_os=Windows&target_arch=x86_64&target_version=10&target_type=exenetwork](CUDA v. 10.0)
+[CUDA 10.0](https://developer.nvidia.com/cuda-10.0-download-archive?target_os=Windows&target_arch=x86_64&target_version=10&target_type=exenetwork).
 3. Start an Anaconda prompt ([Start Menu -> Anaconda3 -> Anaconda Prompt](https://github.com/kristinbranson/APT/blob/develop/docs/images/AnacondaPrompt.png)). 
 4. Update Conda. Within the Anaconda terminal, type:<br>
 `conda update conda`<br>
