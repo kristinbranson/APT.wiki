@@ -1,4 +1,10 @@
-MATLAB .mat file with .trk extension containing variables: 
+MATLAB .mat file with .trk extension
+
+Can be loaded into MATLAB using load(_trkfilename_,'-mat')__
+
+Exported labels have _labels at the end of automatically generated file name. 
+
+Contains following variables: 
 
 **pTrk** (numlandmarks x numdimensions x numframes x numtargets) - Contains the position information for tracked points (or labels), unlabeled frames have NaN values. For example: if there are two labeled body points for a single target from a single viewpoint video with 10800 frames, then pTrk is 2x2x10800, where pTrk(1,1,15) is the x coordinate of the first point for frame 15, pTrk(1,2,10400) is the y coordinate of the first point for frame 10400.
  
@@ -16,9 +22,8 @@ MATLAB .mat file with .trk extension containing variables:
 **trkInfo** Information about the tracker used, if applicable.  Empty in the case of manual labels.  
 fields: paramFile, param
 
-Exported labels have _labels at the end of automatically generated file name. 
-
 Only in CPR trk files:
+
 **pTrkFull** (numpoints x numdimensions x numreps x numframes)
 numreps: the number of CPR 'replicates' or number of 'test shapes' that are propagated using the trained regressor cascade. Some central measure of this cloud of shapes is taken to be the single tracking result. In the param.yaml, this is TestInig:Nrep.
  
