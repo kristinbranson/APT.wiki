@@ -8,15 +8,19 @@ MATLAB .mat file with .trk extension containing variables:
  
 **pTrkFrm** (1 x 1-numframes) These are the frames labeling the 3rd dimension of pTrk (and 4th dimension of pTrkFull). In some cases a TrkFile can be generated where pTrk doesn't cover the whole movie, only a subset, in which case pTrkFrm tells you which frames are covered. The usual case though is that .pTrk covers the entire movie and then .pTrkFrm will be 1:totalNumFrames. Lists all frames in pTrk file including those without tracking data. 
  
-**pTrkFull** (numpoints x numdimensions x numreps x numframes)
-numreps: the number of CPR 'replicates' or number of 'test shapes' that are propagated using the trained regressor cascade. Some central measure of this cloud of shapes is taken to be the single tracking result. In the param.yaml, this is TestInig:Nrep.
- 
-**pTrkFullFT** (size of 4thDimpTrkFull x 2) Frame-Target table labeling 4th dim of pTrkFull. 
+**pTrkconf**
 
-**pTrkiPt** (size between 1 and numpoints), e.g. [1  2]. These are which points to use (i.e. will label the first dimension of pTrk).  This allows one to, for example, train/track using points {1, 3, 7}, even though there are 8 labeled points. In that case pTrkiPt will equal [1 3 7]. So if pTrkiPt is not [], then numel(pTrkiPt) should always equal size(pTrk,1).
+**pTrklocs_DLtracker**
 
-**pTrkInfo**
+
+**trkInfo*
 Information about the tracker used, if applicable.  Empty in the case of manual labels.  
 fields: paramFile, param
 
 Exported labels have _labels at the end of automatically generated file name. 
+
+Only in CPR trk files:
+**pTrkFull** (numpoints x numdimensions x numreps x numframes)
+numreps: the number of CPR 'replicates' or number of 'test shapes' that are propagated using the trained regressor cascade. Some central measure of this cloud of shapes is taken to be the single tracking result. In the param.yaml, this is TestInig:Nrep.
+ 
+**pTrkFullFT** (size of 4thDimpTrkFull x 2) Frame-Target table labeling 4th dim of pTrkFull. 
