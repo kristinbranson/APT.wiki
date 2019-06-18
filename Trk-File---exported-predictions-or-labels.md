@@ -13,8 +13,7 @@ MATLAB .mat file with .trk extension containing variables:
 **pTrklocs_DLtracker**
 
 
-**trkInfo*
-Information about the tracker used, if applicable.  Empty in the case of manual labels.  
+**trkInfo** Information about the tracker used, if applicable.  Empty in the case of manual labels.  
 fields: paramFile, param
 
 Exported labels have _labels at the end of automatically generated file name. 
