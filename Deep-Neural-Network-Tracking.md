@@ -19,7 +19,8 @@ Entering *yes* here will result in login1 being added to the file `~/.ssh/known_
 `Offending key for IP in your computer path/.ssh/known_hosts:31',` 
 either remove that key from your .ssh/known_hosts file or contact janelia helpdesk for assistance doing so. 
    * Hung/problematic jobs need to be manually managed via "bsub" (LSF) commands on login1/login2.
-3. **Local Docker**. **Under development**. Your machine runs MATLAB on any OS, has Docker installed, and has a GPU (with appropriate dependencies installed). DL runs on your local machine using the Docker image we created for code dependencies. 
+3. **Local Docker on Linux**. Your machine runs MATLAB on Linux, has Docker installed, and has a GPU (with appropriate dependencies installed). DL runs on your local machine using the Docker image we created for code dependencies. 
+4. **Local Conda on Windows**. Your machine runs MATLAB on Windows and has a GPU. See [Windows & Conda Setup](https://github.com/kristinbranson/APT/wiki/Windows-&-Conda-Setup).
 
 Tracking with DL requires the MATLAB>=R2017a and utilizes the Parallel Computing Toolbox.
 
