@@ -8,7 +8,8 @@ This page describes setting up APT to train and track on local GPU(s) using Dock
 
 ## Test Your Installation
 Here are some test commands you can try to check that everything is working as expected:
-* `docker run hello-world`. Tests your Docker installation.
-* `docker run --runtime=nvidia --rm nvidia/cuda:9.0-base nvidia-smi`. Tests your NVidia-Docker installation.
+* In a linux terminal: `docker run hello-world`. Tests your Docker installation.
+* In a linux terminal: `docker run --runtime=nvidia --rm nvidia/cuda:9.0-base nvidia-smi`. Tests your Nvidia-Docker installation.
+
 
 
