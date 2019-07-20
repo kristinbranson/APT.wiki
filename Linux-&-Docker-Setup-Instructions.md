@@ -7,11 +7,18 @@ This page describes setting up APT to train and track on local GPU(s) using Dock
 * Run the linux post-installation steps at https://docs.docker.com/install/linux/linux-postinstall, under the section "Manage Docker as a non-root user," so that you can run docker without sudo.
 * Install nvidia-docker2 at https://github.com/NVIDIA/nvidia-docker.
 * Pull the latest APT docker image by running `docker pull bransonlabapt/apt_docker:latest` in a linux terminal. This will download the pre-built APT docker container.
+  * In some cases, you may need to pull an older docker image eg for compatibility with your hardware.
 
 ## Test Your Installation
 Here are some test commands you can try to check that everything is working as expected:
 * In a linux terminal: `docker run hello-world`. This tests your Docker installation.
-* In a linux terminal: `docker run --runtime=nvidia --rm nvidia/cuda:9.0-base nvidia-smi`. This tests your Nvidia-Docker installation.
+* In a linux terminal: `docker run --runtime=nvidia --rm nvidia/cuda nvidia-smi`. This tests your Nvidia-Docker installation.
+
+## Start APT and Configure Backend
+* Start APT as usual with `StartAPT` or `lObj = StartAPT;`.
+* Under Track> GPU/Backend Configuration, select Local (Docker).
+* Test your local Docker install by selecting Track> GPU/Backend Configuration> Test backend configuration. This will perform some tests to ensure that your Docker installation will work with APT. 
+* If all tests pass, then you are good to go with training and tracking in APT with your local GPU(s)!
 
 
 
