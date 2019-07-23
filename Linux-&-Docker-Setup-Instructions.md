@@ -1,6 +1,11 @@
 This page describes setting up APT to train and track on local GPU(s) using Docker on Linux.
 
-## Installation Steps
+## Supported Hardware
+* Our latest/current pre-built APT Docker containers use CUDA 10.1. Nvidia GPUs with Compute Capability >= 3.0 are supported. [CUDA GPUs_supported](https://en.wikipedia.org/wiki/CUDA#GPUs_supported)
+* CUDA 10.1 requires CUDA Driver versions >= 418.39 (https://docs.nvidia.com/deploy/cuda-compatibility/index.html).
+* The CUDA Driver will need to be present/installed on your machine. If it is not yet installed, you can download a driver at either i) https://developer.nvidia.com/cuda-downloads or ii) https://www.nvidia.com/Download/index.aspx. The first link downloads the entire "CUDA Toolkit", which as a convenience includes the CUDA driver. Make sure that a recent-enough version of the driver (per above) is installed.
+
+## Docker Installation
 * Install Docker by following the instructions under 
   * https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-using-the-repository and then 
   * https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1.
@@ -9,7 +14,7 @@ This page describes setting up APT to train and track on local GPU(s) using Dock
 * Pull the latest APT docker image by running `docker pull bransonlabapt/apt_docker:latest` in a linux terminal. This will download the pre-built APT docker container.
   * In some cases, you may need to pull an older docker image eg for compatibility with your hardware.
 
-## Test Your Installation
+## Test Your Docker Installation
 Here are some test commands you can try to check that everything is working as expected:
 * In a linux terminal: `docker run hello-world`. This tests your Docker installation.
 * In a linux terminal: `docker run --runtime=nvidia --rm nvidia/cuda nvidia-smi`. This tests your Nvidia-Docker installation.
