@@ -1,8 +1,8 @@
 This page describes setting up APT to train and track on local GPU(s) using Docker on Linux.
 
 ## Supported Hardware
-* Our latest/current pre-built APT Docker containers use CUDA 10.1. Nvidia GPUs with Compute Capability >= 3.0 are supported. [CUDA GPUs_supported](https://en.wikipedia.org/wiki/CUDA#GPUs_supported)
-* CUDA 10.1 requires CUDA Driver versions >= 418.39 (https://docs.nvidia.com/deploy/cuda-compatibility/index.html).
+* Our current pre-built APT Docker container uses CUDA 10.1. Nvidia GPUs with Compute Capability >= 3.0 are supported. [CUDA GPUs_supported](https://en.wikipedia.org/wiki/CUDA#GPUs_supported)
+* CUDA 10.1 requires CUDA Driver versions>=418.39 (https://docs.nvidia.com/deploy/cuda-compatibility/index.html#binary-compatibility__table-toolkit-driver).
 * The CUDA Driver will need to be present/installed on your machine. If it is not yet installed, you can download a driver at either i) https://developer.nvidia.com/cuda-downloads or ii) https://www.nvidia.com/Download/index.aspx. The first link downloads the entire "CUDA Toolkit", which as a convenience includes the CUDA driver. Make sure that a recent-enough version of the driver (per above) is installed.
 
 ## Docker Installation
