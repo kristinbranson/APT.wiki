@@ -4,9 +4,9 @@
 ## How to use APT data in JAABA
 
 ### Requirements
-Recent version of JAABA https://github.com/kristinbranson/JAABA
-APT project file (.lbl file)
-Movie tracked with APT project (.trk file)
+* Recent version of JAABA https://github.com/kristinbranson/JAABA
+* APT project file (.lbl file)
+* Movie tracked with APT project (.trk file)
 
 ## Steps for setting up JAABA project with APT features
 
