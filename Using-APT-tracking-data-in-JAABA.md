@@ -31,11 +31,39 @@ This is followed by 'Regenerate existing file?' GUI. You should select 'Leave Al
 
 ### global reference frame
 
+**Per Landmark**
+* velmag
+
 ### body reference frame
 
 **Per Landmark**
+*velmag
+*distcenter
+*ddistcenter
+*x
+*y
+*dx
+*dy
+*dtheta
+*sin
+*cos
 
 **Per Pair**
+*x
+*y
+*dx
+*dy
+*dtheta
+*sin
+*cos
+*areaswept
 
 **Per Triad**
+*area
+*darea
+*sin
+*cos
+*dangle
+*dlen
+
 
