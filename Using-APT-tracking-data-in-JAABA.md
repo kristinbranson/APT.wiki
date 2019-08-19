@@ -31,12 +31,11 @@ This is followed by 'Regenerate existing file?' GUI. You should select 'Leave Al
 
 ### Global reference frame
 
-**Per Landmark**
+### Per Landmark
+**Global reference frame**
 * velmag
 
-### Body reference frame
-
-**Per Landmark**
+**Body reference frame**
 * velmag
 * distcenter
 * ddistcenter
@@ -48,7 +47,7 @@ This is followed by 'Regenerate existing file?' GUI. You should select 'Leave Al
 * sin
 * cos
 
-**Per Pair**
+### Per Pair
 * x
 * y
 * dx
@@ -58,7 +57,7 @@ This is followed by 'Regenerate existing file?' GUI. You should select 'Leave Al
 * cos
 * areaswept
 
-**Per Triad**
+### Per Triad
 * area
 * darea
 * sin
