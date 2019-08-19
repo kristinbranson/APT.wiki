@@ -17,5 +17,8 @@ Opens APTProject GUI
 * List landmark triplets which will be used to calculate features (examples)
 * If you have custom landmark features, list feature name(s). 
 
+When finished hit 'Done', and this returns to you JAABA project set up. Proceed as normal. 
 
+After adding experiment directory to project, GUI will list apt features as missing and ask 'Generate now?' 
+Push 'Yes' button if you want to generate these features. This is followed by 'Regenerate existing file?'. You should chose 'Leave Alone' if nothing has changed since you generated body tracking based features. 
 
