@@ -3,3 +3,4 @@
 
 ## How to use APT data in JAABA
 
+1. Get JAABA code: Pull the most recent version of JAABA https://github.com/kristinbranson/JAABA
