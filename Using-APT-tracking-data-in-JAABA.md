@@ -10,7 +10,7 @@
 
 ## Steps for setting up JAABA project with APT features
 
-StartJAABA, create new project, and chose 'Target type' = Import from APT
+StartJAABA, create new project, and chose 'Target type' = Import from APT.
 
 Select APT project file (.lbl file). JAABA reads landmark information from project file. This opens APTProject GUI. 
 
