@@ -3,4 +3,8 @@
 
 ## How to use APT data in JAABA
 
-1. Get JAABA code: Pull the most recent version of JAABA https://github.com/kristinbranson/JAABA
+### requirements
+Recent version of JAABA https://github.com/kristinbranson/JAABA
+APT project file (.lbl file)
+Movie tracked with APT project (.trk file)
+
