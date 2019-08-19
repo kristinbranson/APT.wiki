@@ -3,8 +3,18 @@
 
 ## How to use APT data in JAABA
 
-### requirements
+### Requirements
 Recent version of JAABA https://github.com/kristinbranson/JAABA
 APT project file (.lbl file)
 Movie tracked with APT project (.trk file)
+
+1. StartJAABA, create new project, and chose 'Target type' = Import from APT
+2. Select APT project file (.lbl file). JAABA reads landmark information from project file.
+Opens APTProject GUI
+1. Select whether project has body tracking trx data and JAABA target type
+2. List landmark pairs which will be used to calculate features (examples)
+3. List landmark triplets which will be used to calculate features (examples)
+4. If you have custom landmark features, list feature name(s). 
+
+
 
