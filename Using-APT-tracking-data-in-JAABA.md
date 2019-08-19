@@ -15,9 +15,9 @@ StartJAABA, create new project, and chose 'Target type' = Import from APT.
 Select APT project file (.lbl file). JAABA reads landmark information from project file. This opens APTProject GUI. 
 
 In APTProject GUI:
-* Select whether project has body tracking trx data and JAABA target type
-* List landmark pairs which will be used to calculate features (examples)
-* List landmark triplets which will be used to calculate features (examples)
+* Select whether project has body tracking trx data and if it does JAABA target type
+* List landmark pairs which will be used to calculate features ('1 2, 2 3')
+* List landmark triplets which will be used to calculate features ('1 2 3, 2 3 4')
 * If you have custom landmark features, list feature name(s). 
 
 When finished hit 'Done', and this returns to you JAABA project set up. Proceed as normal for JAABA projects. 
