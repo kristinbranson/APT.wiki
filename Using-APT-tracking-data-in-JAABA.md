@@ -37,33 +37,33 @@ This is followed by 'Regenerate existing file?' GUI. You should select 'Leave Al
 ### body reference frame
 
 **Per Landmark**
-*velmag
-*distcenter
-*ddistcenter
-*x
-*y
-*dx
-*dy
-*dtheta
-*sin
-*cos
+* velmag
+* distcenter
+* ddistcenter
+* x
+* y
+* dx
+* dy
+* dtheta
+* sin
+* cos
 
 **Per Pair**
-*x
-*y
-*dx
-*dy
-*dtheta
-*sin
-*cos
-*areaswept
+* x
+* y
+* dx
+* dy
+* dtheta
+* sin
+* cos
+* areaswept
 
 **Per Triad**
-*area
-*darea
-*sin
-*cos
-*dangle
-*dlen
+* area
+* darea
+* sin
+* cos
+* dangle
+* dlen
 
 
