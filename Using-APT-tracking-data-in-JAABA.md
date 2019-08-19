@@ -8,8 +8,10 @@ Recent version of JAABA https://github.com/kristinbranson/JAABA
 APT project file (.lbl file)
 Movie tracked with APT project (.trk file)
 
-* StartJAABA, create new project, and chose 'Target type' = Import from APT
-* Select APT project file (.lbl file). JAABA reads landmark information from project file.
+## Steps for setting up JAABA project with APT features
+
+StartJAABA, create new project, and chose 'Target type' = Import from APT
+Select APT project file (.lbl file). JAABA reads landmark information from project file.
 
 Opens APTProject GUI
 * Select whether project has body tracking trx data and JAABA target type
@@ -17,8 +19,8 @@ Opens APTProject GUI
 * List landmark triplets which will be used to calculate features (examples)
 * If you have custom landmark features, list feature name(s). 
 
-When finished hit 'Done', and this returns to you JAABA project set up. Proceed as normal. 
+When finished hit 'Done', and this returns to you JAABA project set up. Proceed as normal choosing . 
 
 After adding experiment directory to project, GUI will list apt features as missing and ask 'Generate now?' 
-Push 'Yes' button if you want to generate these features. This is followed by 'Regenerate existing file?'. You should chose 'Leave Alone' if nothing has changed since you generated body tracking based features. 
+Push 'Yes' button if you want to generate APT features. This is followed by 'Regenerate existing file?' GUI. You should select 'Leave Alone' if nothing has changed since you generated body tracking based features. 
 
