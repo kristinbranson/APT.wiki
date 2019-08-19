@@ -29,8 +29,6 @@ This is followed by 'Regenerate existing file?' GUI. You should select 'Leave Al
 
 ## Features computed
 
-### Global reference frame
-
 ### Per Landmark
 **Global reference frame**
 * velmag
