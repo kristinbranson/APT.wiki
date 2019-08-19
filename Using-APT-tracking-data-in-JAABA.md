@@ -29,12 +29,12 @@ This is followed by 'Regenerate existing file?' GUI. You should select 'Leave Al
 
 ## Features computes
 
-### global reference frame
+### Global reference frame
 
 **Per Landmark**
 * velmag
 
-### body reference frame
+### Body reference frame
 
 **Per Landmark**
 * velmag
