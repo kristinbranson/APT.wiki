@@ -27,7 +27,7 @@ Push 'Yes' button if you want to generate APT features.
 
 This is followed by 'Regenerate existing file?' GUI. You should select 'Leave Alone' if nothing has changed since you generated body tracking based features. 
 
-## Features computes
+## Features computed
 
 ### Global reference frame
 
