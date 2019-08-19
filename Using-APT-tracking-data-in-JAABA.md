@@ -14,14 +14,16 @@ StartJAABA, create new project, and chose 'Target type' = Import from APT
 
 Select APT project file (.lbl file). JAABA reads landmark information from project file. This opens APTProject GUI. 
 
-In APTProject GUI
+In APTProject GUI:
 * Select whether project has body tracking trx data and JAABA target type
 * List landmark pairs which will be used to calculate features (examples)
 * List landmark triplets which will be used to calculate features (examples)
 * If you have custom landmark features, list feature name(s). 
 
-When finished hit 'Done', and this returns to you JAABA project set up. Proceed as normal choosing . 
+When finished hit 'Done', and this returns to you JAABA project set up. Proceed as normal for JAABA projects. 
 
 After adding experiment directory to project, GUI will list apt features as missing and ask 'Generate now?' 
-Push 'Yes' button if you want to generate APT features. This is followed by 'Regenerate existing file?' GUI. You should select 'Leave Alone' if nothing has changed since you generated body tracking based features. 
+Push 'Yes' button if you want to generate APT features. 
+
+This is followed by 'Regenerate existing file?' GUI. You should select 'Leave Alone' if nothing has changed since you generated body tracking based features. 
 
