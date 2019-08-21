@@ -31,10 +31,10 @@ This is followed by 'Regenerate existing file?' GUI. You should select 'Leave Al
 
 ### Per Landmark
 **Global reference frame**
-* velmag
+* velmag - velocity magnitude in global reference frame
 
 **Body reference frame**
-* velmag
+* velmag - 
 * distcenter
 * ddistcenter
 * x
