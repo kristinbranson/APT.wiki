@@ -1,6 +1,6 @@
 The Label Overlay Montage (available under the Label> menu) superposes all labeled frames in your project, giving you a global view of the pose distribution of labels in your project. With all labeled frames superposed, outliers or mislabeled frames can be readily identified.
 
-<img src="https://github.com/kristinbranson/APT/blob/develop/doc/images/mouseoverlay.png" width="400">
+<img src="https://github.com/kristinbranson/APT/blob/develop/docs/images/mouseoverlay.png" width="400">
 
 Left-clicking the overlay plot singles out and selects one particular pose or labeled frame. Details of the selection are shown in the title of the plot. Right-clicking enables navigation within APT to this frame, as well as adjusting the marker sizes used in the plot.
 
