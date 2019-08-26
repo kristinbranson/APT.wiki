@@ -77,7 +77,7 @@ tfsucc = aws.launchInstance()
 
 ## Training
 
-<img src="https://github.com/kristinbranson/APT/blob/feature/deeptrack/doc/images/dltrnmon.png" width="400">
+<img src="https://github.com/kristinbranson/APT/blob/develop/docs/images/dltrnmon.png" width="400">
 
 
 When APT Trains or Tracks with a DL tracker, a system call is made and DL runs in a separate process either locally or in the remote cloud. As the DL library refines a model or produces tracking output, a second background process, spawned in MATLAB using the Parallel Toolbox, monitors the DL process.
