@@ -5,7 +5,7 @@ Use of Neighbor Masking requires that a project:
 1. Contain trajectories (trx) giving positions of target animals. The trx fields .x, .y, .theta, .a, .b are used/required depending on the method selected.
 2. Supplies a function that reads/generates a background image for a given movie.
 
-<img src="https://github.com/kristinbranson/APT/blob/develop/doc/images/maskedNeighbor.png" width="150">
+<img src="https://github.com/kristinbranson/APT/blob/develop/docs/images/maskedNeighbor.png" width="150">
 
 In the above before/after pair of images, a neighboring target is erased via Neighbor Masking.
 
