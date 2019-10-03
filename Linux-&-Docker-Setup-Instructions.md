@@ -6,18 +6,17 @@ This page describes setting up APT to train and track on local GPU(s) using Dock
 * The CUDA Driver will need to be present/installed on your machine. If it is not yet installed, you can download a driver at either i) https://developer.nvidia.com/cuda-downloads or ii) https://www.nvidia.com/Download/index.aspx. The first link downloads the entire "CUDA Toolkit", which as a convenience includes the CUDA driver. Make sure that a recent-enough version of the driver (per above) is installed.
 
 ## Docker Installation
-* Install Docker by following the instructions under 
-  * https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-using-the-repository and then 
-  * https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1.
+* **APT requires Docker version 19.03 or later.** Install Docker by following the instructions at https://docs.docker.com/install/linux/docker-ce/ubuntu.
+  * If you have an older version of Docker (pre-19.03), make sure to uninstall the old version first as described in the instructions.
 * Run the linux post-installation steps at https://docs.docker.com/install/linux/linux-postinstall, under the section "Manage Docker as a non-root user," so that you can run docker without sudo.
-* Install nvidia-docker2 at https://github.com/NVIDIA/nvidia-docker.
+* Install nvidia-docker at https://github.com/NVIDIA/nvidia-docker.
 * Pull the latest APT docker image by running `docker pull bransonlabapt/apt_docker:latest` in a linux terminal. This will download the pre-built APT docker container.
   * In some cases, you may need to pull an older docker image eg for compatibility with your hardware.
 
 ## Test Your Docker Installation
 Here are some test commands you can try to check that everything is working as expected:
 * In a linux terminal: `docker run hello-world`. This tests your Docker installation.
-* In a linux terminal: `docker run --runtime=nvidia --rm nvidia/cuda nvidia-smi`. This tests your Nvidia-Docker installation.
+* In a linux terminal: `docker run --gpus all nvidia/cuda:9.0-base nvidia-smi`. This tests your Nvidia-Docker installation.
 
 ## Start APT and Configure Backend
 * Start APT as usual with `StartAPT` or `lObj = StartAPT;`.
