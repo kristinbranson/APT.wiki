@@ -6,6 +6,10 @@
 
 ## [Deep Neural Network Tracking](https://github.com/kristinbranson/APT/wiki/Deep-Neural-Network-Tracking)
 
+## [Labeling and Predicting Occlusions](https://github.com/kristinbranson/APT/wiki/Labeling-and-Predicting-Occlusions)
+
+## [Production Deep Tracking](https://github.com/kristinbranson/APT/wiki/Production-Deep-Tracking)
+
 ## [Multiple Tracking Results Comparison](https://github.com/kristinbranson/APT/wiki/Multiple-Tracking-Results-Comparison)
 
 ## [Multiview Calibrated Labeling](https://github.com/kristinbranson/APT/wiki/Multiview-Calibrated-Labeling)
@@ -13,8 +17,6 @@
 ## [Suspicious Outliers](https://github.com/kristinbranson/APT/wiki/Suspicious-Outliers-20171127)
 
 ## [Cropping Movies](https://github.com/kristinbranson/APT/wiki/Cropping-Movies)
-
-## [Production Deep Tracking](https://github.com/kristinbranson/APT/wiki/Production-Deep-Tracking)
 
 ## [Label Overlay Montage](https://github.com/kristinbranson/APT/wiki/Label-Overlay-Montage)
 
