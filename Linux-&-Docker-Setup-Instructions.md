@@ -21,7 +21,7 @@ Here are some test commands you can try to check that everything is working as e
 ## Start APT and Configure Backend
 * Start APT as usual with `StartAPT` or `lObj = StartAPT;` (not inside docker).
 * Under Track> GPU/Backend Configuration, select Docker.
-* Defaults to local host, if using remote host set using Under Track> GPU/Backend Configuration,(Docker) set remote host ...
+* Defaults to local host, if using remote host you can set using Track> GPU/Backend Configuration,(Docker) set remote host ...
 * Test your Docker installation by selecting Track> GPU/Backend Configuration> Test backend configuration. This will perform some tests to ensure that your Docker installation will work with APT. 
 * If all tests pass, then you are good to go with training and tracking in APT with your local GPU(s)!
 
