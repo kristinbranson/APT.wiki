@@ -19,7 +19,7 @@ Here are some test commands you can try to check that everything is working as e
 * In a linux terminal: `docker run --gpus all nvidia/cuda:9.0-base nvidia-smi`. This tests your Nvidia-Docker installation.
 
 ## Start APT and Configure Backend
-* Start APT as usual with `StartAPT` or `lObj = StartAPT;`.
+* Start APT as usual with `StartAPT` or `lObj = StartAPT;` (not inside docker).
 * Under Track> GPU/Backend Configuration, select Local (Docker).
 * Test your Docker installation by selecting Track> GPU/Backend Configuration> Test backend configuration. This will perform some tests to ensure that your Docker installation will work with APT. 
 * If all tests pass, then you are good to go with training and tracking in APT with your local GPU(s)!
