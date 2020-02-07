@@ -10,20 +10,20 @@
 
 ## Steps for setting up JAABA project with APT features
 
-StartJAABA, create new project, and chose 'Target type' = Import from APT.
+StartJAABA, create a new project and chose 'Target type' = Import from APT.
 
-Select APT project file (.lbl file). JAABA reads landmark information from project file. This opens APTProject GUI. 
+Select the APT project file (.lbl file). JAABA reads landmark information from the project file. This opens the APTProject GUI. 
 
 In APTProject GUI:
 * Select whether project has body tracking trx data and if it does JAABA target type
-* List landmark pairs which will be used to calculate features ('1 2, 2 3')
-* List landmark triplets which will be used to calculate features ('1 2 3, 2 3 4')
-* If you have custom landmark features, list feature name(s). 
+* List landmark pairs that will be used to calculate features ('1 2, 2 3'). The order within a pair does not matter. '1 2' is same as '2 1'
+* List landmark triplets that will be used to calculate features ('1 2 3, 2 3 4'). Order within a triad does not matter if the second point is the same i.e., '1 2 3' is same as '3 2 1', but not '1 3 2'.
+* If you want to use customized features, list the name of the features.  
 
-When finished hit 'Done', and this returns to you JAABA project set up. Proceed as normal for JAABA projects. 
+When finished hit 'Done', and this returns to your JAABA project set up. Proceed as normal for JAABA projects. 
 
-After adding experiment directory to project, GUI will list apt features as missing and ask 'Generate now?' 
-Push 'Yes' button if you want to generate APT features. 
+After adding the experiment directory to project, GUI will list apt features as missing and ask 'Generate now?' 
+Push the 'Yes' button if you want to generate APT features. 
 
 This is followed by 'Regenerate existing file?' GUI. You should select 'Leave Alone' if nothing has changed since you generated body tracking based features. 
 
@@ -34,33 +34,36 @@ This is followed by 'Regenerate existing file?' GUI. You should select 'Leave Al
 * velmag - velocity magnitude in global reference frame
 
 **Body reference frame**
-* velmag - 
-* distcenter
-* ddistcenter
-* x
-* y
-* dx
-* dy
-* dtheta
-* sin
-* cos
+* velmag - velocity magnitude
+* distcenter - distance to trx center.
+* ddistcenter - time derivative of distance to trx center
+* x - x location with trx center as the origin
+* y - y location with trx center as the origin
+* dx - time derivative of x location
+* dy - time derivative of y location
+* dtheta - time derivative of angle to the trx center
+* sin - sin of the above angle
+* cos - cos of the above angle
 
 ### Per Pair
-* x
-* y
-* dx
-* dy
-* dtheta
-* sin
-* cos
-* areaswept
+* x - x location of second landmark relative to first landmark
+* y - y location of second landmark relative to first landmark
+* dx - time derivative of above
+* dy - time derivative of above
+* dtheta - time derivative of angle of second land landmark relative to first.
+* sin - sin of the above angle
+* cos - cos of the above angle
+* areaswept - area between the segments between landmark 1 and landmark 2 at time t and t + 1
+* dist - Distance between the pairs
+* ddist - time derivative of the above distance.
+
 
 ### Per Triad
-* area
-* darea
-* sin
-* cos
-* dangle
-* dlen
+* area - Area of the triangle
+* darea - time derivative of above area
+* sin - sin of the angle p1 - p2 - p3
+* cos - cos of the same angle.
+* dangle - time derivative of the above angle.
+* dlen - difference between the length of segment p1-p2 and p2-p3.
 
 
