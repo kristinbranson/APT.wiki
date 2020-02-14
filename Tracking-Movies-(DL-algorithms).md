@@ -6,23 +6,23 @@ This method lets you track the movies loaded into the project (using any GPU bac
 ## 2. With the GUI open using command line. 
 This method allows you to track movies that internal or external to your APT project (using any GPU backend). 
 
-First, start APT using `lObj = StartAPT;`, open your project, and then select the trained tracker (non-CPR) that you want to use for tracking.
+First, **start APT** using `lObj = StartAPT;`, **open your project**, and then **select the trained tracker **(non-CPR) that you want to use for tracking.
 
-Then you will run `lObj.tracker.track({'movies to track'},'trkfiles',{'trkfilenames for movies'})` from the MATLAB command line. 
+Then you will **run **`lObj.tracker.track({'movies to track'},'trkfiles',{'trkfilenames for movies'})` from the MATLAB command line. 
 
 `lObj.tracker.track({'/path/to/movie.avi'},'trkfiles',{'/path/to/out.trk'})` -  tracks the movie specified in the cell array `{'/path/to/movie.avi'}`, writing the predictions to the file specified by `'trkfiles',{trkfilename for movie'}`. 
 
-If tracking multiple movies, use cell arrays to list movies and trk output files: `lObj.tracker.track({'/path/to/movie1.avi';'/path/to/movie2.avi'},'trkfiles',{'/path/to/outputmovie1.trk';'/path/to/outputmovie2.trk'})`. 
+**If tracking multiple movies**, use cell arrays to list movies and trk output files: `lObj.tracker.track({'/path/to/movie1.avi';'/path/to/movie2.avi'},'trkfiles',{'/path/to/outputmovie1.trk';'/path/to/outputmovie2.trk'})`. 
 
 Note the order of all variables must correspond to the order of the movies in the initial cell array. If a single GPU is available the movies will be tracked serially, otherwise in parallel. 
 
-Additional variables:
+**Additional variables:**
 
 `'trxfiles',{'/path/to/bodytracking.mat'}` - must be set for projects with body tracking. 
 
 `'cropRois', {[xlo,ylo,xhi,yhi]}` - must be set for projects with cropping. 
 
-Optional variables: 
+**Optional variables: **
 
 `'f0',[startframe],'f1',[endframe]` - set a range of frames to track from f0 to f1.
 
