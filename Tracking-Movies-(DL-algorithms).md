@@ -5,12 +5,14 @@ This method lets you track the movies loaded into the project (using any GPU bac
 
 ## 2. With the GUI open using command line. 
 This method allows you to track movies that internal or external to your APT project (using any GPU backend). 
+
 First, start APT `lObj = StartAPT;`, open project, and choose the tracker that you want to use (non-CPR).
 Then you will run `lObj.tracker.track({'movies to track'},'trkfiles',{'trkfilenames for movies'})` from the MATLAB command line. 
 
 `lObj.tracker.track({'movies to track'},'trkfiles',{'trkfilenames for movies'})` tracks the movies in the cell array `{'movies to track'}`, writing the predictions to the files specified by `'trkfiles',{trkfilename for movie'}`. Note the order much match the order of movies listed in the first cell array. If a single GPU is available, movies will track serially, otherwise in parallel. 
 
 Additional variables:
+
 `'trxfiles',{'trxfiles'}` - must be set for projects with body tracking. 
 
 `'cropRois', {[xlo,ylo,xhi,yhi]}` - must be set for projects with cropping. 
@@ -18,7 +20,10 @@ Additional variables:
 Optional variables: 
 
 `'f0',[startframe],'f1',[endframe]` - set a range of frames to track from f0 to f1.
+
 `'targets',{[Tgts(x),Tgts(y)]}` - select which targets to track for projects with body tracking. 
+
+
 
 
 
