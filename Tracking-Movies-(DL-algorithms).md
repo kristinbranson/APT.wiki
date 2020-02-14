@@ -20,15 +20,15 @@ Note the order of all variables must correspond to the order of the movies in th
 
 **Additional variables:**
 
-`'trxfiles',{'/path/to/bodytracking.mat'}` - must be set for projects with body tracking. 
+`'trxfiles',{'/path/to/bodytracking.mat'}` - **must be set for projects with body tracking**. 
 
-`'cropRois', {[xlo,ylo,xhi,yhi]}` - must be set for projects with cropping. 
+`'cropRois', {[xlo,ylo,xhi,yhi]}` - **must be set for projects with cropping**. 
 
 **Optional variables:**
 
 `'f0',[startframe],'f1',[endframe]` - set a range of frames to track from f0 to f1.
 
-`'targets',{[Tgts(x),Tgts(y)]}` - select which targets to track for projects with body tracking. 
+`'targets',{[Tgts Id Nums]}` - select which targets to track for projects with body tracking. 
 
 
 
