@@ -33,10 +33,13 @@ Note the order of all variables must correspond to the order of the movies in th
 
 **Examples:**
 
-Track two movies of a group of animals with body tracking. For movie1, track targets 2 and 4 for 500 frames from 1000:1499, and for movie2, track targets 1, 3, and 5 for 1500 from frames 2500:3999
+1. Track two movies of a group of animals with body tracking. For movie1, track targets 2 and 4 for 500 frames from 1000:1499, and for movie2, track targets 1, 3, and 5 for 1500 from frames 2500:3999
+
 `lObj.tracker.track({'/path/to/movie1.avi';'/path/to/movie2.avi'},'trkfiles',{'/path/to/outputmovie1.trk';'/path/to/outputmovie2.trk'},'trxfiles',{'/path/to/bodytrackingmovie1.mat';'/path/to/bodytrackingmovie2.mat'},'f0',[1000,2500],'f1',[1499,3999],'targets',{[2,4];[1,3,5]})`
 
+2. Track 3 movies with 860 (w) x 300 (h) crops
 
+lObj.tracker.track({'/path/to/movie1.avi';'/path/to/movie2.avi';'/path/to/movie3.avi'},'trkfiles',{'/path/to/outputmovie1.trk';'/path/to/outputmovie2.trk';'/path/to/outputmovie3.trk'},'cropRois', {[10,15,870,315]; [22,7,882,307];[41,32,901,332]}},
 
 
 
