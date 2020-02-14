@@ -42,10 +42,13 @@ Note the order of all variables must correspond to the order of the movies in th
 `lObj.tracker.track({'/path/to/movie1.avi';'/path/to/movie2.avi';'/path/to/movie3.avi'},'trkfiles',{'/path/to/outputmovie1.trk';'/path/to/outputmovie2.trk';'/path/to/outputmovie3.trk'},'cropRois', {[10,15,870,315]; [22,7,882,307];[41,32,901,332]})`
 
 
-Note - you can figure out default trk output file name for a project&tracker using:
+Note - you can figure out the default trk file name for a project & tracker using:
 
 `tmp = lObj.movieFilesAllFull(1);`
+
 `temp = defaultTrkFileName(lObj,tmp{:});`
+
 `[~,a,b] = fileparts(temp);`
+
 `trkname = [a,b];`
 
