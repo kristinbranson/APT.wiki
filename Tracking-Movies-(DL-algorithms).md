@@ -10,9 +10,10 @@ First, **start APT** using `lObj = StartAPT;`, **open your project**, and then *
 
 Then you will **run** `lObj.tracker.track({'movies to track'},'trkfiles',{'trkfilenames for movies'})` from the MATLAB command line. 
 
+**Always required variables:**
+
 `lObj.tracker.track({'/path/to/movie.avi'},'trkfiles',{'/path/to/out.trk'})` -  tracks the movie specified in the cell array `{'/path/to/movie.avi'}`, writing the predictions to the file specified by `'trkfiles',{trkfilename for movie'}`. 
 
-**Always required variables:**
 **If tracking multiple movies**, use cell arrays to list movies and trk output files: `lObj.tracker.track({'/path/to/movie1.avi';'/path/to/movie2.avi'},'trkfiles',{'/path/to/outputmovie1.trk';'/path/to/outputmovie2.trk'})`. 
 
 Note the order of all variables must correspond to the order of the movies in the initial cell array. If a single GPU is available the movies will be tracked serially, otherwise in parallel. 
