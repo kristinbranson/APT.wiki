@@ -21,7 +21,7 @@ Note the order of all variables must correspond to the order of the movies in th
 
 **Additional variables:**
 
-`'trxfiles',{'/path/to/bodytracking.mat'}` - must be set for projects with [body tracking](oihpohoiho). 
+`'trxfiles',{'/path/to/bodytracking.mat'}` - must be set for projects with [body tracking](https://github.com/kristinbranson/APT/wiki/Body-Tracking-and-trx-file-specifications). 
 
 `'cropRois', {[xlo,ylo,xhi,yhi]}` - **must be set for projects with cropping**. 
 
