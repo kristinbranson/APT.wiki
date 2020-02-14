@@ -14,23 +14,27 @@ Then you will **run** `lObj.tracker.track({'movies to track'},'trkfiles',{'trkfi
 
 `lObj.tracker.track({'/path/to/movie.avi'},'trkfiles',{'/path/to/out.trk'})` -  tracks the movie specified in the cell array `{'/path/to/movie.avi'}`, writing the predictions to the file specified by `'trkfiles',{trkfilename for movie'}`. 
 
-**If tracking multiple movies**, use cell arrays to list all variables: 
+**If tracking multiple movies**, use cell arrays to list all variables for example: 
 `lObj.tracker.track({'/path/to/movie1.avi';'/path/to/movie2.avi'},'trkfiles',{'/path/to/outputmovie1.trk';'/path/to/outputmovie2.trk'})`. 
 
 Note the order of all variables must correspond to the order of the movies in the initial cell array. If a single GPU is available the movies will be tracked serially, otherwise in parallel. 
 
 **Additional variables:**
 
-`'trxfiles',{'/path/to/bodytracking.mat'}` - must be set for projects with [body tracking](https://github.com/kristinbranson/APT/wiki/Body-Tracking-and-trx-file-specifications). 
+`'trxfiles',{'/path/to/bodytrackingmovie1.mat';'/path/to/bodytrackingmovie2.mat'}` - **must be set for projects with [body tracking](https://github.com/kristinbranson/APT/wiki/Body-Tracking-and-trx-file-specifications)**. 
 
-`'cropRois', {[xlo,ylo,xhi,yhi]}` - **must be set for projects with [cropping](https://github.com/kristinbranson/APT/wiki/Cropping-Movies)**. 
+`'cropRois', {mov1 [xlo,ylo,xhi,yhi]; mov2 [xlo,ylo,xhi,yhi]}` - **must be set for projects with [cropping](https://github.com/kristinbranson/APT/wiki/Cropping-Movies)**. 
 
 **Optional variables:**
 
-`'f0',[startframe],'f1',[endframe]` - set a range of frames to track from f0 to f1.
+`'f0',[firstframe2track movie1,firstframe2track movie2],'f1',[lastframe2track movie1,lastframe2track movie2 ]` - set a range of frames to track from f0 to f1. If not specified, all frames will be tracked. 
 
-`'targets',{[Tgts Id Nums]}` - select which targets to track for projects with body tracking. 
+`'targets',{[array of Tgts Ids to track in movie1];[arrary of Tgts Ids to track in movie2]}` - select which targets to track for projects with body tracking. If not specified, all targets will be tracked.
 
+**Examples:**
+
+Track two movies of a group of animals with body tracking. For movie1, track targets 2 and 4 for 500 frames from 1000:1499, and for movie2, track targets 1, 3, and 5 for 1500 from frames 2500:3999
+`lObj.tracker.track({'/path/to/movie1.avi';'/path/to/movie2.avi'},'trkfiles',{'/path/to/outputmovie1.trk';'/path/to/outputmovie2.trk'},'trxfiles',{'/path/to/bodytrackingmovie1.mat';'/path/to/bodytrackingmovie2.mat'},'f0',[1000,2500],'f1',[1499,3999],'targets',{[2,4];[1,3,5]})`
 
 
 
