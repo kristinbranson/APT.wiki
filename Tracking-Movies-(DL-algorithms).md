@@ -5,6 +5,8 @@ This method lets you track the movies loaded into the project (using any GPU bac
 ## 2. With the GUI open using command line. 
 This method allows you to track movies that internal or external to your APT project (using any GPU backend). 
 How to use:
-1. Start APT `lObj = StartApt`, open project, and choose the tracker that you want to use (non-CPR).
-2. Run `lObj.tracker.track({'movies to track'},'trkfiles',{trkfilename for movies'})`
+1. Start APT `lObj = StartAPT;`, open project, and choose the tracker that you want to use (non-CPR).
+2. Run `lObj.tracker.track({'movies to track'},'trkfiles',{'trkfilenames for movies'})`. This will track the movies in the cell array `{'movies to track'}`, writing the predictions to the files specified by `'trkfiles',{trkfilename for movie'}`. Note the order much match the order of movies listed in the first cell array. 
+
+
 
