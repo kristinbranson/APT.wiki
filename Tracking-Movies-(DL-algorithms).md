@@ -39,7 +39,7 @@ Note the order of all variables must correspond to the order of the movies in th
 
 2. Track 3 movies with 860 (w) x 300 (h) crops
 
-lObj.tracker.track({'/path/to/movie1.avi';'/path/to/movie2.avi';'/path/to/movie3.avi'},'trkfiles',{'/path/to/outputmovie1.trk';'/path/to/outputmovie2.trk';'/path/to/outputmovie3.trk'},'cropRois', {[10,15,870,315]; [22,7,882,307];[41,32,901,332]}},
+`lObj.tracker.track({'/path/to/movie1.avi';'/path/to/movie2.avi';'/path/to/movie3.avi'},'trkfiles',{'/path/to/outputmovie1.trk';'/path/to/outputmovie2.trk';'/path/to/outputmovie3.trk'},'cropRois', {[10,15,870,315]; [22,7,882,307];[41,32,901,332]})`
 
 
 
