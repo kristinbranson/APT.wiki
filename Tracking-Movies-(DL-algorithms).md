@@ -3,7 +3,7 @@
 This method lets you track the movies loaded into the project (using any GPU backend). The frames to be tracked are specified by the drop down menu below the 'Track' button. The 'current' tracker will be used. The 'current' is based on which Track > Tracking algorithm is selected. The predictions created by tracking in the GUI will be displayed as 'predictions', and can be exported to trk files using File > Import/Export > Export Predictions to Trk File (Current Movie) or Track > Export current tracking results > current movie or all movies. 
 
 
-## 2. With the GUI open using command line to track any movie. 
+## 2. With the GUI open, use command line to track any movie. 
 This method allows you to track movies that internal or external to your APT project (using any GPU backend). 
 
 First, **start APT** using `lObj = StartAPT;`, **open your project**, and then **select the trained tracker** (non-CPR) that you want to use for tracking.
