@@ -1,9 +1,9 @@
 ## There are two main ways to track movies using GPUs:
-## 1. 'Track' button in the GUI
+## 1. 'Track' button in the GUI to track movies in the project.
 This method lets you track the movies loaded into the project (using any GPU backend). The frames to be tracked are specified by the drop down menu below the 'Track' button. The 'current' tracker will be used. The 'current' is based on which Track > Tracking algorithm is selected. The predictions created by tracking in the GUI will be displayed as 'predictions', and can be exported to trk files using File > Import/Export > Export Predictions to Trk File (Current Movie) or Track > Export current tracking results > current movie or all movies. 
 
 
-## 2. With the GUI open using command line. 
+## 2. With the GUI open using command line to track any movie. 
 This method allows you to track movies that internal or external to your APT project (using any GPU backend). 
 
 First, **start APT** using `lObj = StartAPT;`, **open your project**, and then **select the trained tracker** (non-CPR) that you want to use for tracking.
@@ -12,12 +12,10 @@ Then you will **run** `lObj.tracker.track({'movies to track'},'trkfiles',{'trkfi
 
 **Always required variables:**
 
-`lObj.tracker.track({'/path/to/movie.avi'},'trkfiles',{'/path/to/out.trk'})` -  tracks the movie specified in the cell array `{'/path/to/movie.avi'}`, writing the predictions to the file specified by `'trkfiles',{trkfilename for movie'}`. 
+`lObj.tracker.track({'/path/to/movie.avi'},'trkfiles',{'/path/to/out.trk'})` -  tracks the movie specified in the initial cell array `{'/path/to/movie.avi'}` and outputs the predictions to the file specified by `'trkfiles',{trkfilename for movie'}`. 
 
 **If tracking multiple movies**, use cell arrays to list all variables for example: 
-`lObj.tracker.track({'/path/to/movie1.avi';'/path/to/movie2.avi'},'trkfiles',{'/path/to/outputmovie1.trk';'/path/to/outputmovie2.trk'})`. 
-
-Note the order of all variables must correspond to the order of the movies in the initial cell array. If a single GPU is available the movies will be tracked serially, otherwise in parallel. 
+`lObj.tracker.track({'/path/to/movie1.avi';'/path/to/movie2.avi'},'trkfiles',{'/path/to/outputmovie1.trk';'/path/to/outputmovie2.trk'})`. Note the order of all variables must correspond to the order of the movies in the initial cell array. If a single GPU is available the movies will be tracked serially, otherwise in parallel. 
 
 **Additional variables:**
 
@@ -27,9 +25,9 @@ Note the order of all variables must correspond to the order of the movies in th
 
 **Optional variables:**
 
-`'f0',[firstframe2track movie1,firstframe2track movie2],'f1',[lastframe2track movie1,lastframe2track movie2 ]` - set a range of frames to track from f0 to f1. If not specified, all frames will be tracked. 
+`'f0',[firstframe2track movie1,firstframe2track movie2],'f1',[lastframe2track movie1,lastframe2track movie2 ]` - set a range of frames to track from f0:f1 for each movie. If not specified, all frames will be tracked. 
 
-`'targets',{[array of Tgts Ids to track in movie1];[arrary of Tgts Ids to track in movie2]}` - select which targets to track for projects with body tracking. If not specified, all targets will be tracked.
+`'targets',{[array of Tgts Ids to track in movie1];[arrary of Tgts Ids to track in movie2]}` - set which targets to track in each movie for projects with body tracking. If not specified, all targets will be tracked.
 
 **Examples:**
 
@@ -40,6 +38,8 @@ Note the order of all variables must correspond to the order of the movies in th
 2. Track three movies with 860 (w) x 300 (h) crops
 
 `lObj.tracker.track({'/path/to/movie1.avi';'/path/to/movie2.avi';'/path/to/movie3.avi'},'trkfiles',{'/path/to/outputmovie1.trk';'/path/to/outputmovie2.trk';'/path/to/outputmovie3.trk'},'cropRois', {[10,15,870,315]; [22,7,882,307];[41,32,901,332]})`
+
+
 
 
 Note - you can figure out the default trk file name for a project & tracker using:
