@@ -21,7 +21,7 @@ Then you will **run** `lObj.tracker.track({'movies to track'},'trkfiles',{'trkfi
 
 `'trxfiles',{'/path/to/bodytrackingmovie1.mat';'/path/to/bodytrackingmovie2.mat'}` - **must be set for projects with [body tracking](https://github.com/kristinbranson/APT/wiki/Body-Tracking-and-trx-file-specifications)**. 
 
-`'cropRois', {mov1 [xlo,ylo,xhi,yhi]; mov2 [xlo,ylo,xhi,yhi]}` - **must be set for projects with [cropping](https://github.com/kristinbranson/APT/wiki/Cropping-Movies)**. 
+`'cropRois', {[mov1xlo,mov1xhi,mov1ylo,mov1yhi]; [mov2xlo,mov2xhi,mov2ylo,mov2yhi]}` - **must be set for projects with [cropping](https://github.com/kristinbranson/APT/wiki/Cropping-Movies)**. 
 
 **Optional variables:**
 
@@ -37,7 +37,7 @@ Then you will **run** `lObj.tracker.track({'movies to track'},'trkfiles',{'trkfi
 
 2. Track three movies with 860 (w) x 300 (h) crops
 
-`lObj.tracker.track({'/path/to/movie1.avi';'/path/to/movie2.avi';'/path/to/movie3.avi'},'trkfiles',{'/path/to/outputmovie1.trk';'/path/to/outputmovie2.trk';'/path/to/outputmovie3.trk'},'cropRois', {[10,15,870,315]; [22,7,882,307];[41,32,901,332]})`
+`lObj.tracker.track({'/path/to/movie1.avi';'/path/to/movie2.avi';'/path/to/movie3.avi'},'trkfiles',{'/path/to/outputmovie1.trk';'/path/to/outputmovie2.trk';'/path/to/outputmovie3.trk'},'cropRois', {[10,870,15,315]; [22,882,7,307];[41,901,32,332]})`
 
 
 
