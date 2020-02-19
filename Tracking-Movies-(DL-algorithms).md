@@ -15,7 +15,7 @@ Then you will **run** `lObj.tracker.track({'movies to track'},'trkfiles',{'trkfi
 `lObj.tracker.track({'/path/to/movie.avi'},'trkfiles',{'/path/to/out.trk'})` -  tracks the movie specified in the initial cell array `{'/path/to/movie.avi'}` and outputs the predictions to the file specified by `'trkfiles',{trkfilename for movie'}`. 
 
 **If tracking multiple movies**, use cell arrays to list all variables. For example: 
-`lObj.tracker.track({'/path/to/movie1.avi';'/path/to/movie2.avi'},'trkfiles',{'/path/to/outputmovie1.trk';'/path/to/outputmovie2.trk'})`. Note that the order of all variables must correspond to the order of the movies in the initial cell array. If a single GPU is available the movies will be tracked serially, otherwise in parallel. 
+`lObj.tracker.track({'/path/to/movie1.avi';'/path/to/movie2.avi'},'trkfiles',{'/path/to/outputmovie1.trk';'/path/to/outputmovie2.trk'})`. Note that the order of all variables must correspond to the order of the movies in the initial cell array. This currently only works if the number of movies to track matches the number of available GPUs. Will be updated to run serially for single GPU backends.  
 
 **Additional variables:**
 
