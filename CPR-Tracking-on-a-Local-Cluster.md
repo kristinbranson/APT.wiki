@@ -19,7 +19,7 @@ For help and usage examples, see
 ### Prototype Installation Instructions for non-JRC Users
 
 1. Extract tarball on Linux with `tar xvf aptbuild.tar`
-2. Your cluster will either need an installation of MATLAB R20xxx (you won't be running it the normal way, just using it for its libraries), OR
+2. Your cluster will either need an installation of MATLAB R20xxx (you won't be running MATLAB interactively, just using it for its libraries), OR
 3. You will need to download and install the MATLAB runtime libraries for R20xxx at https://www.mathworks.com/products/compiler/matlab-runtime.html
 
 Only one of steps 2 and 3 need to be done. At JRC step 2 applies, as all recent MATLAB versions are installed in a standard location. 
