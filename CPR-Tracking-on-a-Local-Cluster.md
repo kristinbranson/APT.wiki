@@ -15,3 +15,24 @@ For help and usage examples, see
 * The --movbatchfile specification expects a textfile with the following format. Linux line-endings are expected.
   * For projects without trx, one full movie path per line.
   * For projects with trx, a two column csv (comma delimited) with one (moviefile,trxfile) pair on each line. The movie comes first.
+
+### Prototype Installation Instructions for non-JRC Users
+
+1. Extract tarball on Linux with `tar xvf aptbuild.tar`
+2. Your cluster will either need an installation of MATLAB R20xxx (you won't be running it the normal way, just using it for its libraries), OR
+3. You will need to download and install the MATLAB runtime libraries for R20xxx at https://www.mathworks.com/products/compiler/matlab-runtime.html
+
+Only one of steps 2 and 3 need to be done. At JRC step 2 applies, as all recent MATLAB versions are installed in a standard location. 
+
+You can test the APTCluster binaries on your cluster by running them directly in Linux (shown here with R2019b):
+```
+# Hello-world test
+# The second argument is the installation location of MATLAB R2019b; you can replace this with an installation of the MATLAB runtime libraries if you use step 3.
+/path/to/aptbuild/20200312/APTCluster/run_APTCluster_multithreaded.sh /usr/local/MATLAB/R2019b/ hello 
+
+# This retrains a project (for CPR) with whatever settings are saved in the project.
+/path/to/aptbuild/20200312/APTCluster/run_APTCluster_multithreaded.sh /usr/local/MATLAB/R2019b/ /path/to/APTproject.lbl retrain
+
+# Track 100 frames
+/path/to/aptbuild/20200312/APTCluster/run_APTCluster_multithreaded.sh /usr/local/MATLAB/R2019b/ /path/to/APTproject.lbl track /path/to/movie.avi startFrame 1 endFrame 100
+```
