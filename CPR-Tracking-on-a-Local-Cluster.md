@@ -1,6 +1,8 @@
-\<APT\>/APTCluster.m is a MATLAB function that has been compiled into binaries located at ~leea30/aptbuild. This function performs training/tracking operations on/with an existing Labeler project, depending on the input arguments. The python script \<APT\>/APTCluster.py starts cluster jobs that call the compiled APTCluster binaries.
+This page was originally written for users tracking with CPR on the Janelia Cluster, but it can apply to anyone who would like to run with CPR on a local Linux cluster resource.
 
-APTCluster.py must be run from the Linux servers and your project, as well as any movies to be tracked, must be accessible over the network filesystem.
+`<APT>/matlab/APTCluster.m` is a MATLAB function that has been compiled into binaries located at ~leea30/aptbuild. (Non-JRC users, please contact us for the binaries and/or we will publish them with our releases.) This function performs training/tracking operations on/with an existing APT project, depending on the input arguments. The python script `<APT>/matlab/APTCluster.py` starts cluster jobs that call the compiled APTCluster binaries.
+
+APTCluster.py must be run from Linux servers and your project, as well as any movies to be tracked, must be accessible over the network filesystem.
 
 **IMPORTANT:** If you have never opened/used your project using the Labeler on Linux, your movie paths may not work. To resolve this, first make sure you can open/train/track with your project on Linux. If you have been using a non-Unix platform, you will probably need to add macros to your moviepaths; see [Path Macros](https://github.com/kristinbranson/APT/wiki/Path-Macros). See also [#8](https://github.com/kristinbranson/APT/issues/8).
 
