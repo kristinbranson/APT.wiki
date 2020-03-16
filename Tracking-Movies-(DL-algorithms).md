@@ -25,17 +25,17 @@ Then you will **run** `lObj.tracker.track({'movies to track'},'trkfiles',{'trkfi
 
 **Optional variables:**
 
-`'f0',firstframe2track,'f1',lastframe2track` - set a range of frames to track from f0:f1 for each movie. If not specified, all frames will be tracked. 
+`'f0',firstframe2track,'f1',lastframe2track` - set a range of frames f0:f1 to track for each movie. If not specified, all frames will be tracked. 
 
-`'f0',[firstframe2track movie1,firstframe2track movie2],'f1',[lastframe2track movie1,lastframe2track movie2]` - _For cluster, or multi-GPU workstations_. An array can be specified with one element per movie to be tracked. 
+`'f0',[firstframe2track movie1,firstframe2track movie2],'f1',[lastframe2track movie1,lastframe2track movie2]` - _For clusters or multi-GPU workstations_. An array can be specified with one element per movie to be tracked. 
 
 `'targets',[array of Tgt Ids]` - set which targets to track in each movie for projects with body tracking. If not specified, all targets will be tracked.
 
-`'targets',{[array of Tgt Ids to track in movie1]; [array of Tgt Ids to track in movie2]}` - _For cluster or multi-GPU workstations_. An cell array can be specified with one element per movie to be tracked.
+`'targets',{[array of Tgt Ids to track in movie1]; [array of Tgt Ids to track in movie2]}` - _For clusters or multi-GPU workstations_. A cell array can be specified with one element per movie to be tracked.
 
 **Examples:**
 
-1. Track two movies for frames 1000:1499.
+1. Track frames 1000:1499 for two movies.
 
 `lObj.tracker.track({'/path/to/movie1.avi';'/path/to/movie2.avi'},'trkfiles',{'/path/to/outputmovie1.trk';'/path/to/outputmovie2.trk'},'f0',1000,'f1',1499)`
 
