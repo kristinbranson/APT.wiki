@@ -15,7 +15,7 @@ Then you will **run** `lObj.tracker.track({'movies to track'},'trkfiles',{'trkfi
 `lObj.tracker.track({'/path/to/movie.avi'},'trkfiles',{'/path/to/out.trk'})` -  tracks the movie specified in the initial cell array `{'/path/to/movie.avi'}` and outputs the predictions to the file specified by `'trkfiles',{trkfilename for movie'}`. 
 
 **If tracking multiple movies**, use cell arrays to list all variables. For example: 
-`lObj.tracker.track({'/path/to/movie1.avi';'/path/to/movie2.avi'},'trkfiles',{'/path/to/outputmovie1.trk';'/path/to/outputmovie2.trk'})`. Note that the order of all variables must correspond to the order of the movies in the initial cell array. This currently only works if the number of movies to track matches the number of available GPUs. Will be updated to run serially for single GPU backends.  
+`lObj.tracker.track({'/path/to/movie1.avi';'/path/to/movie2.avi'},'trkfiles',{'/path/to/outputmovie1.trk';'/path/to/outputmovie2.trk'})`. Note that the order of all variables must correspond to the order of the movies in the initial cell array.
 
 **Additional variables:**
 
@@ -25,17 +25,25 @@ Then you will **run** `lObj.tracker.track({'movies to track'},'trkfiles',{'trkfi
 
 **Optional variables:**
 
-`'f0',[firstframe2track movie1,firstframe2track movie2],'f1',[lastframe2track movie1,lastframe2track movie2 ]` - set a range of frames to track from f0:f1 for each movie. If not specified, all frames will be tracked. 
+`'f0',firstframe2track,'f1',lastframe2track` - set a range of frames to track from f0:f1 for each movie. If not specified, all frames will be tracked. 
 
-`'targets',{[array of Tgts Ids to track in movie1];[arrary of Tgts Ids to track in movie2]}` - set which targets to track in each movie for projects with body tracking. If not specified, all targets will be tracked.
+`'f0',[firstframe2track movie1,firstframe2track movie2],'f1',[lastframe2track movie1,lastframe2track movie2]` - _For cluster, or multi-GPU workstations_. An array can be specified with one element per movie to be tracked. 
+
+`'targets',[array of Tgt Ids]` - set which targets to track in each movie for projects with body tracking. If not specified, all targets will be tracked.
+
+`'targets',{[array of Tgt Ids to track in movie1]; [array of Tgt Ids to track in movie2]}` - _For cluster or multi-GPU workstations_. An cell array can be specified with one element per movie to be tracked.
 
 **Examples:**
 
-1. Track two movies of a group of animals with body tracking. For movie1, track targets 2 and 4 for 500 frames from 1000:1499, and for movie2, track targets 1, 3, and 5 for 1500 from frames 2500:3999
+1. Track two movies for frames 1000:1499.
+
+`lObj.tracker.track({'/path/to/movie1.avi';'/path/to/movie2.avi'},'trkfiles',{'/path/to/outputmovie1.trk';'/path/to/outputmovie2.trk'},'f0',1000,'f1',1499)`
+
+2. Track two movies of a group of animals with body tracking. For movie1, track targets 2 and 4 for 500 frames from 1000:1499, and for movie2, track targets 1, 3, and 5 for 1500 from frames 2500:3999. _Currently for cluster or Multi-GPU workstations only_.
 
 `lObj.tracker.track({'/path/to/movie1.avi';'/path/to/movie2.avi'},'trkfiles',{'/path/to/outputmovie1.trk';'/path/to/outputmovie2.trk'},'trxfiles',{'/path/to/bodytrackingmovie1.mat';'/path/to/bodytrackingmovie2.mat'},'f0',[1000,2500],'f1',[1499,3999],'targets',{[2,4];[1,3,5]})`
 
-2. Track three movies with 860 (w) x 300 (h) crops
+3. Track three movies with 860 (w) x 300 (h) crops
 
 `lObj.tracker.track({'/path/to/movie1.avi';'/path/to/movie2.avi';'/path/to/movie3.avi'},'trkfiles',{'/path/to/outputmovie1.trk';'/path/to/outputmovie2.trk';'/path/to/outputmovie3.trk'},'cropRois', {[10,870,15,315]; [22,882,7,307];[41,901,32,332]})`
 
