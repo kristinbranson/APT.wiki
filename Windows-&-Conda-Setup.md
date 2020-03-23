@@ -9,7 +9,5 @@ We use Conda to run APT using GPUs locally on a Windows machine.
 5. [Create the APT environment from the provided environment file](https://raw.githubusercontent.com/kristinbranson/APT/develop/docs/images/CondaCreateEnvYml.PNG). We provide a preconfigured environment (yml) file in the APT repo, in the `condaenv` subfolder. Within the Anaconda terminal, type:<br>
 `conda create -f c:\path\to\APT\condaenv\env.yml`
 
-
-
 In APT, you should be able to choose "Conda" as the backend to use this APT conda environment.
 
