@@ -11,3 +11,5 @@ We use Conda to run APT using GPUs locally on a Windows machine.
 
 In APT, you should be able to choose "Conda" as the backend to use this APT conda environment.
 
+**Notes/Troubleshooting**
+* We **discourage** starting MATLAB from within a command shell or Anaconda prompt that has activated the APT Conda environment. This has sometimes caused unusual problems with libraries and dependencies. Instead, start MATLAB the usual way (and outside of any Conda environment), eg by double-clicking its program icon.
