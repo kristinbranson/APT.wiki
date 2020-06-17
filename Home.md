@@ -10,7 +10,7 @@
 
 ## [Tracking Movies](https://github.com/kristinbranson/APT/wiki/Tracking-Movies-(DL-algorithms))
 
-## [Production Deep Tracking](https://github.com/kristinbranson/APT/wiki/Production-Deep-Tracking)
+## [Production Deep Tracking (deprecated)](https://github.com/kristinbranson/APT/wiki/Production-Deep-Tracking-(deprecated))
 
 ## [Multiple Tracking Results Comparison](https://github.com/kristinbranson/APT/wiki/Multiple-Tracking-Results-Comparison)
 
