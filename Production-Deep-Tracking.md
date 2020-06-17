@@ -1,3 +1,7 @@
+**This wiki is now obsolete. For the newer version of this functionality, see the Track>Track Multiple Videos option in the APT GUI.** This option will bring up a GUI for tracking multiple movies. The movies to be tracked can be entered manually, or use the Load button to provide a JSON file specifying these movies. An example of this JSON file can be found in the \<APT\>/examples directory.
+
+
+
 Currently, tracking of an arbitrary (mov,frm,tgt) set (serially, with no UI to monitor progress) is supported for the JRC cluster backend.
 
 Steps:
