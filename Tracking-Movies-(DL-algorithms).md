@@ -1,9 +1,12 @@
-## There are two main ways to track movies using GPUs:
+## There are multiple ways to track movies using GPUs:
+
 ## 1. 'Track' button in the GUI to track movies in the project.
 This method lets you track the movies loaded into the project (using any GPU backend). The frames to be tracked are specified by the drop down menu below the 'Track' button. The 'current' tracker will be used. The 'current' is based on which Track > Tracking algorithm is selected. The predictions created by tracking in the GUI will be displayed as 'predictions', and can be exported to trk files using File > Import/Export > Export Predictions to Trk File (Current Movie) or Track > Export current tracking results > current movie or all movies. 
 
+## 2. Track>Track Multiple Videos menu option.
+This option brings up a GUI for tracking multiple movies. The movies-to-be-tracked can be entered manually, or use the Load button to provide a JSON file specifying these movies. An example of this JSON file can be found in the <APT>/examples directory.
 
-## 2. With the GUI open, use command line to track any movie. 
+## 3. With the GUI open, use command line to track any movie. 
 This method allows you to track movies that internal or external to your APT project (using any GPU backend). 
 
 First, **start APT** using `lObj = StartAPT;`, **open your project**, and then **select the trained tracker** (non-CPR) that you want to use for tracking.
