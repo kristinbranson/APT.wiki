@@ -7,7 +7,7 @@ This method lets you track the movies loaded into the project (using any GPU bac
 ## 2. Track>Track Multiple Videos menu option.
 This option brings up a GUI for tracking multiple movies. The movies-to-be-tracked can be entered manually, or use the Load button to provide a JSON file specifying these movies. An example of this JSON file can be found in the <APT>/examples directory.
 
-**Note:** This option, and option 3 below, currently apply only to Deep Learning trackers (and not CPR tracking).
+_**Note:** This option, and option 3 below, currently apply only to Deep Learning trackers (and not CPR tracking)._
 
 ## 3. With the GUI open, use command line to track any movie. 
 This method allows you to track movies that internal or external to your APT project (using any GPU backend). 
