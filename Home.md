@@ -8,7 +8,7 @@
 
 ## [Labeling and Predicting Occlusions](https://github.com/kristinbranson/APT/wiki/Labeling-and-Predicting-Occlusions)
 
-## [Tracking Movies](https://github.com/kristinbranson/APT/wiki/Tracking-Movies-(DL-algorithms))
+## [Tracking Movies (DL Trackers)](https://github.com/kristinbranson/APT/wiki/Tracking-Movies-(DL-algorithms))
 
 ## [Production Deep Tracking (deprecated)](https://github.com/kristinbranson/APT/wiki/Production-Deep-Tracking-(deprecated))
 
