@@ -20,7 +20,7 @@ For help and usage examples, see
 
 The APT repo includes a function that calls `mcc` to build APTCluster.m with the MATLAB Compiler.
 
-* In `\<APT\>/Manifest.txt`, add a row with a build path specification: `build,/path/to/builddir`. Compiled binaries will be placed in this directory. Subsequently, this directory can be specified with the `--binrootdir` argument to APTCluster.py.
+* In `<APT>/Manifest.txt`, add a row with a build path specification: `build,/path/to/builddir`. Compiled binaries will be placed in this directory. Subsequently, this directory can be specified with the `--binrootdir` argument to APTCluster.py.
 * Start MATLAB and cd to the APT root directory (eg returned by `APT.Root`)
 * run `APT.buildAPTCluster()`
 
