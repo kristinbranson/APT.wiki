@@ -7,7 +7,9 @@ We use Conda to run APT using GPUs locally on a Windows machine.
 `conda update conda`<br>
 `conda upgrade --all`
 5. [Create the APT environment from the provided environment file](https://raw.githubusercontent.com/kristinbranson/APT/develop/docs/images/CondaCreateEnvYml.PNG). We provide a preconfigured environment (yml) file in the APT repo, in the `condaenv` subfolder. Within the Anaconda terminal, type:<br>
-`conda env create -f c:\path\to\APT\condaenv\env.yml`
+`conda env create -f c:\path\to\APT\condaenv\env.yml`<br>
+If this errors due to a previous/existing APT Conda environment, use the force flag:<br>
+`conda env create -f c:\path\to\APT\condaenv\env.yml --force`
 
 In APT, you should be able to choose "Conda" as the backend to use this APT conda environment.
 
