@@ -6,7 +6,7 @@ NVIDIA GPUs have recently [become available](https://www.docker.com/blog/wsl-2-g
 
 A [recent](https://docs.microsoft.com/en-us/windows/ai/directml/gpu-cuda-in-wsl) version of Windows 10 or 11 is required. 
 
-Note: in some of the external documentation linked below, Windows 10 support is described as requiring technical previews or development releases. This should no longer be the case; an ordinary Windows 10 installation should work fine provided it is fairly up-to-date.
+Note: in some of the external documentation linked here, Windows 10 support is described as requiring technical previews or development releases. This should no longer be the case; an ordinary Windows 10 installation should work fine provided it is fairly up-to-date.
 
 Note: The backend setup described here has not yet been tested on Windows 11.
 
@@ -23,6 +23,10 @@ Note: The backend setup described here has not yet been tested on Windows 11.
 The default Linux distribution (Ubuntu) will work with APT.
 
 If you had already been using WSL 1 on your system, you may need to set your default WSL version.
+
+As mentioned in the linked docs, do **not** install a Linux NVIDIA GPU driver within WSL2. The Windows NVIDIA Driver you already installed is virtualized within WSL2.
+
+Similarly there should be no need to install an NVIDIA CUDA toolkit as the APT Docker image supplies its own CUDA runtime.
 
 ## Docker Desktop
 [Install Docker Desktop](https://docs.docker.com/desktop/windows/wsl/) and enable the WSL2 backend according to the instructions in the link.
