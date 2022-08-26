@@ -2,6 +2,8 @@
 
 ## [Linux & Docker Setup Instructions](https://github.com/kristinbranson/APT/wiki/Linux-&-Docker-Setup-Instructions)
 
+## [(beta) Windows & Docker on WSL2 Setup Instructions](https://github.com/kristinbranson/APT/wiki/Windows-&-Docker-Setup)
+
 ## [Windows & Conda Setup Instructions](https://github.com/kristinbranson/APT/wiki/Windows-&-Conda-Setup)
 
 ## [Deep Neural Network Tracking](https://github.com/kristinbranson/APT/wiki/Deep-Neural-Network-Tracking)
