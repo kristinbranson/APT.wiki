@@ -1,5 +1,6 @@
-NVIDIA GPUs have recently [become available](https://www.docker.com/blog/wsl-2-gpu-support-for-docker-desktop-on-nvidia-gpus/) to Docker applications on Windows via WSL2. APT backend development and maintenance can potentially be simplified by standardizing on a Docker-based backend where possible.
+The setup described in this wiki is for beta use in the `multianimal` branch.
 
+NVIDIA GPUs have recently [become available](https://www.docker.com/blog/wsl-2-gpu-support-for-docker-desktop-on-nvidia-gpus/) to Docker applications on Windows via WSL2. APT backend development and maintenance can potentially be simplified by standardizing on a Docker-based backend where possible.
 
 ## Microsoft Windows 
 
@@ -28,7 +29,14 @@ If you had already been using WSL 1 on your system, you may need to set your def
 
 (The `Linux kernel update package` prerequisite is probably unnecessary unless you are migrating/upgrading from an older Windows version.)
 
+You can test NVIDIA GPU support in your Docker installation by running the following docker command, either in a Windows shell or a WSL2 Ubuntu shell:
+`docker run --rm -it --gpus=all nvcr.io/nvidia/k8s/cuda-sample:nbody nbody -gpu -benchmark`
 
+## Start APT and Configure Backend
 
-
+* Start APT in MATLAB as usual, with `StartAPT` or `lObj = StartAPT;` 
+* Load a project.
+* Under Track> GPU/Backend Configuration, select Docker.
+* Test your Docker installation by selecting Track> GPU/Backend Configuration> Test backend configuration. This will perform some tests to ensure that your Docker installation will work with APT. 
+* If all tests pass, then you are good to go with training and tracking in APT with your local GPU(s)!
 
