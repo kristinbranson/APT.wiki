@@ -2,7 +2,7 @@
 
 ## [Linux & Docker Setup Instructions](https://github.com/kristinbranson/APT/wiki/Linux-&-Docker-Setup-Instructions)
 
-## [(beta) Windows & Docker on WSL2 Setup Instructions](https://github.com/kristinbranson/APT/wiki/Windows-&-Docker-Setup)
+## [(beta) Windows & Docker on WSL2 Setup Instructions](https://github.com/kristinbranson/APT/wiki/(beta)-Windows-&-Docker-on-WSL2-Setup-Instructions)
 
 ## [Windows & Conda Setup Instructions](https://github.com/kristinbranson/APT/wiki/Windows-&-Conda-Setup)
 
