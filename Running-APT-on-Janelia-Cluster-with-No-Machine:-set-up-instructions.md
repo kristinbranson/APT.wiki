@@ -1,1 +1,1 @@
-[Janelia Wiki Page](https://wikis.janelia.org/display/bransonlab/Running+APT+via+Nomachine+from+off+campus)
+[Link to Janelia Wiki Page](https://wikis.janelia.org/display/bransonlab/Running+APT+via+Nomachine+from+off+campus)
