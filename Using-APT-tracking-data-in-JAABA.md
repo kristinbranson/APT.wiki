@@ -67,4 +67,12 @@ This is followed by 'Regenerate existing file?' GUI. You should select 'Leave Al
 * dangle - time derivative of the above angle.
 * dlen - difference between the length of segment p1-p2 and p2-p3.
 
+### Social Features 
+These features are computed for all the APT landmarks.
+* dist - Closest distance between the APT landmark on current animal to all the APT landmarks on all the other animals
+* ddist - time derivative of above distance
+* cos - For the APT landmark (x) on the current animal, we find the closest landmark (y) on all the other animals. We then find the angle of this segment (x to y) relative to the current animal's orientation. The cosine of this angle is used as a feature to indicate the relative position of the closest animal.
+* sin - Sine of the above angle
 
+### Pairwise Social Features
+These features are computed for pairs specified when creating the project. The features are computed as same as above except that instead of using all the landmarks to find the closest distance, we only use specified landmark. For example, for pair "1 7", we will compute the distance between only landmark 1 on the current animal and landmark 7 on all the other animals.
