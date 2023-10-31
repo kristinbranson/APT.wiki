@@ -57,6 +57,7 @@ This is followed by 'Regenerate existing file?' GUI. You should select 'Leave Al
 * areaswept - area between the segments between landmark 1 and landmark 2 at time t and t + 1
 * dist - Distance between the pairs
 * ddist - time derivative of the above distance.
+* velmag - velocity magnitude of second landmark relative to first landmark
 
 
 ### Per Triad
