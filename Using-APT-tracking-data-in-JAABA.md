@@ -8,7 +8,7 @@
 * APT project file (.lbl file)
 * Movie tracked with APT project (.trk file)
 
-JAABA requires a trx tracking file, but will create it for the following types of APT projects:
+JAABA requires a trx tracking file, but will create it if needed:
 1. multianimal projects - JAABA will create a trx.mat file - select 'apt' target type in the APTProject GUI
 2. non-multianimal projects without trx files - JAABA will create a trx.mat file - select how you want it to create this file
 3. non-multianimal projects with trx files - JAABA will import your trx file - select the appropriate target type in the APTProject GUI
