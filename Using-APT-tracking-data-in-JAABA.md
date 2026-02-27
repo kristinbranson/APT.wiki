@@ -8,6 +8,12 @@
 * APT project file (.lbl file)
 * Movie tracked with APT project (.trk file)
 
+### Body tracking (trx file)
+JAABA can input data from the following type of APT projects:
+1. multi-animal projects without trx files. JAABA will create a trx.mat file - select 'apt' target type in the APTProject GUI
+2. single-animal projects without trx files. JAABA will create a trx.mat file - select how you want it to create this file
+3. single-animal projects with trx files. JAABA will import your trx file - select the appropriate target type in the APTProject GUI
+
 ## Steps for setting up JAABA project with APT features
 
 StartJAABA, create a new project and chose 'Target type' = Import from APT.
