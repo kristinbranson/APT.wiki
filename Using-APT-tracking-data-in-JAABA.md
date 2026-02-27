@@ -17,6 +17,7 @@ Select the APT project file (.lbl file). JAABA reads landmark information from t
 In APTProject GUI:
 * Enter in your trk file name
 * Select whether project has body tracking trx data and if it does JAABA target type
+* List landmarks the will be used to calculate global and body reference features ('1, 2, 3'). 
 * List landmark pairs that will be used to calculate features ('1 2, 2 3'). The order within a pair does not matter. '1 2' is same as '2 1'
 * List landmark triplets that will be used to calculate features ('1 2 3, 2 3 4'). Order within a triad does not matter if the second point is the same i.e., '1 2 3' is same as '3 2 1', but not '1 3 2'.
 * If you want to use customized features, list the name of the features.  
