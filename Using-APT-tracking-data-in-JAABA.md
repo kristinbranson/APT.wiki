@@ -8,11 +8,10 @@
 * APT project file (.lbl file)
 * Movie tracked with APT project (.trk file)
 
-### Body tracking (trx file)
-JAABA can input data from the following type of APT projects:
-1. multi-animal projects without trx files. JAABA will create a trx.mat file - select 'apt' target type in the APTProject GUI
-2. single-animal projects without trx files. JAABA will create a trx.mat file - select how you want it to create this file
-3. single-animal projects with trx files. JAABA will import your trx file - select the appropriate target type in the APTProject GUI
+JAABA requires a trx tracking file, but will create it for the following types of APT projects:
+1. multianimal projects - JAABA will create a trx.mat file - select 'apt' target type in the APTProject GUI
+2. non-multianimal projects without trx files - JAABA will create a trx.mat file - select how you want it to create this file
+3. non-multianimal projects with trx files - JAABA will import your trx file - select the appropriate target type in the APTProject GUI
 
 ## Steps for setting up JAABA project with APT features
 
@@ -22,7 +21,7 @@ Select the APT project file (.lbl file). JAABA reads landmark information from t
 
 In APTProject GUI:
 * Enter in your trk file name
-* Select whether project has body tracking trx data and if it does JAABA target type
+* Select whether project has body tracking trx data and if it does the JAABA target type otherwise follow prompts to create a trx file. 
 * List landmarks the will be used to calculate global and body reference features ('1, 2, 3'). 
 * List landmark pairs that will be used to calculate features ('1 2, 2 3'). The order within a pair does not matter. '1 2' is same as '2 1'
 * List landmark triplets that will be used to calculate features ('1 2 3, 2 3 4'). Order within a triad does not matter if the second point is the same i.e., '1 2 3' is same as '3 2 1', but not '1 3 2'.
@@ -86,4 +85,4 @@ These features are computed for all the APT landmarks. Eg: apt_view1_social_cos_
 These features are computed for pairs specified when creating the project. The features are computed as same as above except that instead of using all the landmarks to find the closest distance, we only use specified landmark. For example in apt_view1_socialpair_dist_1_7, the pair is "1 7", and we will compute the distance between only landmark 1 on the current animal and landmark 7 on all the other animals. 
 
 ### Trx computation details
-For multianimal trk files, the centroid of the calculated trx is the average of the nose and tail. For non-multianimal trk files, the centroid is the average of the landmarks selected by the user during trk importation. Zero for angle calculations in body coordinates is straight up (aligned with the y-axis).
+For multianimal trk files, the centroid of the calculated trx is the average of the nose and tail as defined in the APT project. For non-multianimal trk files, the centroid is the average of the landmarks selected by the user during trk importation. Zero for angle calculations in body coordinates is straight up (aligned with the y-axis).
